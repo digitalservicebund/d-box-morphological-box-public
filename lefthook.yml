@@ -10,3 +10,7 @@ pre-push:
   commands:
     test-check-csv:
       run: tools/check_csv/tests/run_tests.sh
+    test-check-mermaid:
+      run: tools/check_mermaid/tests/run_tests.sh
+    check-mermaid:
+      run: tools/check_mermaid/check_mermaid.sh

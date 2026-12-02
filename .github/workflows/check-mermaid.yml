@@ -1,0 +1,31 @@
+name: Check Mermaid
+
+# Runs the same checks as the lefthook pre-push hook (see lefthook.yml).
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test-checker:
+    name: Test the Mermaid checker
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+
+      - name: Run tests on checker script (pre-push hook)
+        run: tools/check_mermaid/tests/run_tests.sh
+
+  check-mermaid:
+    name: Check Mermaid diagrams
+    needs: test-checker
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+
+      - name: Check all Mermaid diagrams (pre-push hook)
+        run: tools/check_mermaid/check_mermaid.sh
