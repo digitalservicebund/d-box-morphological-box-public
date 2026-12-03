@@ -7,6 +7,7 @@ In diesem Ordner entsteht ein Architekturdiagramm der Komponenten einer Software
 Die Diagramme werden als [Mermaid](https://mermaid.js.org/syntax/c4.html) in Markdown-Dateien gepflegt, eine Datei je C4-Ebene:
 
 - [kontext.md](kontext.md): System Context (Ebene 1)
+- [container.md](container.md): Container (Ebene 2), noch mit Elementen der Komponentenebene
 
 Mermaid ist textbasiert, versionierbar und wird von GitHub, GitLab, VS Code und Miro (Mermaid-Import) direkt dargestellt. Die C4-Syntax von Mermaid ist als experimentell gekennzeichnet; das Layout lässt sich nur begrenzt steuern (`UpdateLayoutConfig`, Reihenfolge der Elemente). Zum Ausprobieren eignet sich der Mermaid Live Editor <https://mermaid.live>.
 
@@ -18,4 +19,4 @@ Komponenten und Beziehungen sollen sich auf Dimensionen in [morph_box.csv](../mo
 
 ## Stand
 
-Erster Entwurf der Kontextebene. Container- und Komponentenebene folgen.
+Erster Entwurf der Kontext- und Containerebene. Die Komponentenebene folgt.
