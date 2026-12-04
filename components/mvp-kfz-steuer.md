@@ -2,7 +2,7 @@
 
 Diese Datei hält fest, welche Komponenten der [Komponentenübersicht](Komponentenuebersicht.md) im MVP enthalten sind. Ziel des MVP: Kfz-Steuerbescheide werden digital statt auf Papier zugestellt. Der MVP soll vor allem Organisationen Vorteile bringen und bald live gehen können, deshalb ist der Scope radikal minimiert.
 
-> [!note] Stand
+> [!note]
 > Erster Entwurf, nicht abgestimmt. Die Annahmen unten sind zu bestätigen.
 
 ## Annahmen
