@@ -1,6 +1,6 @@
 # Komponentenübersicht der Zielarchitektur
 
-Diese Übersicht listet die Komponenten der Zielarchitektur mit ihrer Rolle in ZaPuK und benennt wiederverwendbare Komponenten bzw. Open-Source-Lösungen. Sie fasst das [Architekturkonzept](../sources/ZaPuK/quellen/zapuk-v1.1.1/Zielarchitektur/Architekturkonzept/README.md) (Kap. 4.1, 4.2.3 und 5.2) und die [Architekturentscheidungen](../sources/ZaPuK/quellen/zapuk-v1.1.1/Zielarchitektur/Architekturentscheidungen/) der ZaPuK v1.1.1 zusammen. Die Gliederung folgt der Applikationssicht des Architekturkonzepts. Komponenten, die nur für die Transition gebraucht werden, stehen in einem eigenen Abschnitt.
+Diese Übersicht listet die Komponenten der Zielarchitektur mit ihrer Rolle in ZaPuK und benennt wiederverwendbare Komponenten bzw. Open-Source-Lösungen. Sie fasst das [Architekturkonzept](../../sources/ZaPuK/quellen/zapuk-v1.1.1/Zielarchitektur/Architekturkonzept/README.md) (Kap. 4.1, 4.2.3 und 5.2) und die [Architekturentscheidungen](../../sources/ZaPuK/quellen/zapuk-v1.1.1/Zielarchitektur/Architekturentscheidungen/) der ZaPuK v1.1.1 zusammen. Die Gliederung folgt der Applikationssicht des Architekturkonzepts. Komponenten, die nur für die Transition gebraucht werden, stehen in einem eigenen Abschnitt.
 
 > [!note] Hinweis
 > Die Spalte „Wiederverwendbare Komponente / Open Source“ unterscheidet zwei Arten von Angaben:
@@ -70,4 +70,4 @@ Diese Komponenten werden nur übergangsweise gebraucht und sind nicht Teil der Z
 
 ## Hinweis zur Verschlüsselungsschicht
 
-Laut [ADR-0012](../sources/ZaPuK/quellen/zapuk-v1.1.1/Zielarchitektur/Architekturentscheidungen/ADR-0012-Ende-zu-Ende-Verschlüsselungsschicht.md) ist **Messaging Layer Security (MLS)** die Zielschicht für die Ende-zu-Ende-Verschlüsselung, nicht Olm/Megolm. Bibliotheken wie vodozemac, die heute in Matrix-Clients eingesetzt werden, entsprechen damit nur dem aktuellen Stand und nicht dem Zielbild. Für MLS käme z. B. OpenMLS in Frage (Vorschlag).
+Laut [ADR-0012](../../sources/ZaPuK/quellen/zapuk-v1.1.1/Zielarchitektur/Architekturentscheidungen/ADR-0012-Ende-zu-Ende-Verschlüsselungsschicht.md) ist **Messaging Layer Security (MLS)** die Zielschicht für die Ende-zu-Ende-Verschlüsselung, nicht Olm/Megolm. Bibliotheken wie vodozemac, die heute in Matrix-Clients eingesetzt werden, entsprechen damit nur dem aktuellen Stand und nicht dem Zielbild. Für MLS käme z. B. OpenMLS in Frage (Vorschlag).

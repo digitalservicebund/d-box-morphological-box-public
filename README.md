@@ -18,7 +18,7 @@ Diese Dateien bauen auf dem morphologischen Kasten auf oder ergänzen ihn:
 - [zentrale_dienste.csv](zentrale_dienste.csv): listet zentrale Dienste (z. B. BundID) mit ihren Funktionen, der zugehörigen Dimension des Kastens, Betreiber, Einschränkungen und Quellen.
 - [abkuerzungen.csv](abkuerzungen.csv): erklärt die in `morph_box.csv` und `existing_solutions.csv` verwendeten Abkürzungen (Spalten `Abkürzung`, `Bedeutung`).
 - [bewertungskriterien.md](bewertungskriterien.md): enthält Fragen zur Bewertung eines gewählten Lösungswegs. Die Kriterien sind keine zusätzlichen Ausprägungen.
-- [components/](components): Entwurf eines C4-Architekturdiagramms der Komponenten einer Softwarelösung für die d-box, als Mermaid-Diagramm.
+- [e2ee-at-org-boundary/components/](e2ee-at-org-boundary/components): Entwurf eines C4-Architekturdiagramms der Komponenten einer Softwarelösung für die d-box, als Mermaid-Diagramm.
 
 ## Quellen
 
@@ -60,7 +60,7 @@ These files build on or support the morphological box:
 - [zentrale_dienste.csv](zentrale_dienste.csv): lists central services (e.g. BundID) with their functions, the related dimension of the box, operator, limitations and sources.
 - [abkuerzungen.csv](abkuerzungen.csv): explains the abbreviations used in `morph_box.csv` and `existing_solutions.csv` (columns `Abkürzung`, `Bedeutung`).
 - [bewertungskriterien.md](bewertungskriterien.md): lists questions for assessing a chosen solution path. The criteria are not additional options.
-- [components/](components): draft C4 architecture diagram of the components of a software solution for the d-box, in Mermaid.
+- [e2ee-at-org-boundary/components/](e2ee-at-org-boundary/components): draft C4 architecture diagram of the components of a software solution for the d-box, in Mermaid.
 
 ## Sources
 

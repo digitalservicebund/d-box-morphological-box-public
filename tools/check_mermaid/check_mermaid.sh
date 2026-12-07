@@ -2,7 +2,7 @@
 # Prüft die Mermaid-Diagramme (```mermaid-Blöcke) in Markdown-Dateien.
 #
 # Ohne Mermaid-Parser: geprüft wird der C4-Teil der Mermaid-Syntax, wie er in
-# components/ verwendet wird. Unterstützt ist nur das, was hier aufgeführt
+# e2ee-at-org-boundary/components/ verwendet wird. Unterstützt ist nur das, was hier aufgeführt
 # ist; alles andere wird als Fehler gemeldet (lieber zu streng als zu lax).
 #
 # Geprüft wird:

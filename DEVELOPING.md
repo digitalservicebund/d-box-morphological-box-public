@@ -22,13 +22,13 @@ tools/check_csv/tests/run_tests.sh
 
 ## Mermaid diagrams
 
-The Mermaid diagrams in Markdown files (currently `components/`) are checked before each push and in CI by `tools/check_mermaid/check_mermaid.sh`, a plain Bash script without the Mermaid parser. It covers the C4 subset of Mermaid used here: known diagram types and macros, argument syntax, balanced boundary braces, unique aliases and relations that point to defined aliases. Anything it does not know is reported as an error; if you need another macro or diagram type, extend the checker. It does not guarantee that Mermaid renders the diagram, so still look at the preview (e.g. on GitHub or in <https://mermaid.live>).
+The Mermaid diagrams in Markdown files (currently `e2ee-at-org-boundary/components/`) are checked before each push and in CI by `tools/check_mermaid/check_mermaid.sh`, a plain Bash script without the Mermaid parser. It covers the C4 subset of Mermaid used here: known diagram types and macros, argument syntax, balanced boundary braces, unique aliases and relations that point to defined aliases. Anything it does not know is reported as an error; if you need another macro or diagram type, extend the checker. It does not guarantee that Mermaid renders the diagram, so still look at the preview (e.g. on GitHub or in <https://mermaid.live>).
 
 Without arguments it checks all Markdown files tracked by Git that contain a Mermaid block, except `sources/`:
 
 ```sh
 tools/check_mermaid/check_mermaid.sh
-tools/check_mermaid/check_mermaid.sh components/kontext.md
+tools/check_mermaid/check_mermaid.sh e2ee-at-org-boundary/components/kontext.md
 ```
 
 When changing the checker, add test cases in `tools/check_mermaid/tests/fixtures/` (`good/<name>.md`, or `bad/<name>.md` plus `bad/<name>.expected` containing the expected error message) and run:
