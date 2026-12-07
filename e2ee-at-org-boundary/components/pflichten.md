@@ -1,0 +1,79 @@
+# Pflichten für Entwicklung und Betrieb der d-box
+
+Pflichten im Zielbild: ein Postfach für die gesamte Kommunikation von Bund, Ländern und Kommunen mit Personen und Organisationen, in beide Richtungen, mit Schriftformersatz, Bekanntgabe und förmlicher Zustellung.
+
+> [!note]
+> Erster Entwurf, rechtlich und fachlich nicht geprüft. Annahme: Verschlusssachen laufen nicht über die d-box.
+
+## Rollen
+
+| Kürzel | Rolle | Beispiele |
+| --- | --- | --- |
+| A | Auftraggeber und Verantwortlicher | BMDS, Gremien von Bund und Ländern |
+| H | Hersteller der Software | zentrales Produktteam, beauftragte Dienstleister |
+| B | Betreiber einer Instanz | zentraler Betreiber; je nach Betriebsmodell auch Länder oder Fachdomänen |
+| S | Absender | Fachbehörden mit ihren Fachverfahren |
+
+Eine Organisation kann mehrere Rollen haben, z. B. ein DevSecOps-Team als Hersteller und Betreiber.
+
+## Einstufung
+
+| | Stufe | Begründung |
+| --- | --- | --- |
+| Vertraulichkeit | sehr hoch | Steuer-, Sozial-, Gesundheits- und Justizdaten (Art. 9 DSGVO, Steuer- und Sozialgeheimnis); schon Metadaten verraten viel; Bündelung aller Personen an einer Stelle (Kumulationseffekt). |
+| Integrität | sehr hoch | Nachrichten ersetzen die Schriftform und lösen Fristen und Zahlungen aus; Quittungen müssen vor Gericht beweisen. |
+| Verfügbarkeit | hoch | Fristen und Arbeit aller angebundenen Behörden hängen an der d-box; Papier als Rückfall wird abgebaut. |
+| Vertrauensniveau (eIDAS) | substanziell, hoch je Nachricht | Für sensible Daten oder förmliche Zustellung kann die Fachbehörde „hoch“ verlangen. Das Org-Konto erreicht heute nur substanziell. |
+
+## Pflichten
+
+**Qualität und Architektur**
+
+- **[A, H, B]** OZSV (§ 6 Abs. 1 OZG) ohne Übergangsfrist, weil die d-box neu entwickelt wird und dem Zugang zu Verwaltungsleistungen dient (Anwendbarkeit auf Postfächer prüfen): Qualität nach DIN SPEC 66336 bzw. Servicestandard, Föderale IT-Architekturrichtlinie.
+- **[H]** Ende-zu-Ende-Verschlüsselung, Metadatenminimierung und Hochverfügbarkeit von Beginn an, weil sie sich nicht nachrüsten lassen.
+
+**IT-Sicherheit**
+
+- **[B]** Sicherheitskonzept nach IT-Grundschutz mit Risikoanalyse (BSI-Standard 200-3), ISO 27001 anstreben; BSIG und Mindeststandards des BSI; Vorfälle an das BSI melden; Sicherheitsüberprüfung privilegierten Personals prüfen.
+- **[H]** Sicherer Entwicklungsprozess (BSI TR-03185, OWASP ASVS höchste Stufe), keine eigene Kryptografie, unabhängiges Krypto-Audit, SBOM und signierte Builds; Cyber Resilience Act prüfen, wenn Software an Dritte geht.
+- **[A, H, B]** Quantensichere Kryptografie und Krypto-Agilität nach der Leitlinie von BMDS, BMI und BSI zur Umstellung auf Post-Quanten-Kryptografie: hybride Verfahren nach TR-02102 von Beginn an, Krypto-Kataster, austauschbare Verfahren. Hohes Quantenrisiko, weil verschlüsselte Nachrichten heute gespeichert und später entschlüsselt werden können; Hochrisiko-Anwendungen sollen bis Ende 2030 umgestellt sein.
+- **[A]** Bei mehreren Betreibern gleiches Sicherheitsniveau über verbindliche Anschlussbedingungen, weil die schwächste Instanz die Sicherheit bestimmt.
+
+**Datenschutz**
+
+- **[A]** Gesetzliche Grundlage, auch für Art. 9-Daten; Verantwortlichkeiten klären (Art. 26 oder 28 DSGVO); Datenschutz-Folgenabschätzung ist Pflicht, weil sensible Daten der ganzen Bevölkerung verarbeitet werden.
+- **[H]** Datenschutz durch Technikgestaltung (Art. 25): nur nötige Metadaten, Löschfristen technisch umgesetzt, keine Echtdaten in Test, Protokolle ohne Inhalte.
+- **[B]** Verzeichnis der Verarbeitungstätigkeiten, Datenpannen binnen 72 Stunden melden, Betrieb in der EU.
+
+**Steuergeheimnis und andere besondere Geheimnisse**
+
+- **[H, B]** Nur Personen mit Zugriff auf Produktivdaten einsetzen, die zur Wahrung von Steuergeheimnis (§ 30 Abs. 9 AO), Sozialgeheimnis (§ 35 SGB I) und Privatgeheimnissen (§ 203 StGB) verpflichtet sind, auch bei Ende-zu-Ende-Verschlüsselung, weil Metadaten sichtbar bleiben.
+- **[H]** Verschlüsselte Übermittlung (§ 87a AO); Benachrichtigungen ohne Inhalt und ohne Hinweis auf die absendende Behörde.
+
+**Barrierefreiheit**
+
+- **[H, B]** Alle Zugänge barrierefrei nach BITV 2.0 (WCAG 2.1 AA), auch Abläufe rund um Schlüssel; Tests mit Menschen mit Behinderungen; Erklärung zur Barrierefreiheit, Leichte Sprache und Gebärdensprache.
+- **[S]** Barrierefreie Nachrichten und Anhänge, weil der Betreiber verschlüsselte Inhalte nicht prüfen kann.
+
+**Interoperabilität in der EU**
+
+- **[H, B]** Notifizierte eIDs anderer Mitgliedstaaten und EUDI-Wallets akzeptieren (Art. 6 und 5f eIDAS), sonst sind Nutzende aus der EU ausgesperrt.
+- **[A, S]** Grenzüberschreitende Nutzung nach Single-Digital-Gateway-Verordnung; Interoperabilitätsbewertung nach Interoperable Europe Act prüfen.
+
+**Aufbewahrung und Beweiswerterhaltung**
+
+- **[A]** Die d-box ist Übermittlungsweg, nicht Akte oder Archiv: Aufbewahrungs- und Löschfristen im Postfach festlegen.
+- **[S]** Nachrichten und Quittungen in die E-Akte übernehmen und den Archiven anbieten.
+- **[H, B]** Export mit Quittungen und Signaturen; Beweiswert langfristig erhalten (z. B. BSI TR-ESOR), weil Signaturverfahren mit der Zeit schwächer werden.
+
+**Lebenszyklus des Postfachs**
+
+- **[A]** Regeln für Eröffnung, Schließung, Tod, Betreuung, Vertretung, Insolvenz und Auflösung von Organisationen, sonst landen Bescheide in verwaisten Postfächern und die Bekanntgabe ist unwirksam.
+- **[H, B, S]** Status des Postfachs für Absender abfragbar, Übergabe an Berechtigte, Rückfall auf Papier; Nachweisprozesse im Service-Desk.
+
+**Betrieb**
+
+- **[B]** Betriebs- und Notfallkonzept (BSI-Standard 200-4), Vereinbarungen mit Behörden über Verfügbarkeit und Support, Service-Desk besonders bei Schlüsselverlust.
+- **[H, B]** Quittungen und Ausfallzeiten beweissicher aufbewahren, weil sie Bekanntgabe und Fristen belegen; Updates ohne Ausfall, offene und versionierte Schnittstellen.
+- **[A]** Governance: Anschlussbedingungen, bei mehreren Betreibern Zulassung und Audits, Zusammenarbeit von Bund und Ländern (Art. 91c GG).
+- **[S]** Vertrauensniveau und Übermittlungsart je Nachricht nach Fachrecht festlegen.
