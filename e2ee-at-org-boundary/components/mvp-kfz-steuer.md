@@ -11,6 +11,7 @@ Der MVP ist unabhängig von einem bestimmten Protokoll oder Produkt beschrieben.
 
 - **Absender:** der Zoll, der die Kfz-Steuer verwaltet, mit seinem Fachverfahren KraftSt (siehe [Fachverfahren KraftSt](#fachverfahren-kraftst)).
 - **Empfänger:** nur Organisationen, also Unternehmen mit Fahrzeugflotte, Vereine und Einzelunternehmen mit Org-Konto. Privatpersonen erhalten weiter Papier. Damit entfallen BundID, Zuordnungsdienst und Pseudonymisierung.
+- **Zugang der Organisationen:** über die Web-App oder mit eigener Software über das SDK. Mit eigener Software liest, empfängt und sendet die Organisation Post automatisiert.
 - **Richtung:** Behörde an Organisation und Antworten der Organisation im bestehenden Kanal, auch Einsprüche. Erstkontakt durch die Organisation folgt später.
 - **Rechtsgrundlage:** Bekanntgabe durch Bereitstellung zum Datenabruf nach § 122a AO. Daraus folgt vermutlich eine Einwilligung der Organisation (Opt-in). Annahme für den MVP: Benachrichtigungen über die Bereitstellung werden nicht benötigt. Für Antworten muss der Zoll den Zugang nach § 87a AO eröffnen; Einsprüche sind nach § 357 AO elektronisch möglich. Rechtlich zu prüfen; davon hängt ab, welche Quittungen nötig sind.
 
@@ -82,9 +83,9 @@ Stand der Recherche: 07.12.2026. Evidenzstufen wie in `AGENTS.md`: unmarkiert = 
 | Komponente | MVP | Begründung / Ersatz |
 | --- | --- | --- |
 | **Zentraler Postfach-Zugang** | Ja, nur Web | Eine bestehende Web-App kann als Basis dienen. Login mit Org-Konto, Bescheide lesen und herunterladen, Antworten und Einsprüche mit PDF-Anhang senden, Mitarbeitende einladen. |
-| **Software Development Kit (SDK)** | Ja | Ende-zu-Ende-Verschlüsselung in Web-App und Zoll-Fachverfahren, ohne Erweiterungen. Eine Schlüsselsicherung (Key Backup, in ZaPuK: ADR-1147) muss enthalten sein. |
+| **Software Development Kit (SDK)** | Ja | Ende-zu-Ende-Verschlüsselung in Web-App, Zoll-Fachverfahren und Software der Organisationen, ohne Erweiterungen. Eine Schlüsselsicherung (Key Backup, in ZaPuK: ADR-1147) muss enthalten sein. |
 | **Fachportale** | Nein | – |
-| **Fachverfahren und Unternehmensanwendungen** | Ja, nur Zoll | Das Fachverfahren sendet und empfängt automatisiert über einen technischen Nutzer und leitet Antworten an die Sachbearbeitung weiter. Automatisierter Empfang (M2M) in Flotten- oder ERP-Software erst nach dem MVP, obwohl er Organisationen den größten Vorteil bringt. Als erste Erweiterung einplanen. |
+| **Fachverfahren und Unternehmensanwendungen** | Ja | Zoll: Das Fachverfahren sendet und empfängt automatisiert über einen technischen Nutzer und leitet Antworten an die Sachbearbeitung weiter. Organisationen: Eigene Software, z. B. Flotten- oder ERP-Software, liest, empfängt und sendet Post über das SDK. |
 | **Weitere Client-Applikationen** | Nein | – |
 
 ## 3. Unterstützende externe Systeme
