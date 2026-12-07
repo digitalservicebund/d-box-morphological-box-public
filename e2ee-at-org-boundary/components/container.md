@@ -1,50 +1,45 @@
 # Container (C4 Ebene 2)
 
+Oberfläche bzw. Anwendung und Client SDK liegen im selben Container; die Oberfläche nutzt das SDK. Diese Beziehung ist zur Übersicht nicht eingezeichnet.
+
 ```mermaid
 C4Container
     title d-box: Container
 
-    Person(person, "Person")
     Person(org, "Organisation", "Unternehmen, Vereine")
     Person(behoerde, "Behörde")
+    Person(person, "Person")
+    
+    Container_Ext(orgsw, "Eigene Software der Organisation", "z. B. ERP, Flottenverwaltung")
+    Container_Ext(fv, "Fachverfahren der Behörde")
 
-    System_Boundary(webapp_b, "Web-App Client") {
-        Container_Boundary(webapp_spa_b, "Single-Page-App (Browser)") {
-            Component(webapp, "Oberfläche")
-            Component(sdk_web, "Client SDK")
-        }
-    }
-
-    System_Boundary(orgsw_b, "Fachverfahren / Organisationssoftware Client") {
-        Container_Boundary(orgsw_app_b, "Fachanwendung") {
-            Component(orgsw, "Oberfläche")
-            Component(sdk_org, "Client SDK")
-        }
-    }
-
-    System_Boundary(backend_b, "Backend") {
+    System_Boundary(d_box, "d-box") {
         Container(api, "API")
+        Container(sdk, "Client SDK")
+        Container(webapp, "Single-Page-App (Browser)")
         Container(postfach, "d-box Postfach (Backend)")
     }
 
-    System_Ext(idp, "ID-Provider", "z. B. eID, MUK, ELSTER")
+    Rel(webapp, sdk, "bindet ein")
+    
+    Rel(person, webapp, "liest, sendet Nachrichten")
+    Rel(org, webapp, "liest, sendet Nachrichten")
+    Rel(behoerde, webapp, "liest, sendet Nachrichten")
 
-    Boundary(fehlend_b, "Fehlende Elemente") {
-        System(fehlend_verschl_ort, "Wo findet die Verschlüsselung statt")
-        System(fehlend_verschl_daten, "Welche Daten werden in verschlüsselter Form übertragen")
-    }
+    Rel(behoerde, fv, "bearbeitet Vorgänge")
+    Rel(org, orgsw, "verwendet")
+    
+    Rel(orgsw, sdk, "bindet ein")
+    
+    Rel(fv, sdk, "bindet ein")
+    Rel(api, postfach, "speichert, liest verschlüsselt")
+    
+    Rel(sdk, api, "ruft auf")
 
-    Rel(person, webapp, "")
-    Rel(org, orgsw, "")
-    Rel(behoerde, orgsw, "")
-    Rel(org, webapp, "")
-    Rel(behoerde, webapp, "")
-    Rel(webapp, sdk_web, "")
-    Rel(orgsw, sdk_org, "")
-    Rel(sdk_web, api, "")
-    Rel(sdk_org, api, "")
-    Rel(api, postfach, "")
-    Rel(sdk_web, idp, "Holt Token")
-    Rel(sdk_org, idp, "Holt Token")
-    Rel(api, idp, "Prüft Token")
+    UpdateLayoutConfig($c4ShapeInRow="3")
 ```
+
+## Fehlende Elemente
+
+- Wo findet die Verschlüsselung statt?
+- Welche Daten werden in verschlüsselter Form übertragen?
