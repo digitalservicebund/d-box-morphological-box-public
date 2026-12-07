@@ -20,21 +20,19 @@ C4Container
         Container(postfach, "d-box Postfach (Nachrichtenserver, Anhangspeicher, Quittungsdienst)")
     }
 
-    Rel(webapp, sdk, "bindet ein")
-    
-    Rel(person, webapp, "liest, sendet Nachrichten")
-    Rel(org, webapp, "liest, sendet Nachrichten")
-    Rel(behoerde, webapp, "liest, sendet Nachrichten")
-
-    Rel(behoerde, fv, "bearbeitet Vorgänge")
     Rel(org, orgsw, "verwendet")
-    
-    Rel(orgsw, sdk, "bindet ein")
-    
-    Rel(fv, sdk, "bindet ein")
+    Rel(behoerde, fv, "bearbeitet Vorgänge", "", "", $offsetX="-110")
+
+    Rel(person, webapp, "liest, sendet Nachrichten", "", "", $offsetX="10", $offsetY="40")
+    Rel(behoerde, webapp, "liest, sendet Nachrichten", "", "", $offsetX="0", $offsetY="40")
+    Rel(org, webapp, "liest, sendet Nachrichten", "", "", $offsetX="-5", $offsetY="37")
+
+    Rel(orgsw, sdk, "bindet ein", "", "", $offsetX="-35", $offsetY="-15")
+    Rel(fv, sdk, "bindet ein", "", "", $offsetX="-60")
+
+    Rel(sdk, api, "ruft auf", "", "", $offsetX="-20", $offsetY="10")
+    Rel(webapp, sdk, "bindet ein", "", "", $offsetX="-20", $offsetY="10")
     Rel(api, postfach, "speichert, liest verschlüsselt")
-    
-    Rel(sdk, api, "ruft auf")
 
     UpdateLayoutConfig($c4ShapeInRow="3")
 ```
