@@ -2,6 +2,8 @@
 
 Diese Datei hält fest, welche Komponenten der [Komponentenübersicht](Komponentenuebersicht.md) im MVP enthalten sind. Ziel des MVP: Kfz-Steuerbescheide werden digital statt auf Papier zugestellt. Der MVP soll vor allem Organisationen Vorteile bringen und bald live gehen können, deshalb ist der Scope radikal minimiert.
 
+Der MVP ist unabhängig von einem bestimmten Protokoll oder Produkt beschrieben. Er kann auf ZaPuK aufbauen, muss es aber nicht. Wo die Komponentenübersicht ZaPuK-spezifische Namen verwendet, steht der ZaPuK-Begriff in Klammern.
+
 > [!note]
 > Erster Entwurf, nicht abgestimmt. Die Annahmen unten sind zu bestätigen.
 
@@ -9,8 +11,8 @@ Diese Datei hält fest, welche Komponenten der [Komponentenübersicht](Komponent
 
 - **Absender:** der Zoll, der die Kfz-Steuer verwaltet, mit seinem Fachverfahren KraftSt (siehe [Fachverfahren KraftSt](#fachverfahren-kraftst)).
 - **Empfänger:** nur Organisationen, also Unternehmen mit Fahrzeugflotte, Vereine und Einzelunternehmen mit Org-Konto. Privatpersonen erhalten weiter Papier. Damit entfallen BundID, Zuordnungsdienst und Pseudonymisierung.
-- **Richtung:** nur Behörde an Organisation. Antworten, Einsprüche und Erstkontakt folgen später.
-- **Rechtsgrundlage:** Bekanntgabe durch Bereitstellung zum Datenabruf nach § 122a AO. Daraus folgen vermutlich Einwilligung der Organisation (Opt-in), Benachrichtigung über die Bereitstellung und eine Bekanntgabefiktion ab dem Absenden der Benachrichtigung. Rechtlich zu prüfen; davon hängt ab, welche Quittungen nötig sind.
+- **Richtung:** Behörde an Organisation und Antworten der Organisation im bestehenden Kanal, auch Einsprüche. Erstkontakt durch die Organisation folgt später.
+- **Rechtsgrundlage:** Bekanntgabe durch Bereitstellung zum Datenabruf nach § 122a AO. Daraus folgt vermutlich eine Einwilligung der Organisation (Opt-in). Annahme für den MVP: Benachrichtigungen über die Bereitstellung werden nicht benötigt. Für Antworten muss der Zoll den Zugang nach § 87a AO eröffnen; Einsprüche sind nach § 357 AO elektronisch möglich. Rechtlich zu prüfen; davon hängt ab, welche Quittungen nötig sind.
 
 ## Fachverfahren KraftSt
 
@@ -59,19 +61,19 @@ Stand der Recherche: 07.12.2026. Evidenzstufen wie in `AGENTS.md`: unmarkiert = 
 
 | Komponente | MVP | Begründung / Ersatz |
 | --- | --- | --- |
-| **Postfach-Backend** | Ja, eingeschränkt | Eine zentrale Instanz für Zoll und Organisationen. Keine Föderation, keine dezentralen Backends. Bewusste Abweichung von ADR-1114. |
-| ↳ **Matrix-Homeserver** | Ja | Kern |
-| ↳ **Content Repository** | Ja | Bescheid als PDF-Anhang |
-| ↳ **Quittungsdienst** | Ja, minimal | Signierte Bereitstellungsbestätigung und Bestätigung der Benachrichtigung als Nachweis für die Bekanntgabe. Keine Löschquittung. |
-| ↳ **Benachrichtigungsdienst** | Ja, nur E-Mail | Rechtlich nötig. Ohne App kein Push. |
+| **Postfach-Backend** | Ja, eingeschränkt | Eine zentrale Instanz für Zoll und Organisationen. Keine Föderation, keine dezentralen Backends. Bewusste Abweichung von der Zielarchitektur (in ZaPuK: ADR-1114). |
+| ↳ **Nachrichtenserver** (in ZaPuK: Matrix-Homeserver) | Ja | Kern: verwaltet Postfächer und speichert Nachrichten verschlüsselt |
+| ↳ **Anhangspeicher** (in ZaPuK: Content Repository) | Ja | Bescheid als PDF-Anhang |
+| ↳ **Quittungsdienst** | Ja, minimal, als Funktion des Nachrichtenservers | Eingangsquittungen können exportiert werden, z. B. für E-Akte. |
+| ↳ **Benachrichtigungsdienst** | Nein | Annahme: für den MVP nicht benötigt (siehe Annahmen). Der Zoll ruft Antworten mit seinem Fachverfahren selbst ab. |
 | ↳ **Schnittstelle zur Adressregister-Abfrage** | Nein | Der Zoll erfährt die Postfachadresse beim Opt-in (siehe Adressregister). |
-| ↳ **Administrationsoberfläche** | Nein | Postfächer entstehen beim ersten Login, für den Betrieb reicht die Admin-API. |
+| ↳ **Administrationsoberfläche** | Nein | Postfächer entstehen beim ersten Login, für den Betrieb reicht die Administrationsschnittstelle des Nachrichtenservers. |
 | **Self-Service-Portal (SSP)** | Nein | Der Zoll ist der einzige Absender und wird manuell angebunden. Organisationen registrieren sich im Postfach-Zugang per Org-Konto und stimmen dort den Nutzungsbedingungen zu. |
 | **Adressregister** | Nein | Ersatz: Beim Opt-in nennt die Organisation dem Zoll ihre Postfachadresse, verknüpft mit ihrem Kfz-Steuer-Aktenzeichen. |
 | **Zuordnungsdienst** | Nein | Nur für Privatpersonen nötig |
-| **Nachweisstellen** | Nein | Ersatz: Der Client markiert die Absenderadresse des Zolls fest als „verifiziert“ (Allowlist). Kein Identitätsnachweis pro Nachricht. |
-| **Raum-Management-Service (RMS)** | Nein | Ein Raum je Organisation mit dem Zoll. Weitere Mitarbeitende lädt die Organisation im Client ein (Matrix-Standard). |
-| **Berechtigungsverzeichnis** | Nein | Siehe RMS |
+| **Nachweisstellen** | Nein | Ersatz: Der Client markiert die Absenderadresse des Zolls fest als „verifiziert“ (Allowlist). Kein Identitätsnachweis pro Nachricht. Antworten ordnet der Zoll über den Kanal der Organisation zu, der beim Opt-in mit dem Aktenzeichen verknüpft wurde. |
+| **Vorgangsverwaltung** (in ZaPuK: Raum-Management-Service, RMS) | Nein | Ein Kanal je Organisation mit dem Zoll. Weitere Mitarbeitende lädt die Organisation im Client ein. |
+| **Berechtigungsverzeichnis** | Nein | Siehe Vorgangsverwaltung |
 | **Föderationsliste und Trust-Liste** | Nein | Ohne Föderation und Nachweisstellen nicht nötig |
 | **Protokollkonverter** | Nein | – |
 
@@ -79,10 +81,10 @@ Stand der Recherche: 07.12.2026. Evidenzstufen wie in `AGENTS.md`: unmarkiert = 
 
 | Komponente | MVP | Begründung / Ersatz |
 | --- | --- | --- |
-| **Zentraler Postfach-Zugang** | Ja, nur Web | Neo-Web-App als Basis. Login mit Org-Konto, Bescheide lesen und herunterladen, Mitarbeitende einladen, E-Mail-Adresse für Benachrichtigungen angeben. |
-| **Software Development Kit (SDK)** | Ja | Ende-zu-Ende-Verschlüsselung in Web-App und Zoll-Fachverfahren, ohne Erweiterungen. Key Backup (ADR-1147) muss enthalten sein. |
+| **Zentraler Postfach-Zugang** | Ja, nur Web | Eine bestehende Web-App kann als Basis dienen. Login mit Org-Konto, Bescheide lesen und herunterladen, Antworten und Einsprüche mit PDF-Anhang senden, Mitarbeitende einladen. |
+| **Software Development Kit (SDK)** | Ja | Ende-zu-Ende-Verschlüsselung in Web-App und Zoll-Fachverfahren, ohne Erweiterungen. Eine Schlüsselsicherung (Key Backup, in ZaPuK: ADR-1147) muss enthalten sein. |
 | **Fachportale** | Nein | – |
-| **Fachverfahren und Unternehmensanwendungen** | Ja, nur Zoll | Das Fachverfahren sendet automatisiert über einen technischen Nutzer. Automatisierter Empfang (M2M) in Flotten- oder ERP-Software erst nach dem MVP, obwohl er Organisationen den größten Vorteil bringt. Als erste Erweiterung einplanen. |
+| **Fachverfahren und Unternehmensanwendungen** | Ja, nur Zoll | Das Fachverfahren sendet und empfängt automatisiert über einen technischen Nutzer und leitet Antworten an die Sachbearbeitung weiter. Automatisierter Empfang (M2M) in Flotten- oder ERP-Software erst nach dem MVP, obwohl er Organisationen den größten Vorteil bringt. Als erste Erweiterung einplanen. |
 | **Weitere Client-Applikationen** | Nein | – |
 
 ## 3. Unterstützende externe Systeme
@@ -94,10 +96,8 @@ Stand der Recherche: 07.12.2026. Evidenzstufen wie in `AGENTS.md`: unmarkiert = 
 | **eID-Server** | Nein | Privatpersonen nicht im Scope |
 | **EUDI-Wallet / European Business Wallet** | Nein | – |
 | **Wallet-Adapter / Zentraler Issuer-Dienst (ZID)** | Nein | – |
-| **PKI** | Teilweise | Nur öffentliche PKI für TLS. Keine Zertifizierungsstelle des Verbunds, da keine Föderation. |
 | **Qualifizierter Zeitstempeldienst** | Nein | Quittungen werden mit eigenem Schlüssel signiert und tragen die Serverzeit. Rechtlich zu prüfen, ob das genügt. |
 | **Siegeldienst** | Nein | Der Bescheid-PDF bleibt wie heute. |
-| **Malware-Scanner** | Nein | Einziger Absender ist der Zoll mit selbst erzeugten PDFs. Anhänge auf PDF beschränken; beim Empfänger schützt die Endpoint-Protection. |
 | **Föderale API-Autorisierungsinfrastruktur (FöPD)** | Nein | Das Zoll-Fachverfahren meldet sich mit Client Credentials direkt am Backend an. |
 | **EGVP-Verbund** | Nein | – |
 | **IdM der Organisation** | Nein | – |
@@ -113,8 +113,10 @@ Stand der Recherche: 07.12.2026. Evidenzstufen wie in `AGENTS.md`: unmarkiert = 
 
 - **Opt-in-Prozess beim Zoll:** Die Organisation willigt ein und nennt ihre Postfachadresse; das Fachverfahren stellt für diese Organisation von Papier auf digital um. Ohne diesen Prozess wird kein Brief eingespart.
 - **Rückfall auf Papier:** Verhalten bei gelöschtem Postfach oder widerrufener Einwilligung.
+- **Posteingang beim Zoll:** Antworten erreichen die zuständige Sachbearbeitung und werden zur Akte genommen, wie heute Briefe und ELSTER-Nachrichten.
 
 ## Risiken des radikalen Schnitts
 
-- **Eine Instanz statt getrennter Backends** und **Allowlist statt Nachweisstellen** sind Abkürzungen, die später zurückgebaut werden müssen. Datenmodell und Adressen deshalb schon so anlegen, wie es die Zielarchitektur vorsieht, z. B. mit der Domain-Struktur nach ADR-1104.
-- **Neue Mitarbeitende im Raum** sehen ältere Bescheide nur, wenn die Schlüssel weitergegeben werden. Das muss im MVP gelöst sein, sonst ist das Organisationspostfach praktisch unbrauchbar.
+- **Eine Instanz statt getrennter Backends** und **Allowlist statt Nachweisstellen** sind Abkürzungen, die später zurückgebaut werden müssen. Datenmodell und Adressen deshalb schon so anlegen, wie es die Zielarchitektur vorsieht, z. B. mit föderierbaren Postfachadressen (in ZaPuK: Domain-Struktur nach ADR-1104).
+- **Neue Mitarbeitende im Kanal** sehen ältere Bescheide nur, wenn die Schlüssel weitergegeben werden. Das muss im MVP gelöst sein, sonst ist das Organisationspostfach praktisch unbrauchbar.
+- **Wer für die Organisation antworten darf**, bleibt offen: Ohne Berechtigungsverzeichnis kann jede eingeladene Person im Kanal einen Einspruch einlegen. Der Zoll sieht nur das Nutzerkonto, nicht die Vertretungsberechtigung.
