@@ -17,7 +17,7 @@ C4Container
         Container(api, "API")
         Container(sdk, "Client SDK")
         Container(webapp, "Single-Page-App (Browser)")
-        Container(postfach, "d-box Postfach (Backend)")
+        Container(postfach, "d-box Postfach (Nachrichtenserver, Anhangspeicher, Quittungsdienst)")
     }
 
     Rel(webapp, sdk, "bindet ein")
