@@ -1,14 +1,14 @@
 # Kontext (C4 Ebene 1)
 
-Verallgemeinerte Sicht auf Grundlage der [Komponentenübersicht](Komponentenuebersicht.md): die d-box als ein System, darum die Nutzergruppen, die infrastrukturnutzenden Systeme und die unterstützenden externen Systeme. Fachverfahren werden von Organisationen und Behörden genutzt, Fachportale von Personen; diese Beziehungen sind zur Übersicht nicht eingezeichnet. Der Aufbau im Inneren folgt in [container.md](container.md).
+Verallgemeinerte Sicht auf Grundlage der [Komponentenübersicht](Komponentenuebersicht.md): die d-box als ein System, darum die Nutzergruppen, die infrastrukturnutzenden Systeme und die unterstützenden externen Systeme. Fachverfahren werden von Mitarbeiter:innen der Organisationen und Sachbearbeiter:innen der Behörden genutzt, Fachportale von Privatpersonen; diese Beziehungen sind zur Übersicht nicht eingezeichnet. Der Aufbau im Inneren folgt in [container.md](container.md).
 
 ```mermaid
 C4Context
     title d-box: System Context
 
-    Person(org, "Organisation", "Unternehmen, Vereine")
-    Person(person, "Person")
-    Person(behoerde, "Behörde", "auch Justiz")
+    Person(org, "Mitarbeiter:in, Organisation", "Unternehmen, Vereine")
+    Person(person, "Privatperson")
+    Person(behoerde, "Sachbearbeiter:in, Behörde", "auch Justiz")
 
     System_Ext(backend_dez, "Dezentrale Postfach-Backends")
     System(dbox, "d-box", "Postfach-Zugang, SDK, Postfach-Backend")

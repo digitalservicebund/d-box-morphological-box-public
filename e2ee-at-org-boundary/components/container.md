@@ -6,9 +6,9 @@ Oberfläche bzw. Anwendung und Client SDK liegen im selben Container; die Oberfl
 C4Container
     title d-box: Container
 
-    Person(org, "Organisation", "Unternehmen, Vereine")
-    Person(behoerde, "Behörde")
-    Person(person, "Person")
+    Person(org, "Mitarbeiter:in, Organisation", "Unternehmen, Vereine")
+    Person(behoerde, "Sachbearbeiter:in, Behörde")
+    Person(person, "Privatperson")
     
     Container_Ext(orgsw, "Eigene Software der Organisation", "z. B. ERP, Flottenverwaltung")
     Container_Ext(fv, "Fachverfahren der Behörde")
