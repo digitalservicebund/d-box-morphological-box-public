@@ -6,12 +6,12 @@ Oberfläche bzw. Anwendung und Client SDK liegen im selben Container; die Oberfl
 C4Container
     title d-box: Container
 
-    Person(org, "Mitarbeiter:in, Organisation", "Unternehmen, Vereine")
+    Person(org, "Mitarbeiter:in, Organisation", "z.B. Unternehmen, Verein, ...")
     Person(behoerde, "Sachbearbeiter:in, Behörde")
     Person(person, "Privatperson")
     
-    Container_Ext(orgsw, "Eigene Software der Organisation", "z. B. ERP, Flottenverwaltung")
-    Container_Ext(fv, "Fachverfahren der Behörde")
+    Container_Ext(orgsw, "Software der Organisation", "", "z.B. ERP, Flottenverwaltung")
+    Container_Ext(fv, "Fachverfahren")
 
     System_Boundary(d_box, "d-box") {
         Container(api, "API")
@@ -20,8 +20,8 @@ C4Container
         Container(postfach, "d-box Postfach (Nachrichtenserver, Anhangspeicher, Quittungsdienst)")
     }
 
-    Rel(org, orgsw, "verwendet")
-    Rel(behoerde, fv, "bearbeitet Vorgänge", "", "", $offsetX="-110")
+    Rel(org, orgsw, "arbeitet mit", $offsetX="-35")
+    Rel(behoerde, fv, "bearbeitet Vorgänge in", "", "", $offsetX="-55")
 
     Rel(person, webapp, "liest / schreibt Nachrichten", "", "", $offsetX="10", $offsetY="40")
     Rel(behoerde, webapp, "liest / schreibt Nachrichten", "", "", $offsetX="0", $offsetY="40")
