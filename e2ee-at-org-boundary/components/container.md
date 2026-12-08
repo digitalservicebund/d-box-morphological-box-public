@@ -23,9 +23,9 @@ C4Container
     Rel(org, orgsw, "verwendet")
     Rel(behoerde, fv, "bearbeitet Vorgänge", "", "", $offsetX="-110")
 
-    Rel(person, webapp, "liest, sendet Nachrichten", "", "", $offsetX="10", $offsetY="40")
-    Rel(behoerde, webapp, "liest, sendet Nachrichten", "", "", $offsetX="0", $offsetY="40")
-    Rel(org, webapp, "liest, sendet Nachrichten", "", "", $offsetX="-5", $offsetY="37")
+    Rel(person, webapp, "liest / schreibt Nachrichten", "", "", $offsetX="10", $offsetY="40")
+    Rel(behoerde, webapp, "liest / schreibt Nachrichten", "", "", $offsetX="0", $offsetY="40")
+    Rel(org, webapp, "liest / schreibt Nachrichten", "", "", $offsetX="-5", $offsetY="37")
 
     Rel(orgsw, sdk, "bindet ein", "", "", $offsetX="-35", $offsetY="-15")
     Rel(fv, sdk, "bindet ein", "", "", $offsetX="-60")
