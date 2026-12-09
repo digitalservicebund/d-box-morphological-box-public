@@ -33,6 +33,8 @@ C4Container
     Rel(behoerde, fv, "bearbeitet Vorgänge in")
 
     Rel(person, webapp, "liest und schreibt <br>Klartext-Nachrichten", "HTTPS")
+    Rel(org, webapp, "nutzt wahlweise auch")
+    Rel(behoerde, webapp, "nutzt wahlweise auch")
 
     Rel(orgsw, api, "authentifiziert und <br>überträgt Chiffrat", "HTTPS")
     Rel(fv, api, "authentifiziert und <br>überträgt Chiffrat", "HTTPS")
@@ -53,6 +55,8 @@ C4Container
     UpdateRelStyle(orgsw, sdk, $lineColor="lightgreen", $textColor="lightgreen")
     UpdateRelStyle(fv, sdk, $lineColor="lightgreen", $textColor="lightgreen")
     UpdateRelStyle(webapp, sdk, $lineColor="lightgreen", $textColor="lightgreen")
+    UpdateRelStyle(org, webapp, $lineColor="lightblue", $textColor="lightblue", $offsetY="-180")
+    UpdateRelStyle(behoerde, webapp, $lineColor="lightblue", $textColor="lightblue", $offsetY="-180", $offsetX="100")
     UpdateLayoutConfig($c4ShapeInRow="3")
 ```
 
