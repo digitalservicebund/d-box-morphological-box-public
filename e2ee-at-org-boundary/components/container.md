@@ -18,7 +18,7 @@ C4Container
         Container(sdk, "🔐 d-box Client SDK/Library", "", "Wird als OpenSource-Produkt von d-box angeboten.<br><br>Läuft im Client <br>(Web-App, Fachverfahren, Organisationssoftware).<br><br>Verschlüsselt und entschlüsselt Ende-zu-Ende, verwaltet Schlüssel")
 
         Container(webapp, "d-box Web-App", "", "Läuft in verbreiteten (auch mobilen) Web-Browsern.<br><br>Fall-Back für Organisationen und Behörden, wenn keine Software verfügbar ist.")
-        Container(postfach, "d-box Server","", "Implementierung der d-Box-Funktionalität <br>(Nachrichtenaustausch, Anhänge, Nachweise, ...)")
+        Container(server, "d-box Server","", "Implementierung der d-Box-Funktionalität <br>(Nachrichtenaustausch, Anhänge, Nachweise, ...)")
     }
 
     Rel(org, orgsw, "arbeitet mit", $offsetX="-35")
@@ -28,17 +28,12 @@ C4Container
     Rel(behoerde, webapp, "liest und schreibt <br>Klartext-Nachrichten", "HTTPS", "", $offsetX="0", $offsetY="40")
     Rel(org, webapp, "liest und schreibt <br>Klartext-Nachrichten", "HTTPS", "", $offsetX="-5", $offsetY="37")
 
-    Rel(orgsw, sdk, "bindet ein <br>und stellt Funktionen in <br>der Software zur Verfügung",$offsetX="-110", $offsetY="-15")
-    Rel(fv, sdk, "bindet ein <br>und stellt Funktionen im <br>Fachverfahren zur Verfügung", $offsetX="-80", $offsetY="-10")
+    Rel(orgsw, sdk, "bindet ein <br>und stellt d-box Funktionen in <br>der Software zur Verfügung",$offsetX="-110", $offsetY="-15")
+    Rel(fv, sdk, "bindet ein <br>und stellt d-box Funktionen im <br>Fachverfahren zur Verfügung", $offsetX="-80", $offsetY="-10")
 
-    Rel(sdk, api, "überträgt <br>Chiffrat", "HTTPS", "", $offsetX="-20", $offsetY="10")
-    Rel(webapp, sdk, "bindet ein <br>und nutzt", $offsetX="-20", $offsetY="10")
-    Rel(api, postfach, "speichert und liest <br>Chiffrat")
+    Rel(sdk, api, "authentifiziert und <br>überträgt Chiffrat", "HTTPS", "", $offsetX="-35", $offsetY="-0")
+    Rel(webapp, sdk, "bindet ein <br>und stellt <br> d-box Funktionen <br>in der Webapp <br>zur Verfügung", $offsetX="-40", $offsetY="10")
+    Rel(api, server, "speichert und liest <br>Chiffrat")
 
     UpdateLayoutConfig($c4ShapeInRow="3")
 ```
-
-## Fehlende Elemente
-
-- Wo findet die Verschlüsselung statt?
-- Welche Daten werden in verschlüsselter Form übertragen?
