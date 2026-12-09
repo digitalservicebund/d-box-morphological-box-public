@@ -14,7 +14,7 @@ C4Container
     Container_Ext(orgsw, "Software der Organisation", "", "z.B. ERP, Flottenverwaltung<br><br>🔐 Nutzt das d-box Client SDK.")
     Container_Ext(fv, "Fachverfahren", "", "🔐 Nutzt das d-box Client SDK.")
 
-    System_Boundary(d_box, "d-box Server (Open Source, gehostet)") {
+    System_Boundary(d_box, "d-box Service (Open Source, gehostet)") {
         Container(webapp, "d-box Web-App", "", "Läuft in verbreiteten (auch mobilen) Web-Browsern.<br><br>Fall-Back für Organisationen und Behörden, wenn keine Software verfügbar ist <br>(hier nicht abgebildet).<br><br>🔐 Nutzt das d-box Client SDK.")
         Container(platzhalter_web_1, " ")
         Container(platzhalter_web_2, " ")
