@@ -25,3 +25,11 @@ Der Betreiber des Postfach-Backends hat in beiden Varianten keinen Zugriff auf I
 | **Variante 2** | Staatlich-föderierter Verbund (mehrere verbundene staatliche Betreiber) | E2EE bis Organisationsgrenze bzw. Endgerät der Bürger:in |
 
 Die beiden Varianten unterscheiden sich nur im Betriebsmodell.
+
+## Architekturdiagramme
+
+[components/container.md](components/container.md) zeigt die Container der d-box (C4 Ebene 2) in drei Diagrammen:
+
+1. **Überblick:** Clients, d-box Service (Web-App, API, Backend) und d-box Client SDK
+2. **Einbindung des Client SDK:** Überblick plus die Einbindung des SDK im Code der Clients (hellgrüne Pfeile)
+3. **Wahlweise Nutzung der Web-App:** Überblick plus die Nutzung der Web-App durch Mitarbeiter:innen und Sachbearbeiter:innen (hellblaue Pfeile)
