@@ -11,11 +11,11 @@ C4Container
     Person(behoerde, "Sachbearbeiter:in <br>in Behörde")
 
     Container_Ext(platzhalter, " ")
-    Container_Ext(orgsw, "Software der Organisation", "", "z.B. ERP, Flottenverwaltung<br><br>🔐 Nutzt das d-box Client SDK.")
-    Container_Ext(fv, "Fachverfahren", "", "🔐 Nutzt das d-box Client SDK.")
+    Container_Ext(orgsw, "Software der Organisation", "", "z.B. ERP, Flottenverwaltung<br><br>🔐 Nutzt das d-box Client SDK <br>zur Verschlüsselung.")
+    Container_Ext(fv, "Fachverfahren", "", "🔐 Nutzt das d-box Client SDK <br>zur Verschlüsselung.")
 
     System_Boundary(d_box, "d-box Service (Open Source, gehostet)") {
-        Container(webapp, "d-box Web-App", "", "Läuft in verbreiteten (auch mobilen) Web-Browsern.<br><br>Fall-Back für Organisationen und Behörden, wenn keine Software verfügbar ist <br>(hier nicht abgebildet).<br><br>🔐 Nutzt das d-box Client SDK.")
+        Container(webapp, "d-box Web-App", "", "Läuft in verbreiteten (auch mobilen) Web-Browsern.<br><br>Fall-Back für Organisationen und Behörden, wenn keine Software verfügbar ist <br>(hier nicht abgebildet).<br><br>🔐 Nutzt das d-box Client SDK <br>zur Verschlüsselung.")
         Container(platzhalter_web_1, " ")
         Container(platzhalter_web_2, " ")
         Container(platzhalter_api, " ")
@@ -26,7 +26,7 @@ C4Container
     }
 
     System_Boundary(d_box_sdk, "d-box SDK (Open Source Software)") {
-        Container(sdk, "d-box Client SDK/Library", "", "Wird als OpenSource-Produkt von d-box angeboten <br>und in Clients eingebunden.<br><br>Verschlüsselt und entschlüsselt Ende-zu-Ende, verwaltet Schlüssel")
+        Container(sdk, "🔐 d-box Client SDK/Library", "", "Wird als OpenSource-Produkt von d-box angeboten <br>und in Clients eingebunden.<br><br>🔐 Verschlüsselt und entschlüsselt Ende-zu-Ende, verwaltet Schlüssel")
     }
 
     Rel(org, orgsw, "arbeitet mit")
@@ -39,11 +39,19 @@ C4Container
     Rel(webapp, api, "authentifiziert und <br>überträgt Chiffrat", "HTTPS")
     Rel(api, backend, "speichert und liest <br>Chiffrat")
 
+    Rel(orgsw, sdk, "bindet im Code ein")
+    Rel(fv, sdk, "bindet im Code ein")
+    Rel(webapp, sdk, "bindet im Code ein")
+
     UpdateElementStyle(platzhalter, $bgColor="transparent", $borderColor="transparent", $fontColor="transparent")
     UpdateElementStyle(platzhalter_web_1, $bgColor="transparent", $borderColor="transparent", $fontColor="transparent")
     UpdateElementStyle(platzhalter_web_2, $bgColor="transparent", $borderColor="transparent", $fontColor="transparent")
     UpdateElementStyle(platzhalter_api, $bgColor="transparent", $borderColor="transparent", $fontColor="transparent")
     UpdateElementStyle(platzhalter_backend, $bgColor="transparent", $borderColor="transparent", $fontColor="transparent")
     UpdateElementStyle(platzhalter_backend_2, $bgColor="transparent", $borderColor="transparent", $fontColor="transparent")
+    UpdateElementStyle(sdk, $bgColor="lightgreen", $borderColor="green", $fontColor="black")
+    UpdateRelStyle(orgsw, sdk, $lineColor="lightgreen", $textColor="lightgreen")
+    UpdateRelStyle(fv, sdk, $lineColor="lightgreen", $textColor="lightgreen")
+    UpdateRelStyle(webapp, sdk, $lineColor="lightgreen", $textColor="lightgreen")
     UpdateLayoutConfig($c4ShapeInRow="3")
 ```
