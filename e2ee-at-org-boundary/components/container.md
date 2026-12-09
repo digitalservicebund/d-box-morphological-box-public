@@ -55,3 +55,14 @@ C4Container
     UpdateRelStyle(webapp, sdk, $lineColor="lightgreen", $textColor="lightgreen")
     UpdateLayoutConfig($c4ShapeInRow="3")
 ```
+
+## Legende
+
+| Darstellung | Bedeutung |
+|---|---|
+| Dunkelblaue Personen | Nutzer:innen der d-box-Funktionalität
+| Grauer Container | Extern, nicht von d-box bereitgestellt |
+| Blauer Container | Intern, von d-box bereitgestellt |
+| 🔐 | Ver- und entschlüsselt mit dem d-box Client SDK. Terminiert die Ende-zu-Ende-Verschlüsselung |
+| Hellgrüner Container | Das d-box Client SDK betreffend, von d-box bereitgestellt. |
+| Gestrichelter Rahmen | Systemgrenze |
