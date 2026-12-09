@@ -16,7 +16,12 @@ C4Container
 
     System_Boundary(d_box, "d-box Server (Open Source, gehostet)") {
         Container(webapp, "d-box Web-App", "", "Läuft in verbreiteten (auch mobilen) Web-Browsern.<br><br>Fall-Back für Organisationen und Behörden, wenn keine Software verfügbar ist <br>(hier nicht abgebildet).<br><br>🔐 Nutzt das d-box Client SDK.")
+        Container(platzhalter_web_1, " ")
+        Container(platzhalter_web_2, " ")
+        Container(platzhalter_api, " ")
         Container(api, "d-box API", "", "Öffentliche Schnittstelle<br><br>Stellt spezifizierte d-Box-Funktionalität kontrolliert für Clients bereit.")
+        Container(platzhalter_backend, " ")
+        Container(platzhalter_backend_2, " ")
         Container(backend, "d-box Backend","", "Implementierung der d-Box-Funktionalität <br>(Nachrichtenaustausch, Anhänge, Nachweise, ...)")
     }
 
@@ -29,11 +34,16 @@ C4Container
 
     Rel(person, webapp, "liest und schreibt <br>Klartext-Nachrichten", "HTTPS")
 
-    Rel(orgsw, api, "authentifiziert und <br>überträgt Chiffrat", "HTTPS", "", $offsetY="-40")
-    Rel(fv, api, "authentifiziert und <br>überträgt Chiffrat", "HTTPS", "", $offsetY="-40")
-    Rel(webapp, api, "authentifiziert und <br>überträgt Chiffrat", "HTTPS", "", $offsetX="-40")
-    Rel(api, backend, "speichert und liest <br>Chiffrat", "", "", $offsetX="-40")
+    Rel(orgsw, api, "authentifiziert und <br>überträgt Chiffrat", "HTTPS")
+    Rel(fv, api, "authentifiziert und <br>überträgt Chiffrat", "HTTPS")
+    Rel(webapp, api, "authentifiziert und <br>überträgt Chiffrat", "HTTPS")
+    Rel(api, backend, "speichert und liest <br>Chiffrat")
 
     UpdateElementStyle(platzhalter, $bgColor="transparent", $borderColor="transparent", $fontColor="transparent")
+    UpdateElementStyle(platzhalter_web_1, $bgColor="transparent", $borderColor="transparent", $fontColor="transparent")
+    UpdateElementStyle(platzhalter_web_2, $bgColor="transparent", $borderColor="transparent", $fontColor="transparent")
+    UpdateElementStyle(platzhalter_api, $bgColor="transparent", $borderColor="transparent", $fontColor="transparent")
+    UpdateElementStyle(platzhalter_backend, $bgColor="transparent", $borderColor="transparent", $fontColor="transparent")
+    UpdateElementStyle(platzhalter_backend_2, $bgColor="transparent", $borderColor="transparent", $fontColor="transparent")
     UpdateLayoutConfig($c4ShapeInRow="3")
 ```
