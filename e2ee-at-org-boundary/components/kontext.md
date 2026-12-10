@@ -10,7 +10,7 @@ C4Context
     Person(person, "Privatperson")
     Person(behoerde, "Sachbearbeiter:in, Behörde", "auch Justiz")
 
-    System_Ext(backend_dez, "Dezentrale Postfach-Backends")
+    System_Ext(orgsw, "Organisationssoftware", "z.B. ERP, Flottenverwaltung; nutzt das SDK")
     System(dbox, "d-box", "Postfach-Zugang, SDK, Postfach-Backend")
     System_Ext(fach, "Fachverfahren und Fachportale", "nutzen das SDK")
 
@@ -22,8 +22,9 @@ C4Context
     Rel(org, dbox, "nutzt")
     Rel(behoerde, dbox, "nutzt")
     Rel(behoerde, fach, "nutzt")
+    Rel(org, orgsw, "nutzt")
     Rel(fach, dbox, "nutzen", "", "", $offsetX="-10", $offsetY="10")
-    BiRel(dbox, backend_dez, "Föderation", "", "", $offsetX="-30", $offsetY="10")
+    Rel(orgsw, dbox, "nutzt", "", "", $offsetX="-30", $offsetY="10")
     Rel(dbox, idp, "Authentisierung")
     Rel(dbox, dienste, "Quittung, Benachrichtigung")
     BiRel(dbox, fremd, "Konverter, Fassade")
