@@ -11,6 +11,7 @@ Die Diagramme werden als [Mermaid](https://mermaid.js.org/syntax/c4.html) in Mar
 
 Weitere Dateien:
 
+- [betriebsmodelle.md](betriebsmodelle.md): Schnitt der Postfach-Backends im Vergleich, je Teilnehmendengruppe (ZaPuK, Neo), je Verwaltungsbereich und zentral
 - [Komponentenuebersicht.md](Komponentenuebersicht.md): Komponenten der Zielarchitektur mit ADRs und wiederverwendbaren Lösungen
 - [mvp-kfz-steuer.md](mvp-kfz-steuer.md): MVP-Scope für den Anwendungsfall Kfz-Steuerbescheid
 
