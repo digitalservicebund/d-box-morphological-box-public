@@ -34,7 +34,7 @@ C4Context
 
 ## Föderierte d-box
 
-Erweiterung der Kontextsicht: Statt eines einzelnen Systems besteht die d-box aus mehreren föderierten d-box-Elementen, darunter zwei d-box-Elemente von Behörden. Das Fachverfahren in Behörde A spricht mit der d-box Behörde A, das Fachverfahren in Behörde B mit der d-box Behörde B; Organisationssoftware A und B sowie Privatpersonen nutzen die d-box Service. Ein eigenes d-box-Element für Organisationen gibt es nicht. Die Elemente tauschen Nachrichten über die Föderation aus (Matrix Server-Server API). Nur die d-box Service ist an ID-Provider, externe Dienste sowie Fremd- und Altsysteme angebunden.
+Erweiterung der Kontextsicht: Statt eines einzelnen Systems besteht die d-box aus mehreren föderierten d-box-Elementen, darunter zwei d-box-Elemente von Behörden. Das Fachverfahren in Behörde A spricht mit der d-box Behörde A, das Fachverfahren in Behörde B mit der d-box Behörde B; Organisationssoftware A und B sowie Privatpersonen nutzen die d-box Service. Ein eigenes d-box-Element für Organisationen gibt es nicht. Die Elemente tauschen Nachrichten über die Föderation aus (Server-Server). Nur die d-box Service ist an ID-Provider, externe Dienste sowie Fremd- und Altsysteme angebunden.
 
 ```mermaid
 C4Context
@@ -91,9 +91,9 @@ C4Context
     Rel(fach_a, dbox_beh_a, "nutzt")
     Rel(fach_b, dbox_beh_b, "nutzt")
 
-    BiRel(dbox_beh_a, dbox_beh_b, "Föderation", "Matrix Server-Server API")
-    BiRel(dbox_service, dbox_beh_a, "Föderation", "Matrix Server-Server API")
-    BiRel(dbox_service, dbox_beh_b, "Föderation", "Matrix Server-Server API")
+    BiRel(dbox_beh_a, dbox_beh_b, "Föderation", "Server-Server")
+    BiRel(dbox_service, dbox_beh_a, "Föderation", "Server-Server")
+    BiRel(dbox_service, dbox_beh_b, "Föderation", "Server-Server")
 
     Rel(dbox_service, idp, "Authentisierung")
     Rel(dbox_service, dienste, "Quittung, Benachrichtigung")
