@@ -1,6 +1,6 @@
 # Developing
 
-The CSV format is checked automatically before each commit via [lefthook](https://github.com/evilmartians/lefthook). After cloning, install lefthook and activate the hooks once:
+The CSV format, Mermaid diagrams and local Markdown links are checked automatically before each commit via [lefthook](https://github.com/evilmartians/lefthook). After cloning, install lefthook and activate the hooks once:
 
 ```sh
 lefthook install

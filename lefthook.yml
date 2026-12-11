@@ -1,20 +1,25 @@
 pre-commit:
+  parallel: true
   commands:
     check-csv:
       glob: "*.csv"
       exclude:
         - "tools/check_csv/tests/fixtures/**"
       run: tools/check_csv/check_csv.sh {staged_files}
-
-pre-push:
-  commands:
-    test-check-csv:
-      run: tools/check_csv/tests/run_tests.sh
-    test-check-mermaid:
-      run: tools/check_mermaid/tests/run_tests.sh
     check-mermaid:
-      run: tools/check_mermaid/check_mermaid.sh
-    test-check-links:
-      run: tools/check_links/tests/run_tests.sh
+      glob: "*.md"
+      exclude:
+        - "sources/**"
+        - "tools/check_mermaid/tests/fixtures/**"
+      run: tools/check_mermaid/check_mermaid.sh {staged_files}
     check-links:
       run: tools/check_links/check_links.sh
+    test-check-csv:
+      glob: "tools/check_csv/**"
+      run: tools/check_csv/tests/run_tests.sh
+    test-check-mermaid:
+      glob: "tools/check_mermaid/**"
+      run: tools/check_mermaid/tests/run_tests.sh
+    test-check-links:
+      glob: "tools/check_links/**"
+      run: tools/check_links/tests/run_tests.sh

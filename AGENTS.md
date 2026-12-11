@@ -18,6 +18,15 @@ tools/check_csv/check_csv.sh
 
 Pass `existing_solutions.csv` explicitly to check it; the default is `morph_box.csv`.
 
+After editing Markdown files, also run the Mermaid and link checkers (both run as lefthook pre-commit hooks as well):
+
+```sh
+tools/check_mermaid/check_mermaid.sh <edited .md files>
+tools/check_links/check_links.sh
+```
+
+`check_mermaid.sh` validates the C4 subset of Mermaid used in `e2ee-at-org-boundary/components/`. `check_links.sh` validates local links in all tracked Markdown files; run it also after renaming, moving or deleting any file, since that can break links in unchanged files. If you change a checker under `tools/`, run its `tests/run_tests.sh`.
+
 ## Core rules
 
 - Work primarily in `morph_box.csv`.
