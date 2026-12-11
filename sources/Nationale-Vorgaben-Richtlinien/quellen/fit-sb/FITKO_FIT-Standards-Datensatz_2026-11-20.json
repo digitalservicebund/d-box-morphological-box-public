@@ -1,0 +1,5329 @@
+[
+  {
+    "funder": "IT-Planungsrat",
+    "contactInformation": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "developer": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "steeringCommittee": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "operator": {
+      "organisation": "FITKO",
+      "url": "https://www.dcat-ap.de",
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": "govdata@fitko.de"
+    },
+    "productOwner": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "initiator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "docsUrl": "",
+    "apiSpecUrl": "",
+    "name": "DCAT-AP.de",
+    "shortDescription": "**DCAT-AP.de** ist der Metadatenstandard für den Austausch von allgemeinen offenen Verwaltungsdaten (Open Data).",
+    "sourceCodeUrl": "",
+    "status": "regelbetrieb",
+    "tags": [
+      {
+        "name": "status",
+        "status": "regelbetrieb",
+        "value": "regelbetrieb"
+      },
+      {
+        "name": "type",
+        "type": "Datenaustausch-Standard",
+        "value": "Datenaustausch-Standard"
+      },
+      {
+        "name": "slug_master",
+        "slug": "dcat_ap_de",
+        "value": "dcat_ap_de"
+      }
+    ],
+    "initialized": true,
+    "text": "# Überblick\n\n**DCAT-AP.de** ist der Metadatenstandard für den Austausch von allgemeinen offenen Verwaltungsdaten (Open Data).\n\nDCAT-AP.de ist dabei die nationale Ableitung des europäischen IT-Standards DCAT-AP, der Grundlage für den Datenaustausch auf europäischer Ebene ist. Sie stellt eine direkte Kompatibilität zum EU-Standard sicher und ist für den Datenaustausch im GovData-Verbund verpflichtend zu nutzen.\n\nDie Spezifikation und die ergänzenden Artefakte regeln verbindlich, wie Daten auf dezentraler Seite auszuzeichnen und zur zentralen deutschlandweiten Bereitstellung im GovData-Portal anzuliefern sind.\n\nDie vorliegende Version wurde von der Fachgruppe GovData beschlossen. Die Beschlussvorlage erarbeitete die Unterarbeitsgruppe DCAT-AP.de in mehreren Online-Abstimmungsrunden. Dabei wurden auch zahlreiche [Änderungsanträge](https://github.com/GovDataOfficial/DCAT-AP.de) begutachtet.\n\n# Beschlüsse\n\n[Beschluss 2018/30 - verbindliche Nutzung des Interoperabilitätsstandards \"DCAT-AP in der Ausprägung DCAT-AP.de\"](https://www.it-planungsrat.de/beschluss/beschluss-2018-30)\n\n[Beschluss 2018/11 - Standardisierungsbedarf zur Metadatenstruktur für offene Verwaltungsdaten](https://www.it-planungsrat.de/beschluss/beschluss-2018-11)\n\n[//]: <> (Kommentar # Termine \"bevorstehend/geplant\"_n.v._# Termine historisch_n.v.)\n\n# Weiterführende Informationen\n\n[Website des Föderalen IT-Standards DCAT-AP.DE](https://www.dcat-ap.de)\n\n[GovData Portal](https://www.govdata.de/)\n\n[DCAT-AP - Data Catalogue Vocabulary - Application Profile](https://joinup.ec.europa.eu/collection/semic-support-centre/solution/dcat-application-profile-data-portals-europe)",
+    "childResources": [
+      {
+        "name": "DCAT-AP.de",
+        "slug": "dcat_ap_de"
+      },
+      {
+        "name": "ReportDCAT-AP.de",
+        "slug": "report_dcat_ap_de"
+      }
+    ],
+    "support": [
+      {
+        "title": "Änderungsmanagement (GovData)",
+        "url": "https://github.com/GovDataOfficial/DCAT-AP.de/"
+      },
+      {
+        "title": "Änderungsmanagement (Opencode)",
+        "url": "https://gitlab.opencode.de/fitko/govdata/dcat-ap.de"
+      }
+    ],
+    "artefacts": [
+      {
+        "title": null,
+        "name": "artefaktSpec",
+        "url": "https://www.dcat-ap.de/def/dcatde/3.0/spec/",
+        "license": "CC-0"
+      },
+      {
+        "title": null,
+        "name": "artefaktDocumentation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktTestumgebung",
+        "url": "https://www.itb.ec.europa.eu/shacl/dcat-ap.de/upload",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktRefImplementation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktBetriebskonzept",
+        "url": "https://www.it-planungsrat.de/fileadmin/beschluesse/2018/Beschluss2018-30_TOP12_Anlage1_DCAD_AP.pdf",
+        "license": "CC-BY"
+      },
+      {
+        "title": null,
+        "name": "Metadatenschema",
+        "url": "https://www.govdata.de/metadatenschema",
+        "license": null
+      },
+      {
+        "title": null,
+        "name": "Vokabulare und Dokumente",
+        "url": "https://www.dcat-ap.de/def/",
+        "license": null
+      },
+      {
+        "title": null,
+        "name": "Konventionenhandbuch",
+        "url": "https://www.dcat-ap.de/def/dcatde/2.0/implRules/",
+        "license": "CC-BY"
+      }
+    ],
+    "slugMaster": "dcat_ap_de",
+    "logo": {
+      "path": "https://docs.fitko.de/img/fit-standards/icons/dcat_ap_de.png",
+      "title": "Logo DCAT-AP.de"
+    },
+    "slug": "dcat_ap_de",
+    "artefactNames": [
+      "artefaktSpec",
+      "artefaktDocumentation",
+      "artefaktTestumgebung",
+      "artefaktRefImplementation",
+      "artefaktBetriebskonzept"
+    ],
+    "framework": {
+      "id": "RDF"
+    },
+    "liability": [
+      {
+        "liability": "Verbindlich (IT-PLR)",
+        "date": "2018-12-31",
+        "url": "https://www.it-planungsrat.de/beschluss/beschluss-2018-30"
+      }
+    ],
+    "dateLastUpdate": "2024-06-10T00:00:00Z",
+    "dateLastUpdateProject": null,
+    "contextRelation": [
+      "C2G",
+      "G2G",
+      "B2G"
+    ],
+    "contextContent": [
+      "Nicht definiert"
+    ]
+  },
+  {
+    "funder": "",
+    "contactInformation": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "developer": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "steeringCommittee": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "operator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "productOwner": {
+      "organisation": "115-Verbund",
+      "url": "https://www.115.de/",
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": ""
+    },
+    "initiator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "docsUrl": "",
+    "apiSpecUrl": "",
+    "name": "Interoperabler Support-Datenaustausch",
+    "shortDescription": "Der wachsenden Supportbedarf bei Onlinediensten macht einen besseren Austausch zwischen Ticket-Systemen notwendig. Das Projekt \"Interoperabler Support-Datenaustausch\" soll mögliche Lösungen entwickeln.",
+    "sourceCodeUrl": "",
+    "status": "bedarfsmeldung",
+    "tags": [
+      {
+        "name": "status",
+        "status": "bedarfsmeldung",
+        "value": "bedarfsmeldung"
+      },
+      {
+        "name": "type",
+        "type": "datenaustausch",
+        "value": "datenaustausch"
+      },
+      {
+        "name": "slug_master",
+        "slug": "",
+        "value": ""
+      }
+    ],
+    "initialized": true,
+    "text": "# Überblick\n\nMit dem wachsenden Angebot an Onlinediensten für Verwaltungsleisten steigen auch die Unterstützungs- und Supportanfragen von Bürgerinnen und Bürgern. Vor allem durch EFA-Onlinedienste wird dadurch immer stärker eine organisations- und länderübergreifende Bearbeitung und Nachverfolgung von Supportanfragen erforderlich. Aufgrund der fehlenden Interoperabilität der Support- und Ticketsysteme zeichnet sich der derzeitige Austausch von Supportinformationen jedoch durch Medienbrüche und hohe manuelle Aufwände aus.\n\nUm diesem Bedarf eines interoperablen Austausch von Supportdaten zu begegnen, wurde unter Beteiligung des Bundesministeriums des Innern und für Heimat (BMI), des FITKO-Produktmanagement 115, sowie der Länder Berlin (BE), Hessen (HE) und Niedersachsen (NI) die Maßnahme „Interoperabler Support-Datenaustausch“ (28. AL-Runde des IT-Planungsrats, TOP 9, 05.12.2023) durchgeführt. Die AL-Runde hat in ihrer Sitzung vom 08.10.2024 den beschrieben Bedarf anerkannt. Auf Grundlage der in einem Dokument (einem sog. Definition of Ready (DoR)) zusammengefassten Erkenntnisse soll in einem Folgeprojekt mögliche Lösungen ausgearbeitet werden.  \nIn einem ersten Schritt soll ein Datenmodell für den Datenaustausch als minimum viable product (MVP) entwickelt und konkrete Lösungsansätze im Rahmen eines Proof of Concepts (PoC) verprobt werden.\n\n# Beschlüsse\n\n[Beschluss AL-Runde 34. Sitzung 2024/13 - Interoperab-Support-Datenaustausch](https://www.it-planungsrat.de/beschluss/beschluss-2024-14-al)",
+    "childResources": [],
+    "support": [],
+    "artefacts": [
+      {
+        "title": null,
+        "name": "artefaktSpec",
+        "url": "",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktDocumentation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktTestumgebung",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktRefImplementation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktBetriebskonzept",
+        "url": "",
+        "license": ""
+      }
+    ],
+    "slugMaster": "",
+    "logo": null,
+    "slug": "interoperabler_support-datenaustausch",
+    "artefactNames": [
+      "artefaktSpec",
+      "artefaktDocumentation",
+      "artefaktTestumgebung",
+      "artefaktRefImplementation",
+      "artefaktBetriebskonzept"
+    ],
+    "framework": null,
+    "liability": [
+      {
+        "liability": "Nicht definiert",
+        "date": null,
+        "url": null
+      }
+    ],
+    "dateLastUpdate": "2024-10-14T00:00:00Z",
+    "contextRelation": [
+      "G2G"
+    ],
+    "contextContent": [
+      "undefined"
+    ]
+  },
+  {
+    "funder": "IT-Planungsrat",
+    "contactInformation": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "developer": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "steeringCommittee": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "operator": {
+      "organisation": "KoSIT",
+      "url": "https://www.xoev.de/osci",
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": "SichererTransport@finanzen.bremen.de"
+    },
+    "productOwner": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "initiator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "docsUrl": "",
+    "apiSpecUrl": "",
+    "name": "OSCI",
+    "shortDescription": "**OSCI** ist der Transportstandard für die einheitliche Übermittlung von Nachrichten in der IT-Infrastruktur für Fachverfahren der Verwaltung. OSCI steht für _Online Services Computer Interface._",
+    "sourceCodeUrl": "",
+    "status": "regelbetrieb",
+    "tags": [
+      {
+        "name": "status",
+        "status": "regelbetrieb",
+        "value": "regelbetrieb"
+      },
+      {
+        "name": "type",
+        "type": "Transport- und Sicherheits-Standard",
+        "value": "Transport- und Sicherheits-Standard"
+      },
+      {
+        "name": "slug_master",
+        "slug": "",
+        "value": ""
+      }
+    ],
+    "initialized": true,
+    "text": "# Überblick\n\n**OSCI** (Online Services Computer Interface) ist ein Transportstandard für die sichere, vertrauliche und rechtsverbindliche Übertragung elektronischer Daten im e-Government.\n\nEr definiert fachunabhängige Nachrichten, Nachrichtenmerkmale und Berichtsstrukturen, um eine automatisierte Weiterverarbeitung zu ermöglichen.\n\nDie Spezifikationen bildet verwaltungsspezifische, fachunabhängige Anforderungen an eine sichere, rechtsverbindliche, robuste und nachvollziehbare Datenübertragung ab.\n\nEs werden die klassischen Schutzziele Integrität, Authentizität, Vertraulichkeit und Nachvollziehbarkeit bei der Übermittlung von Nachrichten gewährleistet.\n\nOSCI findet insbesondere Einsatz in unsicheren Netzen wie dem Internet, bietet aber auch in sicheren Netzen ergänzende Funktionalitäten und sorgt für Interoperabilität.\n\n# Beschlüsse\n\nDieser IT-Standard ist vor der Gründung des IT-Planungsrats entstanden, sodass es keinen Beschluss dazu gibt.\n\nHinweis auf weiterführende Beschlüsse:\n\n[Beschluss 2025/18 - Eskalationsentscheidung OSCI und XTA](https://www.it-planungsrat.de/beschluss/beschluss-2025-18)\n\n[Beschluss 2022/30 - Handlungsempfehlungen Praxistest OSCI](https://www.it-planungsrat.de/beschluss/beschluss-2022-30)\n\n[Beschluss 2022/03 - flächendeckende Versorgung mit einer fachunabhängigen Infrastruktur zur sicheren Datenübermittlung](https://www.it-planungsrat.de/beschluss/beschluss-2022-03)\n\n# Weiterführende Informationen\n\n[Webseite des Föderalen IT-Standards OSCI](https://www.xoev.de/osci)\n\n[Liste von Implementierungen (Produkte/Dienste/Tools/...) des FIT-Standards OSCI](https://www.xoev.de/osci-xta/implementierungen-23235#osci-implementierungen)",
+    "childResources": [],
+    "support": [
+      {
+        "title": "Sprechstunden",
+        "url": "https://www.xoev.de/sicherertransport/sprechstunden"
+      }
+    ],
+    "artefacts": [
+      {
+        "title": null,
+        "name": "artefaktSpec",
+        "url": "https://www.xoev.de/osci/versionen",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktDocumentation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktTestumgebung",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktRefImplementation",
+        "url": "https://www.xoev.de/osci-xta/uebergreifende-hilfsmittel/referenzimplementierung-23333",
+        "license": "EUPL"
+      },
+      {
+        "title": null,
+        "name": "artefaktBetriebskonzept",
+        "url": "https://www.xoev.de/sicherertransport/betriebskonzept",
+        "license": "CC-BY"
+      },
+      {
+        "title": null,
+        "name": "OSCI Bibliothek",
+        "url": "https://www.xoev.de/osci/bibliothek",
+        "license": "EUPL"
+      },
+      {
+        "title": null,
+        "name": "Liste von Implementierungen OSCI",
+        "url": "https://www.xoev.de/sicherertransport/implementierungen",
+        "license": null
+      }
+    ],
+    "slugMaster": "",
+    "logo": null,
+    "slug": "osci",
+    "artefactNames": [
+      "artefaktSpec",
+      "artefaktDocumentation",
+      "artefaktTestumgebung",
+      "artefaktRefImplementation",
+      "artefaktBetriebskonzept"
+    ],
+    "framework": null,
+    "liability": [
+      {
+        "liability": "Empfohlen (IT-PLR)",
+        "date": "2022-03-09",
+        "url": "https://www.it-planungsrat.de/beschluss/beschluss-2022-03"
+      },
+      {
+        "liability": "Nicht definiert",
+        "date": null,
+        "url": null
+      }
+    ],
+    "dateLastUpdate": "2025-10-21T00:00:00Z",
+    "dateLastUpdateProject": null,
+    "contextRelation": [
+      "G2G"
+    ],
+    "contextContent": [
+      "Nicht definiert"
+    ]
+  },
+  {
+    "funder": "IT-Planungsrat",
+    "contactInformation": {
+      "organisation": "KoSIT",
+      "url": "https://www.xoev.de/string-latin-4813",
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": "kosit@finanzen.bremen.de"
+    },
+    "developer": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "steeringCommittee": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "operator": {
+      "organisation": "DIN e. V.",
+      "url": "https://www.din.de/de",
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": ""
+    },
+    "productOwner": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "initiator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "docsUrl": "",
+    "apiSpecUrl": "",
+    "name": "String.Latin - Lateinische Zeichen in UNICODE / DIN 91379",
+    "shortDescription": "Festlegung der Zeichen des internationalen Unicode Standards, die von allen IT-Verfahren der öffentlichen Verwaltung unterstützt werden müssen.",
+    "sourceCodeUrl": "",
+    "status": "regelbetrieb",
+    "tags": [
+      {
+        "name": "status",
+        "status": "regelbetrieb",
+        "value": "regelbetrieb"
+      },
+      {
+        "name": "type",
+        "type": "Zeichencodierung",
+        "value": "Zeichencodierung"
+      },
+      {
+        "name": "slug_master",
+        "slug": "",
+        "value": ""
+      }
+    ],
+    "initialized": true,
+    "text": "# Überblick\nBürger:innen haben einen Rechtsanspruch, dass ihre Namen korrekt dargestellt werden. \n\nDamit es bei der Verwendung von nicht gebräuchlichen diakritischen Zeichen bei digitalen Verwaltungsvorgängen nicht zu Problemen kommt und Einheitlichkeit gewahrt ist, hat der IT-Planungsrat den Föderalen IT-Standard \"**Lateinische Zeichen in UNICODE**\" entwickelt. \n\nDieser definiert die Zeichen, die von IT-Verfahren zu unterstützen sind. Mit der DIN 91379 hat der IT-Planungsrat bereits einen Nachfolgestandard festgelegt, der ab 1. November 2024 verbindlich ist.\n\n[//]: <> (Quelle: https://git.fitko.de/foederale-it/standardisierungsagenda/standards/-/issues/9)\n\n# Beschlüsse\n\n[2022/51 – String.Latin](https://www.it-planungsrat.de/beschluss/beschluss-2022-51)\n\n[2019/53 – Umsetzung bis 01.11.2024](https://www.it-planungsrat.de/beschluss/beschluss-2019-53)\n\n[2019/16 – Anwendung DIN SPEC 91379](https://www.it-planungsrat.de/beschluss/beschluss-2019-16)\n\n[2017/41 – Einrichtung Fachgruppe String.Latin](https://www.it-planungsrat.de/beschluss/beschluss-2017-41)\n\n[//]: <> (Kommentar # Termine \"bevorstehend/geplant\"_n.v._# Termine historisch_n.v.)\n\n# Weiterführende Informationen\n\n[Webseite des Föderalen IT-Standards String.Latin / DIN 91379](https://www.xoev.de/string-latin-4813)",
+    "childResources": [],
+    "support": [],
+    "artefacts": [
+      {
+        "title": null,
+        "name": "artefaktSpec",
+        "url": "https://www.din.de/de/mitwirken/normenausschuesse/nia/veroeffentlichungen/wdc-beuth:din21:353496133",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktDocumentation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktTestumgebung",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktRefImplementation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktBetriebskonzept",
+        "url": "",
+        "license": ""
+      }
+    ],
+    "slugMaster": "",
+    "logo": null,
+    "slug": "string_latin",
+    "artefactNames": [
+      "artefaktSpec",
+      "artefaktDocumentation",
+      "artefaktTestumgebung",
+      "artefaktRefImplementation",
+      "artefaktBetriebskonzept"
+    ],
+    "framework": null,
+    "liability": [
+      {
+        "liability": "Verbindlich (IT-PLR)",
+        "date": "2024-11-01",
+        "url": "https://www.it-planungsrat.de/beschluss/beschluss-2019-53"
+      },
+      {
+        "liability": "Nicht definiert",
+        "date": null,
+        "url": null
+      }
+    ],
+    "dateLastUpdate": "2024-05-01T00:00:00Z",
+    "contextRelation": [
+      "G2G",
+      "B2G",
+      "C2G"
+    ],
+    "contextContent": [
+      "undefined"
+    ]
+  },
+  {
+    "funder": "Bauministerkonferenz",
+    "contactInformation": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "developer": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "steeringCommittee": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "operator": {
+      "organisation": "XLeitstelle",
+      "url": "https://xleitstelle.de/",
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": "xleitstelle@gv.hamburg.de"
+    },
+    "productOwner": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "initiator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "docsUrl": "",
+    "apiSpecUrl": "",
+    "name": "XBau",
+    "shortDescription": "**XBau** ist der Föderale IT-Standard für die Kommunikation zwischen den Beteiligten in bauaufsichtlichen Verfahren. Architekten und Fachplaner erstellen",
+    "sourceCodeUrl": "",
+    "status": "regelbetrieb",
+    "tags": [
+      {
+        "name": "status",
+        "status": "regelbetrieb",
+        "value": "regelbetrieb"
+      },
+      {
+        "name": "type",
+        "type": "Datenaustausch-Standard",
+        "value": "Datenaustausch-Standard"
+      },
+      {
+        "name": "slug_master",
+        "slug": "xbau",
+        "value": "xbau"
+      }
+    ],
+    "initialized": true,
+    "text": "# Überblick\n\nMit Hilfe der Föderalen IT-Standards **XBau** und XPlanung werden die Prozesse und Regelungen des öffentlichen Baurechts in einer &quot;technischen Sprache&quot; beschrieben.\n\nZiel ist, den Datenaustausch und die Datennutzung im Bau- und Planungsbereich zu verbessern.\n\nXBau gibt eine Norm für die Struktur, den Inhalt und die Form von Daten im bauaufsichtlichen Verfahren vor.\n\nEs unterstützt die kooperative Planungsmethode [Building Information Modeling (BIM)](https://bmdv.bund.de/DE/Themen/Digitales/Building-Information-Modeling/BIM/building-information-modeling.html), indem es das bauordnungsrechtliche Genehmigungsverfahren zum Start des Lebenszyklus eines Bauvorhabens digital abbildet.\n\n# Beschlüsse\n\n[2017/37 - Standardisierungsagenda; Austausch im Bau- und Planungsbereich](https://www.it-planungsrat.de/beschluss/beschluss-2017-37)\n\n<br>\n\n# Weiterführende Informationen\n\n[Webseite des Föderalen IT-Standard XBau auf der Homepage XLeitstelle](https://xleitstelle.de/xbau)",
+    "childResources": [
+      {
+        "name": "XBau",
+        "slug": "xbau"
+      },
+      {
+        "name": "XPlanung",
+        "slug": "xplanung"
+      },
+      {
+        "name": "XBreitband / XTrasse",
+        "slug": "xbreitband"
+      },
+      {
+        "name": "XWärmeplan",
+        "slug": "xwaermeplan"
+      }
+    ],
+    "support": [
+      {
+        "title": "Änderungsmanagement",
+        "url": "https://xleitstelle.de/jira/XBau/tickets"
+      }
+    ],
+    "artefacts": [
+      {
+        "title": null,
+        "name": "artefaktSpec",
+        "url": "https://xleitstelle.de/xbau/releases-xbau",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktDocumentation",
+        "url": "https://xleitstelle.de/xbau",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktTestumgebung",
+        "url": "https://www.xplanungsplattform.de/xplan-validator/",
+        "license": "GFDL"
+      },
+      {
+        "title": null,
+        "name": "artefaktRefImplementation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktBetriebskonzept",
+        "url": "https://xleitstelle.de/leitstelle/betrieb_finanzierung",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "Handreichung",
+        "url": "https://xleitstelle.de/sites/default/files/2023-01/Handreichung_3_Auflage_2023-01-04.pdf",
+        "license": null
+      },
+      {
+        "title": null,
+        "name": "News",
+        "url": "https://xleitstelle.de/leitstelle/news-archiv/",
+        "license": null
+      }
+    ],
+    "slugMaster": "xbau",
+    "logo": {
+      "path": "https://docs.fitko.de/img/fit-standards/icons/logo-xbau.png",
+      "title": "Logo XBau"
+    },
+    "slug": "xbau",
+    "artefactNames": [
+      "artefaktSpec",
+      "artefaktDocumentation",
+      "artefaktTestumgebung",
+      "artefaktRefImplementation",
+      "artefaktBetriebskonzept"
+    ],
+    "framework": {
+      "id": "XÖV"
+    },
+    "liability": [
+      {
+        "liability": "Verbindlich (IT-PLR)",
+        "date": "2017-10-05",
+        "url": "https://www.it-planungsrat.de/beschluss/beschluss-2017-37"
+      },
+      {
+        "liability": "Nicht definiert",
+        "date": null,
+        "url": null
+      }
+    ],
+    "dateLastUpdate": "2026-01-13T00:00:00Z",
+    "dateLastUpdateProject": null,
+    "contextRelation": [
+      "C2G"
+    ],
+    "contextContent": [
+      "Nicht definiert"
+    ]
+  },
+  {
+    "funder": "IT-Planungsrat",
+    "contactInformation": {
+      "organisation": "Nortal",
+      "url": "https://docs.fitko.de/xbezahldienste/",
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": "xbezahldienste@nortal.com"
+    },
+    "developer": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "steeringCommittee": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "operator": {
+      "organisation": "KoSIT",
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": ""
+    },
+    "productOwner": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "initiator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "docsUrl": "",
+    "apiSpecUrl": "",
+    "name": "XBezahldienste",
+    "shortDescription": "**XBezahldienste** beschreibt eine standardisierte REST-Schnittstelle für Online-Zahlverfahren der öffentlichen Verwaltung. Im Fokus steht die Kommunikationsbeziehung zwischen (EfA-)Online-Diensten und Bezahldiensten im OZG-Kontext.",
+    "sourceCodeUrl": "",
+    "status": "regelbetrieb",
+    "tags": [
+      {
+        "name": "status",
+        "status": "regelbetrieb",
+        "value": "regelbetrieb"
+      },
+      {
+        "name": "type",
+        "type": "APIs",
+        "value": "APIs"
+      },
+      {
+        "name": "slug_master",
+        "slug": "",
+        "value": ""
+      }
+    ],
+    "initialized": true,
+    "text": "# Überblick\n\nDer Standard XBezahldienste beschreibt eine standardisierte [REST](https://de.wikipedia.org/wiki/Representational_State_Transfer)\\-Schnittstelle für die Kommunikationsbeziehung zwischen (EfA-)Online-Diensten und Bezahldiensten.&nbsp;  \nDie aktuelle Version steht allen Anwendern zur Verfügung. XBezahldienste ersetzt aktuelle und zukünftige proprietäre Einzellösungen für die benannte Kommunikationsbeziehung. Neben Kosteneinsparungen wird insbesondere die Interoperabilität der betroffenen Basiskomponenten der föderalen IT-Landschaft gefördert.  \nIm Rahmen der 42. Sitzung des IT-PLR wurde die Schnittstelle XBezahldienste zum offiziellen Standard erklärt.\n\n# Beschlüsse\n\n[2023/51 - XBezahldienste - Standard für Online-Zahlverfahren](https://www.it-planungsrat.de/beschluss/beschluss-2023-51)\n\n[2022/33 - IT-Standard XBezahldienste](https://www.it-planungsrat.de/beschluss/beschluss-2022-33)\n\n# Weiterführende Informationen\n\n[Webseite des Föderalen IT-Standards XBezahldienste](https://docs.fitko.de/xbezahldienste/)",
+    "childResources": [],
+    "support": [],
+    "artefacts": [
+      {
+        "title": null,
+        "name": "artefaktSpec",
+        "url": "https://docs.fitko.de/xbezahldienste/implementing-the-spec/intro",
+        "license": "CC-BY"
+      },
+      {
+        "title": null,
+        "name": "artefaktDocumentation",
+        "url": "https://docs.fitko.de/xbezahldienste/",
+        "license": "CC-BY"
+      },
+      {
+        "title": null,
+        "name": "artefaktTestumgebung",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktRefImplementation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktBetriebskonzept",
+        "url": "https://www.it-planungsrat.de/fileadmin/beschluesse/2023/Beschluss2023-51_XBezahldienste_Betriebskonzept.pdf",
+        "license": ""
+      }
+    ],
+    "slugMaster": "",
+    "logo": null,
+    "slug": "xbezahldienste",
+    "artefactNames": [
+      "artefaktSpec",
+      "artefaktDocumentation",
+      "artefaktTestumgebung",
+      "artefaktRefImplementation",
+      "artefaktBetriebskonzept"
+    ],
+    "framework": {
+      "id": "OpenAPI"
+    },
+    "liability": [
+      {
+        "liability": "Verbindlich (IT-PLR)",
+        "date": "2026-01-01",
+        "url": "https://www.it-planungsrat.de/beschluss/beschluss-2023-51"
+      },
+      {
+        "liability": "Nicht definiert",
+        "date": null,
+        "url": null
+      }
+    ],
+    "dateLastUpdate": "2026-11-19T00:00:00Z",
+    "dateLastUpdateProject": null,
+    "contextRelation": [
+      "C2G"
+    ],
+    "contextContent": [
+      "Nicht definiert"
+    ]
+  },
+  {
+    "funder": "",
+    "contactInformation": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "developer": {
+      "organisation": "]init[ AG",
+      "url": "https://xbildung.de/web/",
+      "name": null,
+      "phone": null,
+      "contactform": "https://xbildung.de/web/contact",
+      "mail": "beteiligung@xbildung.de"
+    },
+    "steeringCommittee": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "operator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "productOwner": {
+      "organisation": "Ministerium für Infrastruktur und Digitales des Landes Sachsen-Anhalt für das Themenfeld Bildung",
+      "url": "https://xbildung.de/web/",
+      "name": null,
+      "phone": null,
+      "contactform": "https://xbildung.de/web/contact",
+      "mail": "poststelle-mid@sachsen-anhalt.de"
+    },
+    "initiator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "docsUrl": "",
+    "apiSpecUrl": "",
+    "name": "XBildung",
+    "shortDescription": "Als **XBildung** wird ein übergreifender Datenaustauschstandard bezeichnet, der das gesamte Bildungswesen in den Blick nimmt.",
+    "sourceCodeUrl": "",
+    "status": "betriebsüberführung",
+    "tags": [
+      {
+        "name": "status",
+        "status": "betriebsüberführung",
+        "value": "betriebsüberführung"
+      },
+      {
+        "name": "type",
+        "type": "Datenaustausch-Standard",
+        "value": "Datenaustausch-Standard"
+      },
+      {
+        "name": "slug_master",
+        "slug": "xbildung",
+        "value": "xbildung"
+      }
+    ],
+    "initialized": true,
+    "text": "# Überblick\n\nAls XBildung wird ein föderaler IT-Standard bezeichnet, der das gesamte Bildungswesen in den Blick nimmt.\n\nDas Ziel des Vorhabens ist es, dass Akteur:innen im Bildungswesen (z.B. Hochschulen, Schulen, Bildungsträger) elektronische Daten standardisiert untereinander austauschen, um sowohl Bildungsteilnehmer:innen als auch die genannten Akteur:innen zu entlasten (weniger analoge Nachweise, Fehlerreduktion, schnellere (Prüf-)Verfahren etc.).\n\nXBildung als IT-Standard bildet eine inhaltliche Klammer um die Teilmodule XHochschule, XSchule und XBerufsbildung und regelt diejenigen Aspekte, die für mindestens zwei Teilmodule und damit übergreifend relevant sind. Konkret definiert der Datenaustauschstandard semantische und fachlich übergreifende Bausteine zur Wiederverwendung wie die Klasse &quot;Dokument&quot;.\n\nAls Vorhaben der Federführer im Themenfeld Bildung, des Landes Sachsen-Anhalt und des Bundesministeriums für Bildung und Forschung, wurde der Standardisierungsbedarf beschrieben und mit Interessensgruppen in virtuellen Arbeitskreisen abgestimmt.\n\nDer IT-Planungsrat hat in seiner 48. Sitzung die verbindliche Nutzung von XBildung mit Beginn des Jahres 2029 für den Anwendungsbereich „digitale Zeugnisausstellung“ auf Basis der verfügbaren Spezifikationen im Geltungsbereich deutscher Schulen, Hochschulen und zuständiger Stellen nach HWO und BBiG mit einem Übergangszeitraum von zwei Jahren ab 2027 beschlossen.\n\n# Beschlüsse\n\n[2025/43 Verbindlichkeit von XBildung](https://www.it-planungsrat.de/beschluss/b-2025-43-it)\n\n[2021/41 IT-Standard XBildung](https://www.it-planungsrat.de/beschluss/beschluss-2021-41)\n\n# Weiterführende Informationen\n\n[Website des Föderalen IT-Standards XBildung](https://xbildung.de/web/)\n\n[Aktueller Stand im Standardisierungspfad](https://xbildung.de/web/standardisierungspfad)\n\n[Spezifikationsübersicht](https://xbildung.de/web/spezifikation)",
+    "childResources": [
+      {
+        "name": "XBildung",
+        "slug": "xbildung"
+      },
+      {
+        "name": "XHochschule",
+        "slug": "xhochschule"
+      },
+      {
+        "name": "XBerufsbildung",
+        "slug": "xberufsbildung"
+      },
+      {
+        "name": "XSchule",
+        "slug": "xschule"
+      }
+    ],
+    "support": [
+      {
+        "title": "Änderungsmanagement",
+        "url": "https://github.com/ThemenfeldBildung/XBildung/issues"
+      },
+      {
+        "title": "Beteiligungsverfahren",
+        "url": "https://xbildung.de/web/Beteiligungsverfahren"
+      }
+    ],
+    "artefacts": [
+      {
+        "title": null,
+        "name": "artefaktSpec",
+        "url": "https://www.xrepository.de/details/urn:xoev-de:xbildung-de:def:standard:xbildung",
+        "license": "CC-BY"
+      },
+      {
+        "title": null,
+        "name": "artefaktDocumentation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktTestumgebung",
+        "url": "https://www.itb.ec.europa.eu/xbildung/upload",
+        "license": "EUPL"
+      },
+      {
+        "title": null,
+        "name": "artefaktRefImplementation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktBetriebskonzept",
+        "url": "",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "Bedarfsbescheibung",
+        "url": "https://xbildung.de/def/req/1.0/Bedarfsbeschreibung_XBildung.pdf",
+        "license": "CC-BY"
+      },
+      {
+        "title": null,
+        "name": "Quelltext",
+        "url": "https://github.com/ThemenfeldBildung/XBildung",
+        "license": "CC-BY"
+      },
+      {
+        "title": null,
+        "name": "Konformitätskriterienprüfung",
+        "url": "https://fs.fitko.opendesk.live/s/kJGTinsS4pcMPcJ",
+        "license": null
+      }
+    ],
+    "slugMaster": "xbildung",
+    "logo": {
+      "path": "https://docs.fitko.de/img/fit-standards/icons/XBD_Logo_DE.svg",
+      "title": "Logo XBildung"
+    },
+    "slug": "xbildung",
+    "artefactNames": [
+      "artefaktSpec",
+      "artefaktDocumentation",
+      "artefaktTestumgebung",
+      "artefaktRefImplementation",
+      "artefaktBetriebskonzept"
+    ],
+    "framework": {
+      "id": "XÖV"
+    },
+    "liability": [
+      {
+        "liability": "Verbindlich (IT-PLR)",
+        "date": "2029-01-01",
+        "url": "https://www.it-planungsrat.de/beschluss/b-2025-43-it"
+      }
+    ],
+    "dateLastUpdate": "2025-12-18T00:00:00Z",
+    "dateLastUpdateProject": null,
+    "contextRelation": [
+      "C2G",
+      "G2G",
+      "B2G"
+    ],
+    "contextContent": [
+      "Nicht definiert"
+    ]
+  },
+  {
+    "funder": "IT-Planungsrat",
+    "contactInformation": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "developer": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "steeringCommittee": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "operator": {
+      "organisation": "FITKO",
+      "url": "https://fimportal.de",
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": "ticket@fimportal.de"
+    },
+    "productOwner": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "initiator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "docsUrl": "",
+    "apiSpecUrl": "",
+    "name": "XDatenfelder (FIM)",
+    "shortDescription": "Mit **XDatenfelder** steht ein Föderaler IT-Standard zum Datenaustausch der FIM-Ergebnisse im Baustein Datenfelder zur Verfügung.",
+    "sourceCodeUrl": "",
+    "status": "regelbetrieb",
+    "tags": [
+      {
+        "name": "status",
+        "status": "regelbetrieb",
+        "value": "regelbetrieb"
+      },
+      {
+        "name": "type",
+        "type": "Datenaustausch-Standard",
+        "value": "Datenaustausch-Standard"
+      },
+      {
+        "name": "slug_master",
+        "slug": "",
+        "value": ""
+      }
+    ],
+    "initialized": true,
+    "text": "# Überblick\nMit XDatenfelder steht ein Föderaler IT-Standard zum Datenaustausch der FIM-Ergebnisse im Baustein Datenfelder zur Verfügung. \n\nAntragsdaten im föderalen Kontext werden strukturiert erstellt und für einen tool- und herstellerunabhängigen Austausch bereitgestellt.\n\n[//]: <> (Quelle: https://www.fitko.de/produktmanagement/fim)\n\n# Beschlüsse\n\n[2019/15 - XÖV-Standard für FIM: XDatenfelder](https://www.it-planungsrat.de/beschluss/beschluss-2019-15)\n\n[2018/44 - XÖV-Standard \"XDatenfelder\"](https://www.it-planungsrat.de/beschluss/beschluss-2018-44)\n\n[//]: <> (Kommentar # Termine \"bevorstehend/geplant\"_n.v._# Termine historisch_n.v.)\n\n# Weiterführende Informationen\n\n[Der Föderale IT-Standard XDatenfelder im XRepository](https://www.xrepository.de/details/urn:xoev-de:fim:standard:xdatenfelder)",
+    "childResources": [],
+    "support": [],
+    "artefacts": [
+      {
+        "title": null,
+        "name": "artefaktSpec",
+        "url": "https://www.xrepository.de/details/urn:xoev-de:fim:standard:xdatenfelder",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktDocumentation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktTestumgebung",
+        "url": "https://fimportal.de/tools/check-xdf3",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktRefImplementation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktBetriebskonzept",
+        "url": "https://www.xrepository.de/api/xrepository/urn:xoev-de:fim:standard:xdatenfelder:dokumentation:XDatenfelder_Pflegekonzept__Stand_18.01.2019_",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "Alle Arbeitsmittel",
+        "url": "https://fimportal.de/arbeitsmittel#datenfelder",
+        "license": null
+      },
+      {
+        "title": null,
+        "name": "Fachkonzept",
+        "url": "https://fimportal.de/assets/datenfelder_fachkonzept.pdf?version=2",
+        "license": null
+      }
+    ],
+    "slugMaster": "",
+    "logo": null,
+    "slug": "xdatenfelder",
+    "artefactNames": [
+      "artefaktSpec",
+      "artefaktDocumentation",
+      "artefaktTestumgebung",
+      "artefaktRefImplementation",
+      "artefaktBetriebskonzept"
+    ],
+    "framework": {
+      "id": "XÖV"
+    },
+    "liability": [
+      {
+        "liability": "Verbindlich (IT-PLR)",
+        "date": "2019-07-01",
+        "url": "https://www.it-planungsrat.de/beschluss/beschluss-2019-15"
+      },
+      {
+        "liability": "Nicht definiert",
+        "date": null,
+        "url": null
+      }
+    ],
+    "dateLastUpdate": "2025-06-24T00:00:00Z",
+    "dateLastUpdateProject": null,
+    "contextRelation": [
+      "G2G"
+    ],
+    "contextContent": [
+      "Nicht definiert"
+    ]
+  },
+  {
+    "funder": "IT-Planungsrat",
+    "contactInformation": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "developer": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "steeringCommittee": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "operator": {
+      "organisation": "KoSIT",
+      "url": "https://www.xoev.de/xdomea-19097",
+      "name": null,
+      "phone": null,
+      "contactform": "https://www.xoev.de/xdomea/kontakt-mit-dem-betreiber-19406",
+      "mail": "info@xdomea.de"
+    },
+    "productOwner": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "initiator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "docsUrl": "",
+    "apiSpecUrl": "",
+    "name": "xdomea",
+    "shortDescription": "**xdomea** ist ein verbindlicher Föderaler IT-Standard zum IT-gestützten Austausch und zur Aussonderung von Akten, Vorgängen und Dokumenten.",
+    "sourceCodeUrl": "",
+    "status": "regelbetrieb",
+    "tags": [
+      {
+        "name": "status",
+        "status": "regelbetrieb",
+        "value": "regelbetrieb"
+      },
+      {
+        "name": "type",
+        "type": "Datenaustausch-Standard",
+        "value": "Datenaustausch-Standard"
+      },
+      {
+        "name": "slug_master",
+        "slug": "",
+        "value": ""
+      }
+    ],
+    "initialized": true,
+    "text": "# Überblick\n\nMit **xdomea** steht ein verbindlicher IT-Standard zur Verfügung, mit dessen Hilfe Schriftgutobjekte (Akten, Vorgänge, Dokumente) und ihre Metadaten in unterschiedlichen digitalen Prozessen (Information, Abgabe, Aussonderung, Zwischenarchivierung, etc.) zwischen Kommunikationspartnern ausgetauscht werden können.\n\nDamit wird die medienbruchfreie elektronische Kommunikation zwischen Behörden und den dort eingesetzten Systemen unterstützt.\n\nDer große Vorteil liegt dabei unter anderem in dem Automatisierungspotential und der Vermeidung von manuellen Nacherfassungsaufwänden. Einmal erfasste elektronische Daten werden im Austausch mit übergeben.\n\nDamit ist xdomea eine wesentliche Basis für die im Rahmen der OZG-Umsetzung initiierten digitalen Prozesse innerhalb und zwischen Verwaltungen.\n\n# Beschlüsse\n\n[2019/54 – Bedarfsanalyse für Werkzeuge](https://www.it-planungsrat.de/beschluss/beschluss-2019-54)\n\n[2019/30 – Mittelaufstockung](https://www.it-planungsrat.de/beschluss/beschluss-2019-30)\n\n[2017/39 – Anwendung xdomea, Austausch von Akten, Vorgängen und Dokumenten](https://www.it-planungsrat.de/beschluss/beschluss-2017-39)  \n  \n\n# Weiterführende Informationen\n\n[Website des Föderalen IT-Standards xdomea](https://www.xoev.de/xdomea-19097)\n\n[Weiterführende Dokumente zu xdomea](https://www.xoev.de/xdomea/weiterfuehrende-dokumente-und-links-22125)\n\n[Website mit Informationen zur XÖV-Suite](https://suite.xoev.de/)\n\n[Bundesanzeiger: Bekanntmachung des Standards „xdomea“ für den Austausch von Akten, Vorgängen und Dokumenten (Version 4.0)](https://www.bundesanzeiger.de/pub/publication/Mn3FPu8cQ5EZ0geZuL0/content/Mn3FPu8cQ5EZ0geZuL0/BAnz%20AT%2017.03.2025%20B3.pdf?inline)",
+    "childResources": [],
+    "support": [
+      {
+        "title": "Betrieb und Support",
+        "url": "https://www.xoev.de/xdomea/betrieb-und-support-19402"
+      },
+      {
+        "title": "Beratungs- und Schulungsangebote",
+        "url": "https://www.xoev.de/xdomea/termine-19404"
+      },
+      {
+        "title": "FAQ",
+        "url": "https://www.xoev.de/xdomea/faq-zum-standard-xdomea-21614"
+      },
+      {
+        "title": "Profilierung",
+        "url": "https://www.xoev.de/xdomea/profilierung-23098"
+      }
+    ],
+    "artefacts": [
+      {
+        "title": null,
+        "name": "artefaktSpec",
+        "url": "https://www.xrepository.de/details/urn:xoev-de:xdomea:kosit:standard:xdomea",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktDocumentation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktTestumgebung",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktRefImplementation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktBetriebskonzept",
+        "url": "https://www.xrepository.de/api/xrepository/urn:xoev-de:xdomea:kosit:standard:xdomea:dokumentation:Betriebs-_und_Betreuungskonzept_xdomea",
+        "license": ""
+      }
+    ],
+    "slugMaster": "",
+    "logo": {
+      "path": "https://docs.fitko.de/img/fit-standards/icons/xdomea_logo.11749.jpg.11753.png",
+      "title": "Logo xdomea"
+    },
+    "slug": "xdomea",
+    "artefactNames": [
+      "artefaktSpec",
+      "artefaktDocumentation",
+      "artefaktTestumgebung",
+      "artefaktRefImplementation",
+      "artefaktBetriebskonzept"
+    ],
+    "framework": {
+      "id": "XÖV"
+    },
+    "liability": [
+      {
+        "liability": "Verbindlich (IT-PLR)",
+        "date": "2017-10-05",
+        "url": "https://www.it-planungsrat.de/beschluss/beschluss-2017-39"
+      },
+      {
+        "liability": "Nicht definiert",
+        "date": null,
+        "url": null
+      }
+    ],
+    "dateLastUpdate": "2025-06-10T00:00:00Z",
+    "contextRelation": [
+      "G2G"
+    ],
+    "contextContent": [
+      "Nicht definiert"
+    ]
+  },
+  {
+    "funder": "IT-Planungsrat",
+    "contactInformation": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "developer": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "steeringCommittee": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "operator": {
+      "organisation": "KoSIT",
+      "url": "https://xeinkauf.de/",
+      "name": null,
+      "phone": null,
+      "contactform": "https://xeinkauf.de/kontakt/",
+      "mail": "xeinkauf@finanzen.bremen.de"
+    },
+    "productOwner": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "initiator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "docsUrl": "",
+    "apiSpecUrl": "",
+    "name": "XStandards Einkauf",
+    "shortDescription": "**XStandards Einkauf (XSE)** ist ein Organisationsrahmen zum Betrieb aller erforderlicher IT-Standards für digitalisierte Einkaufs- und Beschaffungsprozesse in der öffentlichen Verwaltung.",
+    "sourceCodeUrl": "",
+    "status": "regelbetrieb",
+    "tags": [
+      {
+        "name": "status",
+        "status": "regelbetrieb",
+        "value": "regelbetrieb"
+      },
+      {
+        "name": "type",
+        "type": "datenaustausch",
+        "value": "datenaustausch"
+      },
+      {
+        "name": "slug_master",
+        "slug": "xeinkauf",
+        "value": "xeinkauf"
+      }
+    ],
+    "initialized": true,
+    "text": "# Überblick\n\n**XStandards Einkauf (XSE)** ist ein Organisationsrahmen zum Betrieb aller erforderlichen Standards für digitalisierte Einkaufs- und Beschaffungsprozesse in der öffentlichen Verwaltung. Zu diesen Standards gehören XRechnung, XBestellung und eForms-DE. Auch die Aufgaben der Peppol Authority sind Teil von XSE. Für die einzelnen IT-Standards werden übergreifende, gemeinsam genutzte Komponenten, Codelisten und aufeinander abgestimmte Testfälle entwickelt und bereitgestellt.\n\n  **XRechnung** ist der deutsche IT-Standard für die elektronische Rechnungsstellung mit öffentlichen Auftraggebern. Er basiert auf der europäischen Norm EN 16931-1 zur Umsetzung der Richtlinie 2014/55/EU.\n\n  **XBestellung** bildet ein europaweit einheitliches Format für eine Bestellnachricht.\n  \n  Um elektronische Rechnungen und weitere Geschäftsdokumente im Beschaffungskontext der öffentlichen Verwaltung sicher und nachvollziehbar europaweit abbilden und übermitteln zu können, betreibt die Koordinierungsstelle für IT-Standards (KoSIT) im Auftrag des IT-Planungsrats die nationale **PEPPOL Authority**. Bei Peppol handelt es sich um ein internationales Netzwerk, auf der Basis einer gemeinsam vereinbarten Governance mit standardisierten Prozessen und Formaten. Hierüber können öffentliche Stellen und Lieferanten elektronische Dokumente austauschen.\n\n  Bei **eForms-DE** handelt es sich um einen Datenaustauschstandard, welcher Bekanntmachungsdokumente des öffentlichen Einkaufs in Deutschland in einer allgemeingültigen, technologieneutralen Form darstellt.\n\n\n# Beschlüsse\n\n[2022/50 - Einzelvereinbarung XStandards Einkauf](https://www.it-planungsrat.de/beschluss/beschluss-2022-50)\n\n[2022/49 - Digitalisierung der Beschaffung](https://www.it-planungsrat.de/beschluss/beschluss-2022-49)\n\n[2022/31 - Evaluation Peppol](https://www.it-planungsrat.de/beschluss/beschluss-2022-31)\n\n[2018/31 - Betriebskonzept und Kostenkalkulation](https://www.it-planungsrat.de/beschluss/beschluss-2018-31)\n\n[2017/22 - Umsetzung des Richtlinie 2014/55/EU (elektronische Rechnungsstellung - eRechnung)](https://www.it-planungsrat.de/beschluss/beschluss-2017-22)\n\n[//]: <> (Kommentar # Termine \"bevorstehend/geplant\"_n.v._# Termine historisch_n.v.)\n\n# Weiterführende Informationen\n\n[Website des Föderalen IT-Standards XStandards Einkauf](https://xeinkauf.de/)",
+    "childResources": [
+      {
+        "name": "XStandards Einkauf",
+        "slug": "xeinkauf"
+      },
+      {
+        "name": "Peppol Authority",
+        "slug": "peppol"
+      },
+      {
+        "name": "eForms-DE",
+        "slug": "eforms"
+      },
+      {
+        "name": "XRechnung",
+        "slug": "xrechnung"
+      },
+      {
+        "name": "XBestellung",
+        "slug": "xbestellung"
+      }
+    ],
+    "support": [
+      {
+        "title": "Fragen zu den XStandards Einkauf",
+        "url": "https://xeinkauf.de/kontakt/#support"
+      }
+    ],
+    "artefacts": [
+      {
+        "title": null,
+        "name": "artefaktSpec",
+        "url": "",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktDocumentation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktTestumgebung",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktRefImplementation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktBetriebskonzept",
+        "url": "https://xeinkauf.de/app/uploads/2025/04/Betriebskonzept_XSE-v2.0.pdf",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "Dokumente zu XStandards Einkauf",
+        "url": "https://xeinkauf.de/dokumente/",
+        "license": null
+      }
+    ],
+    "slugMaster": "xeinkauf",
+    "logo": {
+      "path": "https://docs.fitko.de/img/fit-standards/icons/xstandards-einkauf-logo.svg",
+      "title": "Logo XStandards Einkauf"
+    },
+    "slug": "xeinkauf",
+    "artefactNames": [
+      "artefaktSpec",
+      "artefaktDocumentation",
+      "artefaktTestumgebung",
+      "artefaktRefImplementation",
+      "artefaktBetriebskonzept"
+    ],
+    "framework": null,
+    "liability": [
+      {
+        "liability": "Nicht definiert",
+        "date": null,
+        "url": null
+      },
+      {
+        "liability": "Nicht definiert",
+        "date": null,
+        "url": null
+      }
+    ],
+    "dateLastUpdate": "2025-04-08T00:00:00Z",
+    "contextRelation": [
+      "B2G",
+      "B2B",
+      "G2G"
+    ],
+    "contextContent": [
+      "undefined"
+    ]
+  },
+  {
+    "funder": "",
+    "contactInformation": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "developer": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "steeringCommittee": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "operator": {
+      "organisation": "FITKO",
+      "url": "https://www.fitko.de/",
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": "it-standards@fitko.de"
+    },
+    "productOwner": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "initiator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "docsUrl": "",
+    "apiSpecUrl": "",
+    "name": "XFall",
+    "shortDescription": "**XFall** ist ein Föderaler Transport- und Datenstandard für behördliche Antragsverfahren. Er bietet einen \"universellen Transportcontainer\" (Briefumschlag) sowie ein semantisches Schema für Formularfelder.",
+    "sourceCodeUrl": "",
+    "status": "dekommissionierung",
+    "tags": [
+      {
+        "name": "status",
+        "status": "dekommissionierung",
+        "value": "dekommissionierung"
+      },
+      {
+        "name": "type",
+        "type": "datenaustausch",
+        "value": "datenaustausch"
+      },
+      {
+        "name": "slug_master",
+        "slug": "",
+        "value": ""
+      }
+    ],
+    "initialized": true,
+    "text": "# Überblick\nDer föderale IT-Standard **XFall** ermöglicht die Übertragung von Antragsdaten in elektronischen Fachverfahren. Er soll im Rahmen der Einbindung in FIT-Connect, der föderalen Übermittlungsinfrastruktur von Antragsdaten, weiterentwickelt werden. XFall soll – insbesondere im Verbund mit dem Standard **XDatenfelder** – das Föderale Informationsmanagement (FIM) unterstützen.\n\n# Beschlüsse\n\n[2017/40 - Anwendung des Interoperabilitätsstandards XFall zur Übertragung von Antragsdaten\n](https://www.it-planungsrat.de/beschluss/beschluss-2017-40)\n\n",
+    "childResources": [],
+    "support": [],
+    "artefacts": [
+      {
+        "title": null,
+        "name": "artefaktSpec",
+        "url": "",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktDocumentation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktTestumgebung",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktRefImplementation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktBetriebskonzept",
+        "url": "",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "Spezifikation XFall-Container",
+        "url": "https://www.xrepository.de/details/urn:xoev-de:it-plr:standard:xfall-container",
+        "license": null
+      },
+      {
+        "title": null,
+        "name": "Spezifikation XFall Daten",
+        "url": "https://www.xrepository.de/details/urn:xoev-de:it-plr:standard:xfall-daten",
+        "license": null
+      }
+    ],
+    "slugMaster": "",
+    "logo": {
+      "path": "https://docs.fitko.de/img/fit-standards/icons/xfall.png",
+      "title": "Logo XFall"
+    },
+    "slug": "xfall",
+    "artefactNames": [
+      "artefaktSpec",
+      "artefaktDocumentation",
+      "artefaktTestumgebung",
+      "artefaktRefImplementation",
+      "artefaktBetriebskonzept"
+    ],
+    "framework": {
+      "id": "XÖV"
+    },
+    "liability": [
+      {
+        "liability": "Verbindlich (IT-PLR)",
+        "date": "2017-10-05",
+        "url": "https://www.it-planungsrat.de/beschluss/beschluss-2017-40"
+      },
+      {
+        "liability": "Nicht definiert",
+        "date": null,
+        "url": null
+      }
+    ],
+    "dateLastUpdate": "2024-05-24T00:00:00Z",
+    "contextRelation": [
+      "undefined"
+    ],
+    "contextContent": [
+      "undefined"
+    ]
+  },
+  {
+    "funder": "",
+    "contactInformation": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "developer": {
+      "organisation": "mgm technology partners GmbH",
+      "url": "https://www.stmd.bayern.de/themen/digitale-verwaltung/foerderfinder/",
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": ""
+    },
+    "steeringCommittee": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "operator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "productOwner": {
+      "organisation": "Bayerisches Staatsministerium für Digitales",
+      "url": "https://www.stmd.bayern.de/themen/digitale-verwaltung/foerderfinder/",
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": "xflb@stmd.bayern.de"
+    },
+    "initiator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "docsUrl": "",
+    "apiSpecUrl": "",
+    "name": "XFoerderleistungsbeschreibung",
+    "shortDescription": "**XFoerderleistungsbeschreibung** (XFLB) standardisiert eine Förderleistungsbeschreibung und den Austausch von Förderleistungsdaten in der öffentlichen Verwaltung.",
+    "sourceCodeUrl": "",
+    "status": "umsetzung",
+    "tags": [
+      {
+        "name": "status",
+        "status": "umsetzung",
+        "value": "umsetzung"
+      },
+      {
+        "name": "type",
+        "type": "datenaustausch",
+        "value": "datenaustausch"
+      },
+      {
+        "name": "slug_master",
+        "slug": "",
+        "value": ""
+      }
+    ],
+    "initialized": true,
+    "text": "# Überblick\n\n**XFoerderleistungsbeschreibung (XFLB)** standardisiert die Beschreibung von Förderleistungen und den Austausch von Förderleistungsdaten in der öffentlichen Verwaltung.\n\nXFoerderleistungsbeschreibung ist aus den Digitalisierungslaboren des OZG-Themenfelds „Forschung und Förderung&quot; hervorgegangen und soll perspektivisch Teil eines übergreifenden IT-Standards XFoerderung werden. XFoerderleistungsbeschreibung deckt den Bedarf für eine strukturierte, einheitliche und passgenaue Beschreibung von Förderleistungen und bildet den ersten Schritt auf dem Weg zur maschinenlesbaren Erfassung von Förderleistungsdaten.\n\nXFLB ermöglicht die bundesweit einheitliche, harmonisierte Beschreibung von Förderleistungen und legt damit die Basis für einen synchronen und konsistenten Datenbestand in Bundes-, Landes- und Fachportalen. Die wesentlichen Elemente von XFoerderleistungsbeschreibung umfassen nutzerrelevante Informationen über Förderleistungen in strukturierter und detaillierter Form. Der XFLB erleichtert die Verwaltung von Fördermaßnahmen und ermöglicht einen digitalisierten und interoperablen Datenaustausch zwischen fördergebenden Akteuren wie Kommunen, Ministerien und nachgelagerten Behörden, um die Beschreibung von Förderleistungen nutzerfreundlich und einheitlich abzubilden. Durch eine einheitliche Formulierung von Anforderungen können Fehler reduziert und Verfahren beschleunigt werden. Gleichzeitig erhöht der XFLB die bedarfsorientierte Auffindbarkeit für Fördersuchende wie Bürgerinnen und Bürger, Unternehmen, Organisationen oder Beratungsstellen.\n\nDabei berücksichtigt XFoerderleistungsbeschreibung einerseits die methodischen Vorgaben des Föderalen Informationsmanagements (FIM), sodass diese bei der Erstellung auf fachlicher Seite berücksichtigt werden können. Andererseits hält sich XFLB an die Datenstruktur von XZuständigkeitsfinder (XZuFi), sodass auch der Portalverbund Online Gateway (PVOG) bedient werden kann.\n\nDer XFLB ermöglicht zudem die Datenübernahme von der Suche zur Antragstellung und unterstützt somit den Weg für einen standardisierten Datenaustausch zwischen verschiedenen Portalen und Fachverfahren, sowie die Digitalisierung der Antragstellung und -abwicklung und trägt so zur Effizienz und Transparenz im Förderwesen bei.\n\n# Beschlüsse\n\n[2024/33 - XFoerderleistungsbeschreibung](https://www.it-planungsrat.de/beschluss/beschluss-2024-33)\n\n[2022/52 - XFoerderleistungsbeschreibung](https://www.it-planungsrat.de/beschluss/beschluss-2022-52)\n\n# Weiterführende Informationen\n\n[Webseite des IT-Standards XFoerderleistungsbeschreibung](https://www.stmd.bayern.de/themen/digitale-verwaltung/foerderfinder/)\n\n[XFoerderleistungebeschreibung im XRepository](https://www.xrepository.de/details/urn:xoev-de:kosit:standard:xflb)",
+    "childResources": [],
+    "support": [
+      {
+        "title": "Änderungsmanagement",
+        "url": "https://gitlab.opencode.de/OC000029002073/xflb/-/issues"
+      }
+    ],
+    "artefacts": [
+      {
+        "title": null,
+        "name": "artefaktSpec",
+        "url": "https://www.xrepository.de/details/urn:xoev-de:kosit:standard:xflb",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktDocumentation",
+        "url": "https://gitlab.opencode.de/OC000029002073/xflb/-/wikis/Startseite",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktTestumgebung",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktRefImplementation",
+        "url": "https://gitlab.opencode.de/OC000029002073/xflb-foerderchecker",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktBetriebskonzept",
+        "url": "https://gitlab.opencode.de/OC000029002073/xflb/-/blob/a01468368d322d9f0fe2ba765d7e133ef80be83a/docs/Dokumentation%20und%20Ressourcen/xfoerderleistungsbeschreibung_betriebskonzept.pdf",
+        "license": ""
+      }
+    ],
+    "slugMaster": "",
+    "logo": null,
+    "slug": "xflb",
+    "artefactNames": [
+      "artefaktSpec",
+      "artefaktDocumentation",
+      "artefaktTestumgebung",
+      "artefaktRefImplementation",
+      "artefaktBetriebskonzept"
+    ],
+    "framework": {
+      "id": "XÖV"
+    },
+    "liability": [
+      {
+        "liability": "Nicht definiert",
+        "date": null,
+        "url": null
+      }
+    ],
+    "dateLastUpdate": "2024-05-24T00:00:00Z",
+    "contextRelation": [
+      "G2G"
+    ],
+    "contextContent": [
+      "undefined"
+    ]
+  },
+  {
+    "funder": "IT-Planungsrat",
+    "contactInformation": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "developer": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "steeringCommittee": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "operator": {
+      "organisation": "FITKO",
+      "url": "https://www.fitko.de/",
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": "ticket@fimportal.de"
+    },
+    "productOwner": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "initiator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "docsUrl": "",
+    "apiSpecUrl": "",
+    "name": "XProzess (FIM)",
+    "shortDescription": "Der Föderale IT-Standard **XProzess** ermöglicht den Austausch von Prozessmodellen zwischen Bund, Ländern, Kommunen sowie IT-Dienstleistern zur Nachnutzung in Fachverfahren.",
+    "sourceCodeUrl": "",
+    "status": "regelbetrieb",
+    "tags": [
+      {
+        "name": "status",
+        "status": "regelbetrieb",
+        "value": "regelbetrieb"
+      },
+      {
+        "name": "type",
+        "type": "datenaustausch",
+        "value": "datenaustausch"
+      },
+      {
+        "name": "slug_master",
+        "slug": "",
+        "value": ""
+      }
+    ],
+    "initialized": true,
+    "text": "# Überblick\n\nDer Föderale IT-Standard **XProzess** ermöglicht den Austausch von Prozessmodellen zwischen Bund, Ländern, Kommunen sowie IT-Dienstleistern zur Nachnutzung in Fachverfahren.\n\nEr ermöglicht eine tool-unabhängige Modellierung und Weiterleitung der FIM-Ergebnisse zwischen Bund, Ländern, Kommunen oder an Dritte zur Nachnutzung in Fachverfahren.\n\n# Beschlüsse\n\n[2019/14 - XÖV-Standard für FIM: XProzess](https://www.it-planungsrat.de/beschluss/beschluss-2019-14)\n\n[2018/43 - Föderales Informationsmanagement: XÖV-Standard](https://www.it-planungsrat.de/beschluss/beschluss-2018-43)\n\n\n[//]: <> (Kommentar # Termine \"bevorstehend/geplant\"_n.v._# Termine historisch_n.v.)\n\n# Weiterführende Informationen\n\n[Der Föderale IT-Standard XProzess im Xrepository](https://www.xrepository.de/details/urn:xoev-de:mv:em:standard:xprozess)\n\n[//]: <> ( [Der Föderale IT-Standard XProzess im FIM-Portal]https://fimportal.de )",
+    "childResources": [],
+    "support": [
+      {
+        "title": "Support",
+        "url": "https://fimportal.de/kontakt"
+      }
+    ],
+    "artefacts": [
+      {
+        "title": null,
+        "name": "artefaktSpec",
+        "url": "https://www.xrepository.de/details/urn:xoev-de:mv:em:standard:xprozess",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktDocumentation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktTestumgebung",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktRefImplementation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktBetriebskonzept",
+        "url": "https://www.xrepository.de/api/xrepository/urn:xoev-de:mv:em:standard:xprozess:dokumentation:XProzess_Betriebs-_und_Pflegekonzept",
+        "license": ""
+      }
+    ],
+    "slugMaster": "",
+    "logo": {
+      "path": "https://docs.fitko.de/img/fit-standards/icons/csm_fim_xprozesse_48e1df653e.png",
+      "title": "Logo XProzess (FIM)"
+    },
+    "slug": "xprozess",
+    "artefactNames": [
+      "artefaktSpec",
+      "artefaktDocumentation",
+      "artefaktTestumgebung",
+      "artefaktRefImplementation",
+      "artefaktBetriebskonzept"
+    ],
+    "framework": {
+      "id": "XÖV"
+    },
+    "liability": [
+      {
+        "liability": "Verbindlich (IT-PLR)",
+        "date": "2020-01-01",
+        "url": "https://www.it-planungsrat.de/beschluss/beschluss-2019-14"
+      },
+      {
+        "liability": "Nicht definiert",
+        "date": null,
+        "url": null
+      }
+    ],
+    "dateLastUpdate": "2024-05-24T00:00:00Z",
+    "contextRelation": [
+      "G2G"
+    ],
+    "contextContent": [
+      "undefined"
+    ]
+  },
+  {
+    "funder": "IT-Planungsrat",
+    "contactInformation": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "developer": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "steeringCommittee": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "operator": {
+      "organisation": "KoSIT",
+      "url": "https://www.xoev.de/xta",
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": "SichererTransport@finanzen.bremen.de"
+    },
+    "productOwner": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "initiator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "docsUrl": "",
+    "apiSpecUrl": "",
+    "name": "XTA",
+    "shortDescription": "**XTA** standardisiert fachübergreifend den Anschluss von Fachverfahren an die Übermittlungsinfrastruktur der Verwaltung.",
+    "sourceCodeUrl": "",
+    "status": "regelbetrieb",
+    "tags": [
+      {
+        "name": "status",
+        "status": "regelbetrieb",
+        "value": "regelbetrieb"
+      },
+      {
+        "name": "type",
+        "type": "Transport- und Sicherheits-Standard",
+        "value": "Transport- und Sicherheits-Standard"
+      },
+      {
+        "name": "slug_master",
+        "slug": "",
+        "value": ""
+      }
+    ],
+    "initialized": true,
+    "text": "# Überblick\n\n**XTA** (XML Transport Adapter) spezifiziert den Austausch von Nachrichten zwischen Fach- und Transportverfahren. Zudem unterstützt XTA die automatisierte und fachunabhängige Weiterverarbeitung von Fachnachrichten.\n\nDie Fachverfahren beauftragen, steuern und überprüfen den Nachrichtentransport.\n\nDie Transportverfahren können alle Fachverfahren einheitlich anbinden, führen die Transportaufträge aus und kümmern sich um die Transportinfrastruktur.\n\nDer Nachrichtenaustausch ist eine wesentliche Aufgabe in der Umsetzung von Infrastrukturen auf Basis des [4-Corner-Modells](https://en.e-rechnung-bund.de/e-invoicing-faq/peppol/), wie sie z.B. durch die Anbindung von Fachverfahren an die [OSCI-DVDV-Infrastruktur](https://www.fitko.de/produktmanagement/dvdv) der öffentlichen Verwaltung erfolgt.\n\nXTA setzt die „4-Corner“ des Modells in der Praxis um und teilt die Augaben in vier Hauptrollen auf: Autor und Leser der Anwendungsebene sowie Sender und Empfänger auf der Transportebene ab.  \nDabei beschreibt es die Funktionen und Aufgaben für jede Rolle.\n\n# Beschlüsse\n\n[2025/18 - Eskalationsentscheidung OSCI und XTA](https://www.it-planungsrat.de/beschluss/beschluss-2025-18)\n\n[2022/30 - Empfehlung zum Einsatz von XTA](https://www.it-planungsrat.de/beschluss/beschluss-2022-30)\n\n[2022/03 - Managementkonzept zur flächendeckenden Förderung mit föderale IT-Infrastruktur](https://www.it-planungsrat.de/beschluss/beschluss-2022-03)\n\n[2017/06 – Betrieb von XTA](https://www.it-planungsrat.de/beschluss/beschluss-2017-06)\n\n# Weiterführende Informationen\n\n[Website des Föderalen IT-Standards XTA](https://www.xoev.de/xta)\n\n[XTA im XRepository](https://www.xrepository.de/details/urn:xoev-de:kosit:standard:xta2)\n\n[Liste von Implementierungen (Produkte/Dienste/Tools/...) des FIT-Standards XTA](https://www.xoev.de/sicherertransport/implementierungen)",
+    "childResources": [],
+    "support": [
+      {
+        "title": "Sprechstunden",
+        "url": "https://www.xoev.de/sicherertransport/sprechstunden"
+      }
+    ],
+    "artefacts": [
+      {
+        "title": null,
+        "name": "artefaktSpec",
+        "url": "https://www.xoev.de/xta/versionen",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktDocumentation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktTestumgebung",
+        "url": "https://www.xoev.de/xta/hilfsmittel",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktRefImplementation",
+        "url": "https://www.xoev.de/osci-xta/uebergreifende-hilfsmittel/referenzimplementierung-23333",
+        "license": "EUPL"
+      },
+      {
+        "title": null,
+        "name": "artefaktBetriebskonzept",
+        "url": "https://www.xoev.de/sicherertransport/betriebskonzept",
+        "license": "CC-BY"
+      },
+      {
+        "title": null,
+        "name": "Hilfsmittel",
+        "url": "https://www.xoev.de/xta/hilfsmittel",
+        "license": null
+      },
+      {
+        "title": null,
+        "name": "Liste von Implementierungen XTA",
+        "url": "https://www.xoev.de/sicherertransport/implementierungen",
+        "license": null
+      }
+    ],
+    "slugMaster": "",
+    "logo": null,
+    "slug": "xta",
+    "artefactNames": [
+      "artefaktSpec",
+      "artefaktDocumentation",
+      "artefaktTestumgebung",
+      "artefaktRefImplementation",
+      "artefaktBetriebskonzept"
+    ],
+    "framework": {
+      "id": "XÖV"
+    },
+    "liability": [
+      {
+        "liability": "Empfohlen (IT-PLR)",
+        "date": "2022-06-22",
+        "url": "https://www.it-planungsrat.de/beschluss/beschluss-2022-30"
+      },
+      {
+        "liability": "Nicht definiert",
+        "date": null,
+        "url": null
+      }
+    ],
+    "dateLastUpdate": "2025-06-23T00:00:00Z",
+    "dateLastUpdateProject": null,
+    "contextRelation": [
+      "G2G"
+    ],
+    "contextContent": [
+      "Nicht definiert"
+    ]
+  },
+  {
+    "funder": "Wirtschaftministerkonferenz",
+    "contactInformation": {
+      "organisation": "d-NRW AöR",
+      "url": "https://www.d-nrw.de/",
+      "name": null,
+      "phone": null,
+      "contactform": "https://xunternehmen.de/kontakt",
+      "mail": ""
+    },
+    "developer": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "steeringCommittee": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "operator": {
+      "organisation": "KoSIT",
+      "url": "https://www.xoev.de/",
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": ""
+    },
+    "productOwner": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "initiator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "docsUrl": "",
+    "apiSpecUrl": "",
+    "name": "XUnternehmen - Kerndatenmodell",
+    "shortDescription": "Das Standardisierungsvorhaben **XUnternehmen** dient der medienbruchfreien Umsetzung wirtschaftsbezogener Verwaltungsleistungen im Rahmen des OZG und der SDG-VO.",
+    "sourceCodeUrl": "",
+    "status": "regelbetrieb",
+    "tags": [
+      {
+        "name": "status",
+        "status": "regelbetrieb",
+        "value": "regelbetrieb"
+      },
+      {
+        "name": "type",
+        "type": "Datenstruktur",
+        "value": "Datenstruktur"
+      },
+      {
+        "name": "slug_master",
+        "slug": "",
+        "value": ""
+      }
+    ],
+    "initialized": true,
+    "text": "# Überblick\n\nXUnternehmen ist ein modularer XÖV-Standard zur Übermittlung von Antragsdaten aus wirtschaftsbezogenen Verwaltungsdienstleistungen. Er bietet ein Kerndatenmodell sowie verschiedene leistungsspezifische Fachmodule an. Damit werden einheitliche Vorgaben zur Digitalisierung von Verwaltungsleistungen und zur Anbindung von Fachverfahren bereit gestellt. Diese Vorgaben finden Anwendung im Rahmen des Onlinezugangsgesetzes (OZG) und der Single Digital Gateway-Verordnung (SDG-VO). \n\nMit XUnternehmen können grundsätzlich Daten aus allen Bereichen mit Wirtschaftsbezug, für die es keine anderweitigen fachspezifische Standardisierung gibt, übermittelt werden. Das Kerndatenmodell bildet Grunddaten zu Unternehmen und Beteiligten ab. Es wird in [technologieneutraler Form](https://www.xrepository.de/api/xrepository/urn:xoev-de:xunternehmen:standard:basismodul_1.1:dokument:XUnternehmen.Kerndatenmodell__semantisches_Datenmodell_) sowie im Baukasten des [Föderalen Informationsmanagement (FIM)](https://fimportal.de/kataloge#download-datenfelder) und als nachnutzbares [Basismodul für XÖV-Standards](https://www.xrepository.de/api/xrepository/urn:xoev-de:xunternehmen:standard:basismodul_1.1:dokument:XUnternehmen.Basismodul__X_V-Standard_) bereitgestellt. Die Fachmodule normieren eine Reihe von leistungsspezifischen Schnittstellen zur Datenübermittlung an die zuständigen Stellen und automatisierte Übernahme in deren Fachverfahren bzw. IT-Systeme.\n\nDie Wirtschaftsministerkonferenz (WMK) hat in ihrer [Sitzung am 25.06.2020](https://www.wirtschaftsministerkonferenz.de/WMK/DE/termine/Sitzungen/20-06-25-WMK/20-06-25-beschluesse.pdf?__blob=publicationFile&v=2#page=71) das Standardisierungsvorhaben XUnternehmen für wirtschaftsbezogene Verwaltungsleistungen beschlossen. Dieses liegt in der Verantwortung des Bund-Länder-Ausschusses \"E-Government für die Wirtschaft\". Über die Weiterentwicklung entscheidet der Steuerungskreis, der dem Bund-Länder-Ausschuss berichtet. Der Steuerungskreis besteht aus Vertretern der Freien Hansestadt Bremen, dem Freistaat Bayern, dem Land Berlin, dem Land Niedersachsen, dem Land Nordrhein-Westfalen und dem Freistaat Sachsen sowie dem Bundesministerium für Wirtschaft und Energie. Betrieben wird XUnternehmen durch die Koordinierungsstelle für IT-Standards (KoSIT) der Freien Hansestaat Bremen und der Anstalt öffentlichen Rechts d-NRW im Auftrag des Landes Nordrhein-Westfalen.\n\nDie Inhalte des Kerndatenmodells sind auch im Baukasten des Föderalen Informationsmanagement (FIM) integriert (s.a. [FIM Katalog Datenfelder - BOB - harmonisierte Baukastenelemente Version 2.0 inklusive Kerndatenmodell XUnternehmen](https://fimportal.de/kataloge#download-datenfelder))\n\n# Beschlüsse\n\n[Beschluss IT-PLR 2021/08 - Kerndatenmodell XUnternehmen](https://www.it-planungsrat.de/beschluss/beschluss-2021-08)\n\n[Beschluss IT-PLR 2024/47 - Kerndatenmodell XUnternehmen](https://www.it-planungsrat.de/beschluss/beschluss-2024-47)\n\n# Termine (bevorstehend/geplant)\n\n[Veranstaltungen zu XUnternehmen](https://xunternehmen.de/termine)\n\n# Termine (historisch)\n\n[25.06.2020: Die WMK beschließt XUnternehmen](https://www.wirtschaftsministerkonferenz.de/WMK/DE/termine/Sitzungen/20-06-25-WMK/20-06-25-beschluesse.pdf?__blob=publicationFile&v=2#page=71)\n\n[30.11.2020: Die WMK beschließt das Kerndatenmodell als Basis für Fachstandards, für das Basisregister für Unternehmensstammdaten und für den Austausch zwischen Onlinediensten zu nutzen](https://www.wirtschaftsministerkonferenz.de/WMK/DE/termine/Sitzungen/20-11-30-WMK-Telefonschaltkonferenz/20-11-30-beschluesse.pdf?__blob=publicationFile&v=2#page=79)\n\n28.01.2021: Finanzministerkonferenz bittet die WMK KONSENS bei der Weiterentwicklung einzubeziehen.\n\n17.03.2021: IT-Planungsrat beschließt die Anwendung des Kerndatenmodells ([s.a. Beschluss IT-PLR 2021/08](https://www.it-planungsrat.de/beschluss/beschluss-2021-08)). Die Anwendungsfälle müssen in einem weiteren Beschluss noch festgelegt werden.\n\n# Weiterführende Informationen\n\n[Webseite des IT-Standards XUnternehmen](https://xunternehmen.de/)",
+    "childResources": [],
+    "support": [
+      {
+        "title": "kontakt@xunternehmen.de",
+        "url": "mailto:kontakt@xunternehmen.de"
+      }
+    ],
+    "artefacts": [
+      {
+        "title": null,
+        "name": "artefaktSpec",
+        "url": "https://www.xrepository.de/details/urn:xoev-de:xunternehmen:standard:basismodul",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktDocumentation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktTestumgebung",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktRefImplementation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktBetriebskonzept",
+        "url": "https://www.xrepository.de/api/xrepository/urn:xoev-de:xunternehmen:standard:basismodul:dokumentation:Betriebskonzept_XUnternehmen_Version_1.0",
+        "license": ""
+      }
+    ],
+    "slugMaster": "",
+    "logo": {
+      "path": "https://docs.fitko.de/img/fit-standards/icons/xunternehmen_logo.png",
+      "title": "Logo XUnternehmen - Kerndatenmodell"
+    },
+    "slug": "xunternehmen",
+    "artefactNames": [
+      "artefaktSpec",
+      "artefaktDocumentation",
+      "artefaktTestumgebung",
+      "artefaktRefImplementation",
+      "artefaktBetriebskonzept"
+    ],
+    "framework": {
+      "id": "XÖV"
+    },
+    "liability": [
+      {
+        "liability": "Verbindlich (IT-PLR)",
+        "date": "2027-01-01",
+        "url": "https://www.it-planungsrat.de/beschluss/beschluss-2024-47"
+      },
+      {
+        "liability": "Nicht definiert",
+        "date": null,
+        "url": null
+      }
+    ],
+    "dateLastUpdate": "2025-11-04T00:00:00Z",
+    "dateLastUpdateProject": null,
+    "contextRelation": [
+      "B2G"
+    ],
+    "contextContent": [
+      "Nicht definiert"
+    ]
+  },
+  {
+    "funder": "IT-Planungsrat",
+    "contactInformation": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "developer": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "steeringCommittee": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "operator": {
+      "organisation": "FITKO",
+      "url": "https://tsa.de/kompetenzen/standardisierung-xzufi/",
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": "ticket@fimportal.de"
+    },
+    "productOwner": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "initiator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "docsUrl": "",
+    "apiSpecUrl": "",
+    "name": "XZuFi",
+    "shortDescription": "Der Föderale IT-Standard **XZuFi** (XZuständigkeitsfinder) dient dem produkt- und herstellerunabhängigen Austausch von Informationen zu Verwaltungsleistungen und den hierfür zuständigen Organisationseinheiten.",
+    "sourceCodeUrl": "",
+    "status": "regelbetrieb",
+    "tags": [
+      {
+        "name": "status",
+        "status": "regelbetrieb",
+        "value": "regelbetrieb"
+      },
+      {
+        "name": "type",
+        "type": "Datenaustausch-Standard",
+        "value": "Datenaustausch-Standard"
+      },
+      {
+        "name": "slug_master",
+        "slug": "",
+        "value": ""
+      }
+    ],
+    "initialized": true,
+    "text": "# Überblick\n**XZuFi - XÖV-Standard für Zuständigkeitsfinder** standardisiert den von Produkt und Hersteller unabhängigen Austausch von Informationen zu Verwaltungsdienstleistungen, Online-Diensten, Gebieten, Formularen und den hierfür zuständigen Organisationseinheiten im Kontext von Zuständigkeitsfindern, Bürger- und Unternehmensinformationssystemen und Leistungskatalogen. \n\nEine Vielzahl von Systemen im öffentlichen Bereich benötigt Daten, die originär in Zuständigkeitsfindern erhoben bzw. verwaltet werden. \n\nDurch die Standardisierung des Datenaustausches wird die Interoperabilität dieser Systeme erhöht. \n\nDiese Systeme stellen normalerweise umfangreiche Schnittstellen zur Verfügung und sind hierüber mit anderen Systemen vernetzt. \n\nXZuFi definiert unabhängig von Programm und Hersteller einen Standard, um einem standardisierten Datenaustausch zwischen verschiedenen Systemen zu ermöglichen.\n\n# Beschlüsse\n\n[2018/24 - FIM, XStandard für Verwaltungsdaten aus den Zuständigkeitsfindern](https://www.it-planungsrat.de/beschluss/beschluss-2018-24)\n\n[//]: <> (Kommentar # Termine \"bevorstehend/geplant\"_n.v._# Termine historisch_n.v.)\n\n# Weiterführende Informationen\n\n[Website des Föderalen IT-Standards XZuFi](https://tsa.de/kompetenzen/standardisierung-xzufi/)\n\n[Der IT-Standard XZuFi im XRepository](https://www.xrepository.de/details/urn:xoev-de:fim:standard:xzufi)\n\n[//]: <> (Kommentar [Der Föderale IT-Standard XZuFi auf der Website FIM-Portal]https://fimportal.de/ )",
+    "childResources": [],
+    "support": [
+      {
+        "title": "Ticketsystem: ticket@fimportal.de",
+        "url": "mailto:ticket@fimportal.de"
+      },
+      {
+        "title": "Support",
+        "url": "https://tsa.de/support/"
+      }
+    ],
+    "artefacts": [
+      {
+        "title": null,
+        "name": "artefaktSpec",
+        "url": "https://www.xrepository.de/details/urn:xoev-de:fim:standard:xzufi",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktDocumentation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktTestumgebung",
+        "url": "https://fimportal.de/tools/check-leistung",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktRefImplementation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktBetriebskonzept",
+        "url": "https://www.xrepository.de/api/xrepository/urn:xoev-de:fim:standard:xzufi:dokumentation:XZuFi_Betriebs-_und_Pflegekonzept",
+        "license": ""
+      }
+    ],
+    "slugMaster": "",
+    "logo": null,
+    "slug": "xzufi",
+    "artefactNames": [
+      "artefaktSpec",
+      "artefaktDocumentation",
+      "artefaktTestumgebung",
+      "artefaktRefImplementation",
+      "artefaktBetriebskonzept"
+    ],
+    "framework": {
+      "id": "XÖV"
+    },
+    "liability": [
+      {
+        "liability": "Verbindlich (IT-PLR)",
+        "date": "2018-06-28",
+        "url": "https://www.it-planungsrat.de/beschluss/beschluss-2018-24"
+      },
+      {
+        "liability": "Nicht definiert",
+        "date": null,
+        "url": null
+      }
+    ],
+    "dateLastUpdate": "2025-08-27T00:00:00Z",
+    "dateLastUpdateProject": null,
+    "contextRelation": [
+      "G2G"
+    ],
+    "contextContent": [
+      "Nicht definiert"
+    ]
+  },
+  {
+    "funder": "IT-Planungsrat",
+    "contactInformation": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "developer": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "steeringCommittee": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "operator": {
+      "organisation": "KoSIT",
+      "url": "https://xeinkauf.de/eforms-de/",
+      "name": null,
+      "phone": null,
+      "contactform": "https://xeinkauf.de/kontakt/",
+      "mail": "eforms@finanzen.bremen.de"
+    },
+    "productOwner": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "initiator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "docsUrl": "",
+    "apiSpecUrl": "",
+    "name": "eForms-DE",
+    "shortDescription": "Bei **eForms-DE** handelt es sich um einen IT-Standard für die Veröffentlichung von elektronischen Bekanntmachungen an Vergabeplattformen der öffentlichen Verwaltung.",
+    "sourceCodeUrl": "",
+    "status": "regelbetrieb",
+    "tags": [
+      {
+        "name": "status",
+        "status": "regelbetrieb",
+        "value": "regelbetrieb"
+      },
+      {
+        "name": "type",
+        "type": "datenaustausch",
+        "value": "datenaustausch"
+      },
+      {
+        "name": "slug_master",
+        "slug": "xeinkauf",
+        "value": "xeinkauf"
+      }
+    ],
+    "initialized": true,
+    "text": "# Überblick\n\n**eForms-DE** - Standardisierte Bekanntmachungsdaten für den offenen Markt\n\nAls verbindlicher Datenaustauschstandard soll eForms-DE die Bekanntmachungsdokumente des öffentlichen Einkaufs in Deutschland in einer allgemeingültigen, technologieneutralen Form darstellen. \n\nDie standardisierte Datenarchitektur dient einem offenen Markt. \n\nIndem der Datenaustausch fachanwendungsneutral und zwischen allen Systemen gleichermaßen definiert ist, entstehen nutzerfreundliche IT-Fachanwendungen.\n\n# Beschlüsse\n[2023/54 - XStandards Einkauf eForms-DE](https://www.it-planungsrat.de/beschluss/beschluss-2023-52)\n\n\n[//]: <> (Kommentar # Termine \"bevorstehend/geplant\"_n.v._# Termine historisch_n.v.)\n\n# Weiterführende Informationen\n\n[Website des FIT-Standards eForms-DE](https://xeinkauf.de/eforms-de/)\n\n[//]: <> (- name: SDK zu eforms-DE   url: https://gitlab.opencode.de/OC000008125155/SDK-eforms-de)",
+    "childResources": [
+      {
+        "name": "XStandards Einkauf",
+        "slug": "xeinkauf"
+      },
+      {
+        "name": "Peppol Authority",
+        "slug": "peppol"
+      },
+      {
+        "name": "eForms-DE",
+        "slug": "eforms"
+      },
+      {
+        "name": "XRechnung",
+        "slug": "xrechnung"
+      },
+      {
+        "name": "XBestellung",
+        "slug": "xbestellung"
+      }
+    ],
+    "support": [
+      {
+        "title": "Änderungsmanagement",
+        "url": "https://xeinkauf.de/eforms-de/aenderungsantraege/"
+      }
+    ],
+    "artefacts": [
+      {
+        "title": null,
+        "name": "artefaktSpec",
+        "url": "https://projekte.kosit.org/api/v4/projects/356/packages/maven/de/xeinkauf/eforms-de/2.1.0/eforms-de-2.1.0.zip",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktDocumentation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktTestumgebung",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktRefImplementation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktBetriebskonzept",
+        "url": "https://xeinkauf.de/app/uploads/2025/04/Betriebskonzept_XSE-v2.0.pdf",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "Dokumente zu eForms-DE",
+        "url": "https://xeinkauf.de/dokumente/#eforms-de",
+        "license": null
+      }
+    ],
+    "slugMaster": "xeinkauf",
+    "logo": {
+      "path": "https://docs.fitko.de/img/fit-standards/icons/eForms.svg",
+      "title": "Logo eForms-DE"
+    },
+    "slug": "eforms",
+    "artefactNames": [
+      "artefaktSpec",
+      "artefaktDocumentation",
+      "artefaktTestumgebung",
+      "artefaktRefImplementation",
+      "artefaktBetriebskonzept"
+    ],
+    "framework": null,
+    "liability": [
+      {
+        "liability": "Empfohlen (IT-PLR)",
+        "date": "2023-11-03",
+        "url": "https://www.it-planungsrat.de/beschluss/beschluss-2023-52"
+      },
+      {
+        "liability": "Nicht definiert",
+        "date": null,
+        "url": null
+      }
+    ],
+    "dateLastUpdate": "2024-05-01T00:00:00Z",
+    "contextRelation": [
+      "G2G"
+    ],
+    "contextContent": [
+      "undefined"
+    ]
+  },
+  {
+    "funder": "IT-Planungsrat",
+    "contactInformation": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "developer": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "steeringCommittee": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "operator": {
+      "organisation": "KoSIT",
+      "url": "https://xeinkauf.de/peppol/",
+      "name": null,
+      "phone": null,
+      "contactform": "https://xeinkauf.de/kontakt/",
+      "mail": "peppol@finanzen.bremen.de"
+    },
+    "productOwner": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "initiator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "docsUrl": "",
+    "apiSpecUrl": "",
+    "name": "Peppol Authority",
+    "shortDescription": "**Peppol** bezeichnet eine in Europa und zunehmend auch international etablierte Infrastruktur. Sie dient der sicheren Übermittlung von strukturierten Daten im Kontext der elektronischen Beschaffung.",
+    "sourceCodeUrl": "",
+    "status": "regelbetrieb",
+    "tags": [
+      {
+        "name": "status",
+        "status": "regelbetrieb",
+        "value": "regelbetrieb"
+      },
+      {
+        "name": "type",
+        "type": "datenaustausch",
+        "value": "datenaustausch"
+      },
+      {
+        "name": "slug_master",
+        "slug": "xeinkauf",
+        "value": "xeinkauf"
+      }
+    ],
+    "initialized": true,
+    "text": "# Überblick\nDie **Peppol Authority** ist für den Aufbau der Peppol-Infrastruktur in Deutschland verantwortlich. \n\nZiel ist es, elektronische Rechnungen sowie weitere Prozessschritte des öffentlichen Einkaufs standardisiert, sicher und nachvollziehbar austauschen zu können.\n\nMit der Wahrnehmung der Aufgaben einer nationalen PEPPOL Authority wurde die Koordinierungsstelle für IT-Standards (KoSIT) beauftragt.\n\n# Beschlüsse\n\n[2022/31 - Evaluation Peppol](https://www.it-planungsrat.de/beschluss/beschluss-2022-31)\n\n[2018/46 – Einführung PEPPOL](https://www.it-planungsrat.de/beschluss/beschluss-2018-46)\n\n[2018/12 – KoSIT als National Authority](https://www.it-planungsrat.de/beschluss/beschluss-2018-12)\n\n[//]: <> (Kommentar # Termine \"bevorstehend/geplant\"_n.v._# Termine historisch_n.v.)\n\n# Weiterführende Informationen\n\n[OpenPeppol](https://peppol.org/organisation/) ist eine gemeinnützige, international handelnde Organisation, die für den Betrieb des Peppol-Netzwerkes verantwortlich ist.\n\nWenn Sie Mitglied im Peppol-Netzwerk werden wollen oder weitere Informationen benötigen, wenden Sie sich an [peppol@finanzen.bremen.de](mailto:peppol@finanzen.bremen.de)",
+    "childResources": [
+      {
+        "name": "XStandards Einkauf",
+        "slug": "xeinkauf"
+      },
+      {
+        "name": "Peppol Authority",
+        "slug": "peppol"
+      },
+      {
+        "name": "eForms-DE",
+        "slug": "eforms"
+      },
+      {
+        "name": "XRechnung",
+        "slug": "xrechnung"
+      },
+      {
+        "name": "XBestellung",
+        "slug": "xbestellung"
+      }
+    ],
+    "support": [
+      {
+        "title": "Änderungsmanagement",
+        "url": "https://github.com/OpenPEPPOL"
+      }
+    ],
+    "artefacts": [
+      {
+        "title": null,
+        "name": "artefaktSpec",
+        "url": "",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktDocumentation",
+        "url": "https://peppol.org/documentation",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktTestumgebung",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktRefImplementation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktBetriebskonzept",
+        "url": "https://xeinkauf.de/app/uploads/2025/04/Betriebskonzept_XSE-v2.0.pdf",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "Dokumente zu Peppol",
+        "url": "https://xeinkauf.de/dokumente/#peppol",
+        "license": null
+      }
+    ],
+    "slugMaster": "xeinkauf",
+    "logo": {
+      "path": "https://docs.fitko.de/img/fit-standards/icons/Icon-Peppol.svg",
+      "title": "Logo Peppol Authority"
+    },
+    "slug": "peppol",
+    "artefactNames": [
+      "artefaktSpec",
+      "artefaktDocumentation",
+      "artefaktTestumgebung",
+      "artefaktRefImplementation",
+      "artefaktBetriebskonzept"
+    ],
+    "framework": null,
+    "liability": [
+      {
+        "liability": "Verbindlich (IT-PLR)",
+        "date": "2018-10-25",
+        "url": "https://www.it-planungsrat.de/beschluss/beschluss-2018-46"
+      },
+      {
+        "liability": "Nicht definiert",
+        "date": null,
+        "url": null
+      }
+    ],
+    "dateLastUpdate": "2025-05-08T00:00:00Z",
+    "contextRelation": [
+      "B2G",
+      "B2B"
+    ],
+    "contextContent": [
+      "undefined"
+    ]
+  },
+  {
+    "funder": "",
+    "contactInformation": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "developer": {
+      "organisation": "]init[ AG",
+      "url": "https://www.xberufsbildung.de/web",
+      "name": null,
+      "phone": null,
+      "contactform": "https://www.xberufsbildung.de/web/contact",
+      "mail": "beteiligung@xberufsbildung.de"
+    },
+    "steeringCommittee": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "operator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "productOwner": {
+      "organisation": "Ministerium für Infrastruktur und Digitales des Landes Sachsen-Anhalt für das Themenfeld Bildung",
+      "url": "https://xberufsbildung.de",
+      "name": null,
+      "phone": null,
+      "contactform": "https://www.xberufsbildung.de/web/contact",
+      "mail": "poststelle-mid@sachsen-anhalt.de"
+    },
+    "initiator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "docsUrl": "",
+    "apiSpecUrl": "",
+    "name": "XBerufsbildung",
+    "shortDescription": "**XBerufsbildung** ist eine auf XÖV basierende Spezifikation für den Datenaustausch im Berufsbildungswesen, welche unter anderem das digitale Abschlussprüfungszeugnis der dualen Ausbildung (Kammerzeugnis) thematisiert.",
+    "sourceCodeUrl": "",
+    "status": "umsetzung",
+    "tags": [
+      {
+        "name": "status",
+        "status": "umsetzung",
+        "value": "umsetzung"
+      },
+      {
+        "name": "type",
+        "type": "Datenaustausch-Standard",
+        "value": "Datenaustausch-Standard"
+      },
+      {
+        "name": "slug_master",
+        "slug": "xbildung",
+        "value": "xbildung"
+      }
+    ],
+    "initialized": true,
+    "text": "# Überblick\n\n**XBerufsbildung** ist ein auf XÖV basierender, föderaler IT-Standard für den Datenaustausch im Berufsbildungswesen.\n\nSeine Spezifikation dient dem medienbruchfreien Datenaustausch zwischen allen Akteur:innen der Lebenslage Berufsbildung gemäß Onlinezugangsgesetz (OZG).\n\nDas Ziel des Vorhabens XBerufsbildung ist es, dass Akteur:innen im Berufsbildungswesen (z.B. Hochschulen, berufsbildende Schulen, Bildungsträger und Kammern) elektronische Daten standardisiert untereinander austauschen können, um sowohl Bildungsteilnehmer:innen als auch der genannte Akteur:innen zu entlasten (weniger analoge Nachweise, Fehlerreduktion, schnellere (Prüf-)Verfahren etc.).\n\nXBerufsbildung ist ein&nbsp;vom IT-Planungsrat auf die Standardisierungsagenda gehobenes Standardisierungsvorhaben des Themenfeld Bildung unter Federführung des Landes Sachsen-Anhalt und des Bundesministeriums für Bildung und Forschung.\n\n# Beschlüsse\n\n[2024-12 Aufnahme von XBerufsbildung in die Standardisierungsagenda](https://www.it-planungsrat.de/beschluss/beschluss-2024-12)\n\n# Weiterführende Informationen\n\n[Website XBerufsbildung](https://xberufsbildung.de/web/)\n\n[Website des Föderalen IT-Standards XBildung](https://xbildung.de/)\n\n[Aktueller Stand im Standardisierungspfad](https://xbildung.de/web/standardisierungspfad)\n\n[Spezifikationsübersicht](https://xberufsbildung.de/web/spezifikation)",
+    "childResources": [
+      {
+        "name": "XBildung",
+        "slug": "xbildung"
+      },
+      {
+        "name": "XHochschule",
+        "slug": "xhochschule"
+      },
+      {
+        "name": "XBerufsbildung",
+        "slug": "xberufsbildung"
+      },
+      {
+        "name": "XSchule",
+        "slug": "xschule"
+      }
+    ],
+    "support": [
+      {
+        "title": "Änderungsmanagement",
+        "url": "https://github.com/ThemenfeldBildung/XBerufsbildung/issues"
+      },
+      {
+        "title": "Beteiligungsverfahren",
+        "url": "https://xberufsbildung.de/web/beteiligung"
+      }
+    ],
+    "artefacts": [
+      {
+        "title": null,
+        "name": "artefaktSpec",
+        "url": "https://www.xrepository.de/details/urn:xoev-de:kosit:standard:xberufsbildung",
+        "license": "CC-BY"
+      },
+      {
+        "title": null,
+        "name": "artefaktDocumentation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktTestumgebung",
+        "url": "https://www.itb.ec.europa.eu/xbildung/upload",
+        "license": "EUPL"
+      },
+      {
+        "title": null,
+        "name": "artefaktRefImplementation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktBetriebskonzept",
+        "url": "",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "Verstetigungsstrategie",
+        "url": "https://xberufsbildung.de/verstetigungsstrategie/Verstetigungsstrategie_XBerufsbildung-V1_1.pdf",
+        "license": "CC-BY"
+      },
+      {
+        "title": null,
+        "name": "Definition of Ready",
+        "url": "https://xberufsbildung.de/def/req/1.0/Definition_of_Ready_XBerufsbildung.pdf",
+        "license": "CC-BY"
+      },
+      {
+        "title": null,
+        "name": "Quelltext",
+        "url": "https://github.com/ThemenfeldBildung/XBerufsbildung",
+        "license": "CC-BY"
+      }
+    ],
+    "slugMaster": "xbildung",
+    "logo": {
+      "path": "https://docs.fitko.de/img/fit-standards/icons/LOGO_XBerufsbildung_DE_0_0.png",
+      "title": "Logo XBerufsbildung"
+    },
+    "slug": "xberufsbildung",
+    "artefactNames": [
+      "artefaktSpec",
+      "artefaktDocumentation",
+      "artefaktTestumgebung",
+      "artefaktRefImplementation",
+      "artefaktBetriebskonzept"
+    ],
+    "framework": {
+      "id": "XÖV"
+    },
+    "liability": [
+      {
+        "liability": "Nicht definiert",
+        "date": null,
+        "url": null
+      }
+    ],
+    "dateLastUpdate": "2025-08-12T00:00:00Z",
+    "dateLastUpdateProject": null,
+    "contextRelation": [
+      "B2G",
+      "C2G",
+      "G2G"
+    ],
+    "contextContent": [
+      "Nicht definiert"
+    ]
+  },
+  {
+    "funder": "",
+    "contactInformation": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "developer": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "steeringCommittee": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "operator": {
+      "organisation": "KoSIT",
+      "url": "https://xeinkauf.de/xbestellung/",
+      "name": null,
+      "phone": null,
+      "contactform": "https://xeinkauf.de/kontakt/",
+      "mail": "xbestellung@finanzen.bremen.de"
+    },
+    "productOwner": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "initiator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "docsUrl": "",
+    "apiSpecUrl": "",
+    "name": "XBestellung",
+    "shortDescription": "XBestellung - Ein europaweit einheitliches Format für eine Bestellnachricht.",
+    "sourceCodeUrl": "",
+    "status": "regelbetrieb",
+    "tags": [
+      {
+        "name": "status",
+        "status": "regelbetrieb",
+        "value": "regelbetrieb"
+      },
+      {
+        "name": "type",
+        "type": "datenaustausch",
+        "value": "datenaustausch"
+      },
+      {
+        "name": "slug_master",
+        "slug": "xeinkauf",
+        "value": "xeinkauf"
+      }
+    ],
+    "initialized": true,
+    "text": "# Überblick\n\n**XBestellung**: Ein europaweit einheitliches Format für eine Bestellnachricht.\n\nDie XBestellung entstand im Rahmen des Kooperationsprojekts „Digitalisierung der Beschaffung − Kooperationsprojekt zur standardbasierten Digitalisierung des öffentlichen Einkaufs- und Beschaffungsprozesses“.\n\n### Spezifikation der technischen Umsetzung\n\nIm Rahmen des Kooperationsprojekts schufen die Kooperationspartner die Grundlagen für weitere Schritte zur Vervollständigung der digitalen Supply-Chain für die öffentliche Verwaltung nach der Umsetzung des Standards XRechnung für die elektronische Rechnung.\n\nDer Förderale IT-Standard XBestellung gehört zur Standardfamilie des öffentlichen Einkaufs XStandards Einkauf (XSE).\n\nDie vorliegende Spezifikation XBestellung und die zugehörigen technischen Bestandteile des Standards werden ab 2023 im Kontext von XStandards Einkauf von Bund und Ländern weiterentwickelt und erprobt.\n\n### Entstehung und Rahmen der XBestellung\n\nXBestellung vereint die Spezifikation [BIS Order only 3.2](https://docs.peppol.eu/poacc/upgrade-3/profiles/3-order-only/) mit den Anforderungen der öffentlichen Verwaltung von Bund, Ländern und Kommunen. \n\nDie zugrundeliegende Business Interoperability Specification (kurz BIS) wurde und wird von der OpenPeppol AISBL Post Award Coordinating Community entwickelt, fortgeschrieben und veröffentlicht. \n\nSie erläutert die Anforderungen einer gesamteuropäisch interoperablen elektronischen Beschaffung und beschreibt Richtlinien zur Umsetzung der Anforderungen. Die Peppol BIS basiert ihrerseits auf dem CEN WS/BII Profile “BII Profile 03 Order Only”.\n\nAuf dieser Basis möchte XBestellung ein europaweit einheitliches Format für eine Bestellnachricht schaffen. Dadurch soll die Nutzung der vorhandenen Standards aus Sicht der deutschen Verwaltung vereinfacht, die effiziente Umsetzung des Standards und seiner Bestandteile unterstützt und der Betrieb mit den bestehenden Lösungen harmonisiert werden.\n\n[//]: <> (# Beschlüsse)\n\n\n[//]: <> (Kommentar # Termine \"bevorstehend/geplant\"_n.v._# Termine historisch_n.v.)\n\n[//]: <> (# Weiterführende Informationen)",
+    "childResources": [
+      {
+        "name": "XStandards Einkauf",
+        "slug": "xeinkauf"
+      },
+      {
+        "name": "Peppol Authority",
+        "slug": "peppol"
+      },
+      {
+        "name": "eForms-DE",
+        "slug": "eforms"
+      },
+      {
+        "name": "XRechnung",
+        "slug": "xrechnung"
+      },
+      {
+        "name": "XBestellung",
+        "slug": "xbestellung"
+      }
+    ],
+    "support": [
+      {
+        "title": "Änderungsmanagement",
+        "url": "mailto:xbestellung@finanzen.bremen.de"
+      }
+    ],
+    "artefacts": [
+      {
+        "title": null,
+        "name": "artefaktSpec",
+        "url": "https://xeinkauf.de/app/uploads/2024/07/Spezifikation-XBestellung-v1.0.pdf",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktDocumentation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktTestumgebung",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktRefImplementation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktBetriebskonzept",
+        "url": "https://xeinkauf.de/app/uploads/2025/04/Betriebskonzept_XSE-v2.0.pdf",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "Dokumente zu XBestellung",
+        "url": "https://xeinkauf.de/dokumente/#XBestellung",
+        "license": null
+      }
+    ],
+    "slugMaster": "xeinkauf",
+    "logo": {
+      "path": "https://docs.fitko.de/img/fit-standards/icons/XBestellung.svg",
+      "title": "Logo XBestellung"
+    },
+    "slug": "xbestellung",
+    "artefactNames": [
+      "artefaktSpec",
+      "artefaktDocumentation",
+      "artefaktTestumgebung",
+      "artefaktRefImplementation",
+      "artefaktBetriebskonzept"
+    ],
+    "framework": null,
+    "liability": [
+      {
+        "liability": "Nicht definiert",
+        "date": null,
+        "url": null
+      },
+      {
+        "liability": "Nicht definiert",
+        "date": null,
+        "url": null
+      }
+    ],
+    "dateLastUpdate": "2025-05-08T00:00:00Z",
+    "contextRelation": [
+      "G2G"
+    ],
+    "contextContent": [
+      "undefined"
+    ]
+  },
+  {
+    "funder": "IT-Planungsrat",
+    "contactInformation": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "developer": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "steeringCommittee": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "operator": {
+      "organisation": "XLeitstelle",
+      "url": "https://xleitstelle.de/",
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": "xleitstelle@gv.hamburg.de"
+    },
+    "productOwner": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "initiator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "docsUrl": "",
+    "apiSpecUrl": "",
+    "name": "XBreitband / XTrasse",
+    "shortDescription": "**XBreitband/XTrasse** sind Erweiterungen der Föderalen IT-Standards XBau und XPlanung für den Anwendungsfall Breitbandausbau, Planfeststellung und Raumverträglichkeitsprüfung.",
+    "sourceCodeUrl": "",
+    "status": "regelbetrieb",
+    "tags": [
+      {
+        "name": "status",
+        "status": "regelbetrieb",
+        "value": "regelbetrieb"
+      },
+      {
+        "name": "type",
+        "type": "Datenaustausch-Standard",
+        "value": "Datenaustausch-Standard"
+      },
+      {
+        "name": "slug_master",
+        "slug": "xbau",
+        "value": "xbau"
+      }
+    ],
+    "initialized": true,
+    "text": "# Überblick\n\n**XBreitband** ist der Föderale IT-Standard für die Datenkommunikation von Antragsstellern und Genehmigungsbehörden im Kontext des Breitbandausbaus. Er definiert die Strukturen und Inhalte aller Nachrichten, die erforderlich sind, um die Prozesse in den jeweiligen Verfahren von der Antragstellung bis zum Bescheid abzubilden. Dabei handelt es sich um eine Maschine-zu-Maschine-Kommunikation zwischen Fachanwendungen bzw. Online-Plattformen der beteiligten Akteure.\n\nZweck der Standardisierung ist der verlustfreie Austausch zwischen unterschiedlichen IT-Systemen und Anwendungen in einem maschinenlesbaren und herstellerunabhängigen Datenformat. Dies ermöglicht die Vereinfachung und Beschleunigung der Verfahren wie auch die Automatisierung bestimmter Prüfungen und Abläufe.\n\nNeben den Zustimmungs- und Genehmigungsverfahren (nach Telekommunikationsgesetz, Straßen- und Wegegesetzen der Länder, Straverkehrsordnung) sind ebenso Informationsübermittlungsprozesse (Anzeigen, Beteiligung, Benachrichtigungen) in XBreitband abgebildet.\n\n**XTrasse** ist ein Datenstandard für die Modellierung von Leitungsnetzen. Als Datenaustauschformat unterstützt XTrasse den verlustfreien Transfer von Leitungsplänen zwischen unterschiedlichen IT-Systemen sowie deren internetgestützte Bereitstellung. Der Standard ermöglicht somit den Austausch von vollvektoriellen georeferenzierten Planwerken zwischen Leitungsunternehmen und der Verwaltung im Rahmen von Genehmigungsverfahren sowie die Bereitstellung von Informationen über den Ausbau von Leitungsnetzen.\n\n# Beschlüsse\n\n[2021/40 – Nutzung und Betrieb XBreitband und XTrasse](https://www.it-planungsrat.de/beschluss/beschluss-2021-40)\n\n[2019/55 - Erweiterung der IT-Standards XBau/XPlanung](https://www.it-planungsrat.de/beschluss/beschluss-2019-55)\n\n# Weiterführende Informationen\n\n[Website zum Föderalen IT-Standard XBreitband/XTrasse auf der Homepage XLeitstelle](https://xleitstelle.de/xtrassexbreitband)",
+    "childResources": [
+      {
+        "name": "XBau",
+        "slug": "xbau"
+      },
+      {
+        "name": "XPlanung",
+        "slug": "xplanung"
+      },
+      {
+        "name": "XBreitband / XTrasse",
+        "slug": "xbreitband"
+      },
+      {
+        "name": "XWärmeplan",
+        "slug": "xwaermeplan"
+      }
+    ],
+    "support": [
+      {
+        "title": "Änderungsmanagement",
+        "url": "https://gitlab.opencode.de/xleitstelle"
+      }
+    ],
+    "artefacts": [
+      {
+        "title": null,
+        "name": "artefaktSpec",
+        "url": "https://xleitstelle.de/xtrassexbreitband/download",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktDocumentation",
+        "url": "https://xleitstelle.de/xtrassexbreitband",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktTestumgebung",
+        "url": "https://xleitstelle.de/xtrassexbreitband/xnt",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktRefImplementation",
+        "url": "https://xleitstelle.de/xtrassexbreitband/anwendungen",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktBetriebskonzept",
+        "url": "",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "Handreichung",
+        "url": "https://xleitstelle.de/sites/default/files/2023-01/Handreichung_3_Auflage_2023-01-04.pdf",
+        "license": null
+      }
+    ],
+    "slugMaster": "xbau",
+    "logo": {
+      "path": "https://docs.fitko.de/img/fit-standards/icons/XBreitband-Icon.png",
+      "title": "Logo XBreitband / XTrasse"
+    },
+    "slug": "xbreitband",
+    "artefactNames": [
+      "artefaktSpec",
+      "artefaktDocumentation",
+      "artefaktTestumgebung",
+      "artefaktRefImplementation",
+      "artefaktBetriebskonzept"
+    ],
+    "framework": {
+      "id": "XÖV"
+    },
+    "liability": [
+      {
+        "liability": "Verbindlich (IT-PLR)",
+        "date": "2021-10-29",
+        "url": "https://www.it-planungsrat.de/beschluss/beschluss-2021-40"
+      },
+      {
+        "liability": "Nicht definiert",
+        "date": null,
+        "url": null
+      }
+    ],
+    "dateLastUpdate": "2026-01-13T00:00:00Z",
+    "dateLastUpdateProject": null,
+    "contextRelation": [
+      "G2G",
+      "B2G"
+    ],
+    "contextContent": [
+      "Nicht definiert"
+    ]
+  },
+  {
+    "funder": "",
+    "contactInformation": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "developer": {
+      "organisation": "]init[ AG",
+      "url": "https://www.init.de",
+      "name": null,
+      "phone": null,
+      "contactform": "https://www.xhochschule.de/web/contact",
+      "mail": "beteiligung@xhochschule.de"
+    },
+    "steeringCommittee": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "operator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "productOwner": {
+      "organisation": "Ministerium für Infrastruktur und Digitales des Landes Sachsen-Anhalt für das Themenfeld Bildung",
+      "url": "https://xhochschule.de",
+      "name": null,
+      "phone": null,
+      "contactform": "https://www.xhochschule.de/web/contact",
+      "mail": "poststelle-mid@sachsen-anhalt.de"
+    },
+    "initiator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "docsUrl": "",
+    "apiSpecUrl": "",
+    "name": "XHochschule",
+    "shortDescription": "**XHochschule** bildet den auf XÖV basierenden, medienbruchfreien Datenaustauschstandard für Daten und Dokumente wie Leistungsdaten, Abschlusszeugnissen oder Immatrikulations- und Exmatrikulationsbescheinigungen.",
+    "sourceCodeUrl": "",
+    "status": "umsetzung",
+    "tags": [
+      {
+        "name": "status",
+        "status": "umsetzung",
+        "value": "umsetzung"
+      },
+      {
+        "name": "type",
+        "type": "Datenaustausch-Standard",
+        "value": "Datenaustausch-Standard"
+      },
+      {
+        "name": "slug_master",
+        "slug": "xbildung",
+        "value": "xbildung"
+      }
+    ],
+    "initialized": true,
+    "text": "# Überblick\n\n**XHochschule** ist ein auf XÖV basierender, föderaler IT-Standard für den Datenaustausch im Hochschulwesen und im Zusammenhang mit dem Hochschulwesen.&nbsp;\n\nSeine Spezifikation ermöglicht den medienbruchfreien Austausch von Daten und Dokumente wie Leistungsdaten, Abschlusszeugnissen oder Immatrikulations- und Exmatrikulationsbescheinigungen.\n\nXHochschule ist ein vom IT-Planungsrat auf die Standardisierungsagenda gehobenes Standardisierungsvorhaben des Themenfeld Bildung unter Federführung des Landes Sachsen-Anhalt und des Bundesministeriums für Bildung und Forschung.\n\n# Beschlüsse\n\n[2020/52 - Datenaustausch im Hochschulwesen](https://www.it-planungsrat.de/beschluss/beschluss-2020-52)\n\n# Weiterführende Informationen\n\n[Website des Föderalen IT-Standards XHochschule](https://xhochschule.de/)\n\n[Website des Föderalen IT-Standards XBildung](https://xbildung.de/)\n\n[Aktueller Stand im Standardisierungspfad](https://xbildung.de/web/standardisierungspfad)\n\n[Spezifikationsübersicht](https://xhochschule.de/web/spezifikation)",
+    "childResources": [
+      {
+        "name": "XBildung",
+        "slug": "xbildung"
+      },
+      {
+        "name": "XHochschule",
+        "slug": "xhochschule"
+      },
+      {
+        "name": "XBerufsbildung",
+        "slug": "xberufsbildung"
+      },
+      {
+        "name": "XSchule",
+        "slug": "xschule"
+      }
+    ],
+    "support": [
+      {
+        "title": "Änderungsmanagement",
+        "url": "https://github.com/ThemenfeldBildung/XHochschule/issues"
+      },
+      {
+        "title": "Beteiligungsverfahren",
+        "url": "https://xbildung.de/web/Beteiligungsverfahren"
+      }
+    ],
+    "artefacts": [
+      {
+        "title": null,
+        "name": "artefaktSpec",
+        "url": "https://www.xrepository.de/details/urn:xoev-de:xhochschule-de:def:standard:xhochschule",
+        "license": "CC-BY"
+      },
+      {
+        "title": null,
+        "name": "artefaktDocumentation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktTestumgebung",
+        "url": "https://www.itb.ec.europa.eu/xbildung/upload",
+        "license": "EUPL"
+      },
+      {
+        "title": null,
+        "name": "artefaktRefImplementation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktBetriebskonzept",
+        "url": "",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "Standardisierungsstrategie",
+        "url": "https://www.xhochschule.de/def/strat/0.7/2020-04-19-Standardisierungsstrategie_im_Hochschulwesen_V07b.pdf",
+        "license": "CC-BY"
+      },
+      {
+        "title": null,
+        "name": "Bedarfsbeschreibung",
+        "url": "https://www.xhochschule.de/def/req/1.0/Bedarfsbeschreibung_XHochschule.pdf",
+        "license": "CC-BY"
+      },
+      {
+        "title": null,
+        "name": "Quelltext",
+        "url": "https://github.com/ThemenfeldBildung/XHochschule",
+        "license": "CC-BY"
+      }
+    ],
+    "slugMaster": "xbildung",
+    "logo": {
+      "path": "https://docs.fitko.de/img/fit-standards/icons/XHS_Logo_DE.svg",
+      "title": "Logo XHochschule"
+    },
+    "slug": "xhochschule",
+    "artefactNames": [
+      "artefaktSpec",
+      "artefaktDocumentation",
+      "artefaktTestumgebung",
+      "artefaktRefImplementation",
+      "artefaktBetriebskonzept"
+    ],
+    "framework": {
+      "id": "XÖV"
+    },
+    "liability": [
+      {
+        "liability": "Nicht definiert",
+        "date": null,
+        "url": null
+      }
+    ],
+    "dateLastUpdate": "2025-12-18T00:00:00Z",
+    "dateLastUpdateProject": null,
+    "contextRelation": [
+      "G2G",
+      "C2G",
+      "B2G"
+    ],
+    "contextContent": [
+      "Nicht definiert"
+    ]
+  },
+  {
+    "funder": "Bauministerkonferenz",
+    "contactInformation": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "developer": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "steeringCommittee": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "operator": {
+      "organisation": "XLeitstelle",
+      "url": "https://xleitstelle.de/",
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": "xleitstelle@gv.hamburg.de"
+    },
+    "productOwner": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "initiator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "docsUrl": "",
+    "apiSpecUrl": "",
+    "name": "XPlanung",
+    "shortDescription": "**XPlanung** ist der gesetzlich verbindlich anzuwendende föderale Datenstandard und das Datenaustauschformat für IT-Verfahren, die Planwerke der Raumordnung, Landes- und Regionalplanung, Bauleitplanung und Landschaftsplanung betreffen. ",
+    "sourceCodeUrl": "",
+    "status": "regelbetrieb",
+    "tags": [
+      {
+        "name": "status",
+        "status": "regelbetrieb",
+        "value": "regelbetrieb"
+      },
+      {
+        "name": "type",
+        "type": "Datenaustausch-Standard",
+        "value": "Datenaustausch-Standard"
+      },
+      {
+        "name": "slug_master",
+        "slug": "xbau",
+        "value": "xbau"
+      }
+    ],
+    "initialized": true,
+    "text": "# Überblick\n\n**XPlanung** ist ein Datenstandard und Datenaustauschformat und unterstützt den verlustfreien Transfer von Bauleitplänen, Raumordnungsplänen und Landschaftsplänen zwischen unterschiedlichen IT-Systemen sowie die internetgestützte Bereitstellung von Plänen.\n\nDer Föderale IT-Standard zielt darauf ab, Verwaltungsvorgänge im Bereich der raumbezogenen Planung effektiver und kostengünstiger zu gestalten sowie qualitativ zu verbessern.\n\n# Beschlüsse\n\n[2017/37 - Standardisierungsagenda Austausch im Bau- und Planungsbereich](https://www.it-planungsrat.de/beschluss/beschluss-2017-37)\n\n<br>\n\n# Weiterführende Informationen\n\n[Webseite des Föderalen IT-Standards XPlanung auf der Homepage XLeitstand](https://xleitstelle.de/xplanung)",
+    "childResources": [
+      {
+        "name": "XBau",
+        "slug": "xbau"
+      },
+      {
+        "name": "XPlanung",
+        "slug": "xplanung"
+      },
+      {
+        "name": "XBreitband / XTrasse",
+        "slug": "xbreitband"
+      },
+      {
+        "name": "XWärmeplan",
+        "slug": "xwaermeplan"
+      }
+    ],
+    "support": [
+      {
+        "title": "Änderungsmanagement",
+        "url": "https://xleitstelle.de/jira/XPlanung/tickets"
+      },
+      {
+        "title": "OpenCode Seite",
+        "url": "https://gitlab.opencode.de/xleitstelle"
+      },
+      {
+        "title": "Forum Nutzeraustausch",
+        "url": "https://xleitstelle.de/xplanung/forum_xplanung"
+      }
+    ],
+    "artefacts": [
+      {
+        "title": null,
+        "name": "artefaktSpec",
+        "url": "https://xleitstelle.de/xplanung/releases-xplanung",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktDocumentation",
+        "url": "https://xleitstelle.de/xplanung",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktTestumgebung",
+        "url": "https://gitlab.opencode.de/xleitstelle/xplanung/validierungsregeln/standard",
+        "license": "LGPL"
+      },
+      {
+        "title": null,
+        "name": "artefaktRefImplementation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktBetriebskonzept",
+        "url": "https://xleitstelle.de/leitstelle/betrieb_finanzierung",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "Handreichung",
+        "url": "https://xleitstelle.de/sites/default/files/2023-01/Handreichung_3_Auflage_2023-01-04.pdf",
+        "license": null
+      },
+      {
+        "title": null,
+        "name": "Leitfaden",
+        "url": "https://xleitstelle.de/sites/default/files/2023-07/Leitfaden_XPlanung_2_Auflage.pdf",
+        "license": null
+      }
+    ],
+    "slugMaster": "xbau",
+    "logo": {
+      "path": "https://docs.fitko.de/img/fit-standards/icons/logo-xplanung.png",
+      "title": "Logo XPlanung"
+    },
+    "slug": "xplanung",
+    "artefactNames": [
+      "artefaktSpec",
+      "artefaktDocumentation",
+      "artefaktTestumgebung",
+      "artefaktRefImplementation",
+      "artefaktBetriebskonzept"
+    ],
+    "framework": {
+      "id": "XÖV"
+    },
+    "liability": [
+      {
+        "liability": "Verbindlich (IT-PLR)",
+        "date": "2017-10-05",
+        "url": "https://www.it-planungsrat.de/beschluss/beschluss-2017-37"
+      },
+      {
+        "liability": "Nicht definiert",
+        "date": null,
+        "url": null
+      }
+    ],
+    "dateLastUpdate": "2026-01-13T00:00:00Z",
+    "dateLastUpdateProject": null,
+    "contextRelation": [
+      "G2G",
+      "C2G",
+      "B2G"
+    ],
+    "contextContent": [
+      "Nicht definiert"
+    ]
+  },
+  {
+    "funder": "IT-Planungsrat",
+    "contactInformation": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "developer": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "steeringCommittee": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "operator": {
+      "organisation": "KoSIT",
+      "url": "https://xeinkauf.de/xrechnung/",
+      "name": null,
+      "phone": null,
+      "contactform": "https://xeinkauf.de/kontakt/#support",
+      "mail": "xrechnung@finanzen.bremen.de"
+    },
+    "productOwner": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "initiator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "docsUrl": "",
+    "apiSpecUrl": "",
+    "name": "XRechnung",
+    "shortDescription": "Der Föderale IT-Standard **XRechnung** bildet eine verlässliche Basis für den Austausch elektronischer Rechnungen von und mit deutschen Verwaltungen und ist bereits verpflichtend eingeführt.",
+    "sourceCodeUrl": "",
+    "status": "regelbetrieb",
+    "tags": [
+      {
+        "name": "status",
+        "status": "regelbetrieb",
+        "value": "regelbetrieb"
+      },
+      {
+        "name": "type",
+        "type": "datenaustausch",
+        "value": "datenaustausch"
+      },
+      {
+        "name": "slug_master",
+        "slug": "xeinkauf",
+        "value": "xeinkauf"
+      }
+    ],
+    "initialized": true,
+    "text": "# Überblick\n\nDie öffentlichen Verwaltungen sind nach europäischem Recht dazu verpflichtet, elektronische Rechnungen über digitale Kanäle empfangen und medienbruchfrei verarbeiten zu können.\n\nIn Umsetzung des europäischen Rechts hat der IT-Planungsrat den Föderalen IT-Standard **XRechnung** entwickeln lassen.\n\nDabei handelt es sich um die nationale Ausgestaltung der europäischen Norm EN 16931 zur Umsetzung der Richtlinie 2014/55/EU zur elektronischen Rechnungsstellung mit öffentlichen Auftraggebern.\n\n# Beschlüsse\n\n[2022-50 - Einzelvereinbarung XStandards Einkauf](https://www.it-planungsrat.de/beschluss/beschluss-2022-50)\n\n[2022/49 - Digitalisierung der Beschaffung](https://www.it-planungsrat.de/beschluss/beschluss-2022-49)\n\n[2018/31 - XRechnung: Zwischenbericht, Betriebskonzept und Kostenkalkulation](https://www.it-planungsrat.de/beschluss/beschluss-2018-31)\n\n[2017/22 - Umsetzung des Richtlinie 2014/55/EU (elektronische Rechnungsstellung - eRechnung)](https://www.it-planungsrat.de/beschluss/beschluss-2017-22)\n\n# Weiterführende Informationen\n\n[Website des Föderalen IT-Standards XRechnung](https://xeinkauf.de/xrechnung/)\n\n[Website des Föderalen IT-Standard XStandards Einkauf](https://xeinkauf.de/)",
+    "childResources": [
+      {
+        "name": "XStandards Einkauf",
+        "slug": "xeinkauf"
+      },
+      {
+        "name": "Peppol Authority",
+        "slug": "peppol"
+      },
+      {
+        "name": "eForms-DE",
+        "slug": "eforms"
+      },
+      {
+        "name": "XRechnung",
+        "slug": "xrechnung"
+      },
+      {
+        "name": "XBestellung",
+        "slug": "xbestellung"
+      }
+    ],
+    "support": [
+      {
+        "title": "Änderungsmanagement",
+        "url": "https://projekte.kosit.org/xrechnung/xrechnung"
+      }
+    ],
+    "artefacts": [
+      {
+        "title": null,
+        "name": "artefaktSpec",
+        "url": "https://xeinkauf.de/app/uploads/2024/07/302-XRechnung-2024-06-20.pdf",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktDocumentation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktTestumgebung",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktRefImplementation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktBetriebskonzept",
+        "url": "https://xeinkauf.de/app/uploads/2025/04/Betriebskonzept_XSE-v2.0.pdf",
+        "license": "CC-BY"
+      },
+      {
+        "title": null,
+        "name": "Dokumente zu XRechnung",
+        "url": "https://xeinkauf.de/dokumente/#xrechnung",
+        "license": null
+      }
+    ],
+    "slugMaster": "xeinkauf",
+    "logo": {
+      "path": "https://docs.fitko.de/img/fit-standards/icons/xstandards-einkauf-logo.svg",
+      "title": "Logo XRechnung"
+    },
+    "slug": "xrechnung",
+    "artefactNames": [
+      "artefaktSpec",
+      "artefaktDocumentation",
+      "artefaktTestumgebung",
+      "artefaktRefImplementation",
+      "artefaktBetriebskonzept"
+    ],
+    "framework": null,
+    "liability": [
+      {
+        "liability": "Empfohlen (IT-PLR)",
+        "date": "2017-06-22",
+        "url": "https://www.it-planungsrat.de/beschluss/beschluss-2017-22"
+      },
+      {
+        "liability": "Nicht definiert",
+        "date": null,
+        "url": null
+      }
+    ],
+    "dateLastUpdate": "2025-05-08T00:00:00Z",
+    "contextRelation": [
+      "B2G",
+      "G2G"
+    ],
+    "contextContent": [
+      "undefined"
+    ]
+  },
+  {
+    "funder": "",
+    "contactInformation": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "developer": {
+      "organisation": "]init[ AG",
+      "url": "https://xschule.digital/web/",
+      "name": null,
+      "phone": null,
+      "contactform": "https://xschule.digital/web/contact/",
+      "mail": "beteiligung@xschule.digital"
+    },
+    "steeringCommittee": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "operator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "productOwner": {
+      "organisation": "Ministerium für Infrastruktur und Digitales des Landes Sachsen-Anhalt für das Themenfeld Bildung",
+      "url": "https://xschule.digital/web/",
+      "name": null,
+      "phone": null,
+      "contactform": "https://xschule.digital/web/contact",
+      "mail": "poststelle-mid@sachsen-anhalt.de"
+    },
+    "initiator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "docsUrl": "",
+    "apiSpecUrl": "",
+    "name": "XSchule",
+    "shortDescription": "Mit **XSchule** entsteht eine Bundesländer-übergreifend einheitliche Spezifikation des Datenaustausches im Schulverwaltungswesen, welche unter anderem das digitale Abiturzeugnis und den Schulwechsel zwischen Bundesländern thematisiert.",
+    "sourceCodeUrl": "",
+    "status": "umsetzung",
+    "tags": [
+      {
+        "name": "status",
+        "status": "umsetzung",
+        "value": "umsetzung"
+      },
+      {
+        "name": "type",
+        "type": "Datenaustausch-Standard",
+        "value": "Datenaustausch-Standard"
+      },
+      {
+        "name": "slug_master",
+        "slug": "xbildung",
+        "value": "xbildung"
+      }
+    ],
+    "initialized": true,
+    "text": "# Überblick\n\n**XSchule** ist ein auf XÖV basierender, föderaler IT-Standard für den Datenaustausch im Schulwesen.\n\nSeine Spezifikation soll einen medienbruchfreien Datenaustausch zwischen den Akteur:innen der Lebenslage Schule ermöglichen und so die Interoperabilität von Schulverwaltungsleistungen gemäß Onlinezugangsgesetz (OZG) unterstützen.\n\nXSchule ist ein vom IT-Planungsrat auf die Standardisierungsagenda gehobenes Standardisierungsvorhaben des Themenfeld Bildung unter Federführung des Landes Sachsen-Anhalt und des Bundesministeriums für Bildung und Forschung.\n\n# Beschlüsse\n\n[2021/42 IT-Standard XSchule](https://www.it-planungsrat.de/beschluss/beschluss-2021-42)\n\n# Weiterführende Informationen\n\n[Website des Föderalen IT-Standards XSchule](https://xschule.digital/web/)\n\n[Website des Föderalen IT-Standards XBildung](https://xbildung.de/)\n\n[Aktueller Stand im Standardisierungspfad](https://xbildung.de/web/standardisierungspfad)\n\n[Spezifikationsübersicht](https://xschule.digital/web/spezifikation)",
+    "childResources": [
+      {
+        "name": "XBildung",
+        "slug": "xbildung"
+      },
+      {
+        "name": "XHochschule",
+        "slug": "xhochschule"
+      },
+      {
+        "name": "XBerufsbildung",
+        "slug": "xberufsbildung"
+      },
+      {
+        "name": "XSchule",
+        "slug": "xschule"
+      }
+    ],
+    "support": [
+      {
+        "title": "Änderungsmanagement",
+        "url": "https://github.com/ThemenfeldBildung/XSchule/issues"
+      },
+      {
+        "title": "Beteiligungsverfahren",
+        "url": "https://xschule.digital/web/participation"
+      }
+    ],
+    "artefacts": [
+      {
+        "title": null,
+        "name": "artefaktSpec",
+        "url": "https://www.xrepository.de/details/urn:xoev-de:xschule-digital:def:standard:xschule",
+        "license": "CC-BY"
+      },
+      {
+        "title": null,
+        "name": "artefaktDocumentation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktTestumgebung",
+        "url": "https://www.itb.ec.europa.eu/xbildung/upload",
+        "license": "EUPL"
+      },
+      {
+        "title": null,
+        "name": "artefaktRefImplementation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktBetriebskonzept",
+        "url": "",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "Vorstudie",
+        "url": "https://xschule.digital/def/strat/xschule/0.6/Vorstudie_XSchule_XBildung.pdf",
+        "license": "CC-BY"
+      },
+      {
+        "title": null,
+        "name": "Bedarfsbeschreibung",
+        "url": "https://xschule.digital/def/req/1.0/Bedarfsbeschreibung_XSchule.pdf",
+        "license": "CC-BY"
+      },
+      {
+        "title": null,
+        "name": "Quelltext",
+        "url": "https://github.com/ThemenfeldBildung/XSchule",
+        "license": "CC-BY"
+      }
+    ],
+    "slugMaster": "xbildung",
+    "logo": {
+      "path": "https://docs.fitko.de/img/fit-standards/icons/rsz_2021_02_18_logo_xschule.png",
+      "title": "Logo XSchule"
+    },
+    "slug": "xschule",
+    "artefactNames": [
+      "artefaktSpec",
+      "artefaktDocumentation",
+      "artefaktTestumgebung",
+      "artefaktRefImplementation",
+      "artefaktBetriebskonzept"
+    ],
+    "framework": {
+      "id": "XÖV"
+    },
+    "liability": [
+      {
+        "liability": "Nicht definiert",
+        "date": null,
+        "url": null
+      }
+    ],
+    "dateLastUpdate": "2025-12-18T00:00:00Z",
+    "dateLastUpdateProject": null,
+    "contextRelation": [
+      "G2G",
+      "B2G",
+      "C2G"
+    ],
+    "contextContent": [
+      "Nicht definiert"
+    ]
+  },
+  {
+    "funder": "",
+    "contactInformation": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "developer": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "steeringCommittee": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "operator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "productOwner": {
+      "organisation": "DMK",
+      "url": "https://dmk.rlp.de/",
+      "name": null,
+      "phone": "(06131) 16-2377",
+      "contactform": null,
+      "mail": "dmk@mastd.rlp.de"
+    },
+    "initiator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "docsUrl": "",
+    "apiSpecUrl": "",
+    "name": "Open Document Format (ODF)",
+    "shortDescription": "Standard für den länderübergreifenden Austausch von Office-Dokumenten",
+    "sourceCodeUrl": "",
+    "status": "regelbetrieb",
+    "tags": [
+      {
+        "name": "status",
+        "status": "regelbetrieb",
+        "value": "regelbetrieb"
+      },
+      {
+        "name": "type",
+        "type": null,
+        "value": null
+      },
+      {
+        "name": "slug_master",
+        "slug": "",
+        "value": ""
+      }
+    ],
+    "initialized": true,
+    "text": "# Überblick\n\nOffice Dokumente müssen länderübergreifend innerhalb der öffentlichen Verwaltung ausgetauscht werden können. Insbesondere muss sichergestellt sein, dass ein übermitteltes Dokument korrekt dargestellt wird, editiert und kommentiert werden kann, sowie dass diese Weiterverarbeitung wiederum nach Übermittlung korrekt dargestellt wird.\n\nUm dieses Ziel zu erreichen, streben die **Digitalministerkonferenz**, der **IT-Planungsrat** sowie das **Föderale IT-Standardisierungsboard** eine Standardisierung für Office Dokumente an. Das föderale IT-Standardisierungsboard hat in seiner Sitzung vom 17.09.2025 dem IT-Planungsrat empfohlen, das _Open Document Format_&nbsp;verbindlich vorzugeben, so dass Länderverwaltungen in Zukunft dazu in der Lage sein sollen, Dokumente im Format ODF\n\n*   empfangen\n    \n*   bearbeiten\n    \n*   erstellen\n    \n*   neu versenden\n    \n\nzu können.\n\n> **OASIS Open Document Format for Office Applications** (Kurzform: _OpenDocument_, _ODF_ – engl. _„Offenes Dokumentformat für Büroanwendungen“_) ist ein international genormter [quelloffener Standard](https://de.wikipedia.org/wiki/Offener_Standard) für [Dateiformate](https://de.wikipedia.org/wiki/Dateiformat) von [Bürodokumenten](https://de.wikipedia.org/wiki/Office-Paket) wie Texten, Tabellendokumenten, Präsentationen, Zeichnungen, Bildern und Diagrammen.\n> \n> OpenDocument nutzt für das eigentliche Dokument eine XML-basierte [Auszeichnungssprache](https://de.wikipedia.org/wiki/Auszeichnungssprache), deren Elemente an den Standard [HTML](https://de.wikipedia.org/wiki/Hypertext_Markup_Language) angelehnt sind. Für mathematische Formeln wird eine Untermenge von [MathML](https://de.wikipedia.org/wiki/Mathematical_Markup_Language) und für Formatierungsangaben eine eigene XML-basierte Sprache benutzt. OpenDocument kann mit beliebigen weiteren XML-Sprachen ergänzt werden.\n> \n> Es wurde ursprünglich von [Sun Microsystems](https://de.wikipedia.org/wiki/Sun_Microsystems) entwickelt, durch die Organisation [OASIS](https://de.wikipedia.org/wiki/Organization_for_the_Advancement_of_Structured_Information_Standards) als Standard spezifiziert und 2006 als internationale Norm [ISO](https://de.wikipedia.org/wiki/International_Organization_for_Standardization)/[IEC](https://de.wikipedia.org/wiki/International_Electrotechnical_Commission) 26300 veröffentlicht\n\n_Aus:_ [_Wikipedia_](https://de.wikipedia.org/wiki/OpenDocument) _, zuletzt abgerufen am 07.10.2025, veröffentlicht unter_ [_CC-BY-SA_](https://creativecommons.org/licenses/by-sa/4.0/deed.de) _Lizenz._\n\n## Beschlüsse\n\n\\[IT-PLR 2025/44\\] [Beschluss des IT-Planungsrats für Offene Dokumentenformate](https://www.it-planungsrat.de/beschluss/b-2025-43-it)\n\n\\[IT-PLR 2025/06\\] [Beschluss des IT-Planungsrats für offene Austauschformate bis 2027](https://www.it-planungsrat.de/beschluss/beschluss-2025-06)\n\n\\[DMK 2024/10/15\\] [Beschluss der Digitalministerkonferenz für offene Austauschformate bis 2027](https://dmk.rlp.de/fileadmin/dmk/Dokumente/Beschluesse_zweite_DMK/TOP_15_SH_Beschluss_Einfuehrung_offener_Austauschformate.pdf)\n\n## Weiterführende Informationen\n\n*   [Praxisleitfaden](https://docs.fitko.de/odf-leitfaden/docs/) für den Einsatz in der öffentlichen Verwaltung",
+    "childResources": [],
+    "support": [
+      {
+        "title": "Änderungsmanagement",
+        "url": "https://github.com/oasis-tcs/odf-tc"
+      }
+    ],
+    "artefacts": [
+      {
+        "title": null,
+        "name": "artefaktSpec",
+        "url": "https://docs.oasis-open.org/office/OpenDocument/",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktDocumentation",
+        "url": "https://docs.fitko.de/odf-leitfaden/docs/",
+        "license": "CC-BY"
+      },
+      {
+        "title": null,
+        "name": "artefaktTestumgebung",
+        "url": "https://odftoolkit.org/conformance/ODFValidator.html",
+        "license": "Apache"
+      },
+      {
+        "title": null,
+        "name": "artefaktRefImplementation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktBetriebskonzept",
+        "url": "",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "Konformitätskriterienprüfung",
+        "url": "https://fs.fitko.opendesk.live/s/LaZ6sdqePBddBB7",
+        "license": null
+      }
+    ],
+    "slugMaster": "",
+    "logo": null,
+    "slug": "odf",
+    "artefactNames": [
+      "artefaktSpec",
+      "artefaktDocumentation",
+      "artefaktTestumgebung",
+      "artefaktRefImplementation",
+      "artefaktBetriebskonzept"
+    ],
+    "framework": null,
+    "liability": [
+      {
+        "liability": "Verbindlich (IT-PLR)",
+        "date": "2027-01-01",
+        "url": "https://www.it-planungsrat.de/beschluss/b-2025-44-it"
+      }
+    ],
+    "dateLastUpdate": "2026-01-08T00:00:00Z",
+    "dateLastUpdateProject": null,
+    "contextRelation": [
+      "G2G"
+    ],
+    "contextContent": [
+      "Nicht definiert"
+    ]
+  },
+  {
+    "funder": "",
+    "contactInformation": {
+      "organisation": "Digitalservice",
+      "url": "https://digitalservice.bund.de/",
+      "name": null,
+      "phone": "+49 170 3672758",
+      "contactform": "https://servicestandard.gov.de/feedback-und-kontakt/",
+      "mail": "servicestandard@digitalservice.bund.de"
+    },
+    "developer": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "steeringCommittee": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "operator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "productOwner": {
+      "organisation": "Bundesministerium für Digitales und Staatsmodernisierung (BMDS)",
+      "url": "https://bmds.bund.de/",
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": ""
+    },
+    "initiator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "docsUrl": "",
+    "apiSpecUrl": "",
+    "name": "Servicestandard",
+    "shortDescription": "Der Service­standard hilft Teams und Verantwortlichen, Services der Verwaltung zu entwickeln und zu betreiben.",
+    "sourceCodeUrl": "",
+    "status": "regelbetrieb",
+    "tags": [
+      {
+        "name": "status",
+        "status": "regelbetrieb",
+        "value": "regelbetrieb"
+      },
+      {
+        "name": "type",
+        "type": null,
+        "value": null
+      },
+      {
+        "name": "slug_master",
+        "slug": "servicestandard",
+        "value": "servicestandard"
+      }
+    ],
+    "initialized": true,
+    "text": "# Überlick\n\nDer Servicestandard setzt verbindliche Maßstäbe für gute digitale Angebote der Verwaltung. Durch seine [13 Punkte](https://servicestandard.gov.de/#punkte) werden Services für Bürger:innen und Unternehmen zugänglich, verfügbar und sicher. Für Mitarbeitende der Verwaltung werden Verfahren und Strukturen von digitalen Angeboten verlässlicher, verständlicher und effizienter. Der Servicestandard übersetzt die muss/soll/kann-Anforderungen der [DIN SPEC 66336](https://preview.docs.fitko.dev/entwicklungsportal/fit-standards/servicestandard-dinspec/) in konkrete Maßnahmen und begleitet Schritt für Schritt bei Entwicklung und Betrieb nutzerzentrierter Services. Die&nbsp;[Servicestandard-Website](http://servicestandard.gov.de/) bündelt alle relevanten Informationen und stellt ein stetig wachsendes Angebot an Hilfsmitteln zur Verfügung. Dazu gehören Best Practices, praxisnahe Anleitungen und [Peer Reviews](https://servicestandard.gov.de/service-pruefen/peer-review/).\n\nDie nachfolgende Grafik erläutert den Zusammenhang zwischen dem Servicestandard, der DIN SPEC 66336 und der [Standardverordnung Onlinezugang (OZSV)](https://www.recht.bund.de/bgbl/1/2025/221/VO).\n\n<br>\n\n<img class=\"image_resized op-uc-image op-uc-image_inline\" style=\"width:700px;\" src=\"https://gitlab.opencode.de/fitko/docs/portal/-/raw/main/public/img/fit-standards/standard-specifics/Servicestandard_DIN_SPEC_OZSV.jpg\" alt=\"Das Bild zeigt folgende Beziehungen: Der Servicestandard unterstützt die Umsetzung der DIN SPEC 66336. Die DIN SPEC 66336 benennt Qualitätsanforderungen für die Standard Verordnung Online Zugang (OZSV). Die Anwendung des Servicestandards ist gleichzusetzen mit der Erfüllung der OZSV.\">\n\n## 13 Punkte des Servicestandards\n\n1.) [Nutzende verstehen und Bedürfnisse erkennen](https://servicestandard.gov.de/punkte/1-nutzende-verstehen-und-bedurfnisse-erkennen)  \n2.) [Problem beschreiben und Ziele bestimmen](https://servicestandard.gov.de/punkte/2-problem-beschreiben-und-ziele-bestimmen)  \n3.) [Verantwortung übernehmen und Ressourcen sichern](https://servicestandard.gov.de/punkte/3-verantwortung-ubernehmen-und-ressourcen-sichern)  \n4.) [Lösungen entwickeln, testen, anpassen und Fachwissen einbinden](https://servicestandard.gov.de/punkte/4-losungen-entwickeln-testen-anpassen-und-fachwissen-einbinden)  \n5.) [Bestehendes wiederverwenden und Neues gemeinsam gestalten](https://servicestandard.gov.de/punkte/5-bestehendes-wiederverwenden-und-neues-gemeinsam-gestalten)  \n6.) [Barrierefreie Nutzung sicherstellen und Teilhabe stärken](https://servicestandard.gov.de/punkte/6-barrierefreie-nutzung-sicherstellen-und-teilhabe-staerken)  \n7.) [Offene Standards beachten und Schnittstellen bereitstellen](https://servicestandard.gov.de/punkte/7-offene-standards-beachten-und-schnittstellen-bereitstellen)  \n8.) [Datenschutz umsetzen und Risiken reduzieren](https://servicestandard.gov.de/punkte/8-datenschutz-umsetzen-und-risiken-reduzieren)  \n9.) [Sicherheit herstellen und Vertrauen schaffen](https://servicestandard.gov.de/punkte/9-sicherheit-herstellen-und-vertrauen-schaffen)  \n10.) [Open Source nutzen und Code teilen](https://servicestandard.gov.de/punkte/10-open-source-nutzen-und-code-teilen)  \n11.) [Verfügbarkeit sichern und Störungen beheben](https://servicestandard.gov.de/punkte/11-verfugbarkeit-sichern-und-storungen-beheben)  \n12.) [Wirkung messen und auf Ergebnissen aufbauen](https://servicestandard.gov.de/punkte/12-wirkung-messen-und-auf-ergebnissen-aufbauen)  \n13.) [Rechtliche Hürden erkennen und Regelungen verbessern](https://servicestandard.gov.de/punkte/13-rechtliche-huerden-erkennen-und-regelungen-verbessern)\n\nMehr Informationen zu den Punkten erhalten Sie auf der [Website des Servicestandards](https://servicestandard.gov.de/#punkte).\n\n## Das Handbuch\n\nEine Sammlung an Anleitungen und Praxisberichten wird im [Handbuch](https://servicestandard.gov.de/handbuch/) zum Servicestandard geführt, dessen Inhalte kontinuierlich erweitert werden.\n\n# Beschlüsse\n\n\\[IT-PLR 2025/24\\] [Zustimmung des IT-Planungsrats zur OZG Standardverordnung (OZSV)](https://www.it-planungsrat.de/beschluss/beschluss-2025-24)\n\n# Weiterführende Informationen\n\n[Verordnung über Standards für den Onlinezugang zu Verwaltungsleistungen (OZSV)](https://www.recht.bund.de/bgbl/1/2025/221/VO)\n\n[Anmeldung zum Peer-Review-Verfahren](https://servicestandard.gov.de/service-pruefen/peer-review/)\n\n[Servicestandard auf openCode](https://gitlab.opencode.de/servicestandard)",
+    "childResources": [
+      {
+        "name": "Servicestandard",
+        "slug": "servicestandard"
+      },
+      {
+        "name": "DIN SPEC 66336",
+        "slug": "servicestandard-dinspec"
+      },
+      {
+        "name": "Web Content Accessibility Guidelines (WCAG)",
+        "slug": "wcag"
+      }
+    ],
+    "support": [
+      {
+        "title": "Kontakt bzgl. Servicestandard",
+        "url": "https://servicestandard.gov.de/feedback-und-kontakt/"
+      },
+      {
+        "title": "OpenCode Repository Servicestandards",
+        "url": "https://gitlab.opencode.de/servicestandard/website/-/issues"
+      }
+    ],
+    "artefacts": [
+      {
+        "title": null,
+        "name": "artefaktSpec",
+        "url": "https://servicestandard.gov.de/",
+        "license": "CC-BY"
+      },
+      {
+        "title": null,
+        "name": "artefaktDocumentation",
+        "url": "https://servicestandard.gov.de/handbuch/",
+        "license": "CC-BY"
+      },
+      {
+        "title": null,
+        "name": "artefaktTestumgebung",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktRefImplementation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktBetriebskonzept",
+        "url": "",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "Das Handbuch",
+        "url": "https://servicestandard.gov.de/handbuch/",
+        "license": null
+      }
+    ],
+    "slugMaster": "servicestandard",
+    "logo": null,
+    "slug": "servicestandard",
+    "artefactNames": [
+      "artefaktSpec",
+      "artefaktDocumentation",
+      "artefaktTestumgebung",
+      "artefaktRefImplementation",
+      "artefaktBetriebskonzept"
+    ],
+    "framework": null,
+    "liability": [
+      {
+        "liability": "OZG RV - Rechtsverordnung nach §6 OZG",
+        "date": "2025-10-01",
+        "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2025/221"
+      },
+      {
+        "liability": "Nicht definiert",
+        "date": null,
+        "url": null
+      }
+    ],
+    "dateLastUpdate": "2026-04-28T00:00:00Z",
+    "dateLastUpdateProject": null,
+    "contextRelation": [
+      "G2G",
+      "B2B",
+      "B2G",
+      "C2G"
+    ],
+    "contextContent": [
+      "Nicht definiert"
+    ]
+  },
+  {
+    "funder": "",
+    "contactInformation": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "developer": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "steeringCommittee": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "operator": {
+      "organisation": "DIN e.V.",
+      "url": "https://www.din.de/",
+      "name": null,
+      "phone": "",
+      "contactform": null,
+      "mail": ""
+    },
+    "productOwner": {
+      "organisation": "Bundesministerium für Digitales und Staatsmodernisierung (BMDS)",
+      "url": "https://bmds.bund.de/",
+      "name": null,
+      "phone": null,
+      "contactform": "https://servicestandard.gov.de/feedback-und-kontakt/",
+      "mail": ""
+    },
+    "initiator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "docsUrl": "",
+    "apiSpecUrl": "",
+    "name": "DIN SPEC 66336",
+    "shortDescription": "Der Service­standard hilft Teams und Verantwortlichen, Services der Verwaltung zu entwickeln und zu betreiben.",
+    "sourceCodeUrl": "",
+    "status": "regelbetrieb",
+    "tags": [
+      {
+        "name": "status",
+        "status": "regelbetrieb",
+        "value": "regelbetrieb"
+      },
+      {
+        "name": "type",
+        "type": null,
+        "value": null
+      },
+      {
+        "name": "slug_master",
+        "slug": "servicestandard",
+        "value": "servicestandard"
+      }
+    ],
+    "initialized": true,
+    "text": "# Überblick\n\nIm Rahmen des 2024 gestarteten Überarbeitungsprozess des Servicestandards wurde beim Deutschen Institut für Normung in Zusammenarbeit mit einem breiten Konsortium aus Verwaltung und Wirtschaft die [DIN SPEC 66336](https://servicestandard.gov.de/din-spec-66336) erstellt. Die Spezifikation ergänzt die [13 Punkte](https://servicestandard.gov.de/#punkte) des Servicestandards mit überprüfbaren [muss/soll/kann-Anforderungen](https://servicestandard.gov.de/din-spec-66336/#4-kurzbeschreibung). Zusätzlich gibt sie einen Überblick über weitere rechtlich bindende Vorgaben, Normungen und Richtlinien in [Abschnitt 2](https://servicestandard.gov.de/din-spec-66336/#2-normative-verweisungen).\n\nSomit kann die DIN SPEC 66336 konkret in der Entwicklung, Bereitstellung, Wartung und im Betrieb von Onlineservices und -portalen der öffentlichen Verwaltung verwendet werden. Zudem hilft sie, bei der Beauftragung und Steuerung externer Dienstleister Zeit zu sparen. Ihr Ziel ist es, benutzerfreundliche, effiziente und sichere digitale Dienstleistungen bereitzustellen, die gesetzlichen Vorgaben einhalten und den Bedürfnissen der Nutzenden entsprechen.\n\n## Wie entsteht eine DIN SPEC?\n\nDas Besondere an einer DIN SPEC ist, dass der Prozess bis zur Veröffentlichung – im Vergleich zu einer DIN Norm – deutlich schlanker ist und damit zügiger ablaufen kann. So benötigte die DIN SPEC 66336 nur drei Monate für die Erarbeitung und Veröffentlichung. Wie dieser Prozess genau aussieht, erläutert der DIN e.V. auf seiner [Website](https://www.din.de/de/forschung-und-innovation/din-spec/wie-eine-din-spec-entsteht-63574). Einen konkreten Einblick in die Erarbeitung der DIN SPEC 66336 bietet dieser&nbsp;[Blogbeitrag](https://digitalservice.bund.de/blog/wie-gute-zusammenarbeit-gelingt-einblick-in-die-din-spec-66336). Besonders erwähnt sei an dieser Stelle, dass alle DIN SPECs nach ihrer Veröffentlichung im 3-jährigen Rhythmus systematisch überprüft werden. Im Gegensatz zu DIN-Normen, werden die damit verbundenen Kosten vom Konsortium übernommen, was die Veröffentlichung der Spezifikation unter Creative Commons Lizenz (CC-BY 4.0) ermöglicht.\n\n## Rechtsverbindlichkeit\n\nDie [DIN SPEC 66336](https://servicestandard.gov.de/din-spec-66336) erhält rechtliche Relevanz durch die rechtsverbindliche _Verordnung über Standards für den Onlinezugang zu Verwaltungsleistungen_ [(OZSV)](https://www.recht.bund.de/bgbl/1/2025/221/VO), welche im Einvernehmen zwischen BMI/BMDS und IT-Planungsrat erarbeitet wurde. Die OZSV wird auch Standardverordnung Onlinezugang oder **OZG Standardverordnung** genannt.\n\n# Beschlüsse\n\n\\[IT-PLR 2025/24\\] [Zustimmung des IT-Planungsrats zur OZG Standardverordnung (OZSV)](https://www.it-planungsrat.de/beschluss/beschluss-2025-24)\n\n# Weiterführende Informationen\n\n[Verordnung über Standards für den Onlinezugang zu Verwaltungsleistungen (OZSV)](https://www.recht.bund.de/bgbl/1/2025/221/VO)\n\n[Pressemitellung des DIN e.V. zur DIN SPEC 66336](https://www.din.de/de/din-und-seine-partner/presse/mitteilungen/din-spec-66336-staerkt-digitalisierung-der-verwaltung-1210684)\n\n<br>\n\n<br>\n\n<br>",
+    "childResources": [
+      {
+        "name": "Servicestandard",
+        "slug": "servicestandard"
+      },
+      {
+        "name": "DIN SPEC 66336",
+        "slug": "servicestandard-dinspec"
+      },
+      {
+        "name": "Web Content Accessibility Guidelines (WCAG)",
+        "slug": "wcag"
+      }
+    ],
+    "support": [
+      {
+        "title": "Kommentierung DIN SPEC 66336",
+        "url": "https://din.one/pages/viewpage.action?pageId=225968471"
+      }
+    ],
+    "artefacts": [
+      {
+        "title": null,
+        "name": "artefaktSpec",
+        "url": "https://www.dinmedia.de/de/technische-regel/din-spec-66336/389553818",
+        "license": "CC-BY"
+      },
+      {
+        "title": null,
+        "name": "artefaktDocumentation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktTestumgebung",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktRefImplementation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktBetriebskonzept",
+        "url": "https://www.din.de/resource/blob/333450/a843bd1129b23ae77fd833532ff01c3e/prozessbeschreibung-data.pdf",
+        "license": ""
+      }
+    ],
+    "slugMaster": "servicestandard",
+    "logo": null,
+    "slug": "servicestandard-dinspec",
+    "artefactNames": [
+      "artefaktSpec",
+      "artefaktDocumentation",
+      "artefaktTestumgebung",
+      "artefaktRefImplementation",
+      "artefaktBetriebskonzept"
+    ],
+    "framework": null,
+    "liability": [
+      {
+        "liability": "OZG RV - Rechtsverordnung nach §6 OZG",
+        "date": "2025-10-01",
+        "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2025/221"
+      },
+      {
+        "liability": "Nicht definiert",
+        "date": null,
+        "url": null
+      }
+    ],
+    "dateLastUpdate": "2026-01-13T00:00:00Z",
+    "dateLastUpdateProject": null,
+    "contextRelation": [
+      "G2G",
+      "B2B",
+      "B2G",
+      "C2G"
+    ],
+    "contextContent": [
+      "Onlineservice (OZG)"
+    ]
+  },
+  {
+    "funder": "",
+    "contactInformation": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "developer": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "steeringCommittee": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "operator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "productOwner": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "initiator": {
+      "organisation": "XLeitstelle",
+      "url": "https://xleitstelle.de/leitstelle",
+      "name": null,
+      "phone": "",
+      "contactform": null,
+      "mail": "xleitstelle@gv.hamburg.de"
+    },
+    "docsUrl": "",
+    "apiSpecUrl": "",
+    "name": "XWärmeplan",
+    "shortDescription": "XWärmeplan ist ist ein Fachschema von XPlanung für die kommunale Wärmeplanung sowie für die Nachnutzung dieser auf Landes und Bundesebene.",
+    "sourceCodeUrl": "",
+    "status": "genehmigung_plr",
+    "tags": [
+      {
+        "name": "status",
+        "status": "genehmigung_plr",
+        "value": "genehmigung_plr"
+      },
+      {
+        "name": "type",
+        "type": "Techn.-fachliche Klassifizierungen",
+        "value": "Techn.-fachliche Klassifizierungen"
+      },
+      {
+        "name": "slug_master",
+        "slug": "xbau",
+        "value": "xbau"
+      }
+    ],
+    "initialized": true,
+    "text": "# Überblick\n\nXWärmeplan soll den digitalen Austausch von Ergebnisdaten der kommunalen Wärmeplanungen zwischen Behörden, Planungsbüros und Öffentlichkeit standardisieren. Der Standard stellt sicher, dass Geodaten und zugehörige Sachinformationen systemübergreifend korrekt verstanden, datenbasiert zugänglich und weiterverarbeitet werden können. Insbesondere die Aggregation von prognostizierten Bedarfsdaten sind für strategische Energieentwicklungsplanungen von besonderer Bedeutung.\n\nXWärmeplan fokussiert dabei Ergebnisdaten nach § 23 des Wärmeplanungsgesetz ([WPG](https://www.gesetze-im-internet.de/wpg/)). Der Standard unterstützt damit die Ziele des WPG, verbessert die Interoperabilität und unterstützt die Steuerungsfähigkeit. Er stellt eine technische Grundlage dar, um die Wärmeplanung dauerhaft in digitale Verwaltungs- und Planungsprozesse einzubetten.\n\nUm dieses Ziel zu erreichen wurde XWärmeplan als Fachschema des bewährten und verbindlichen Standards [XPlanung](https://docs.fitko.de/fit-standards/xplanung/) entwickelt. Das [Föderale IT-Standardisierungsboard](https://docs.fitko.de/standardisierungsagenda/docs/standardisierungsboard/) hat die Behandlung im [IT-Planungsrat](https://www.it-planungsrat.de/) empfohlen, welcher die verbindliche Anwendung des Standards für Bund und Länder beschließen kann.\n\n# Beschlüsse\n\nDas FIT-SB hat in seiner Sitzung vom 26.06.2026 die Einbringung in den IT-Planungsrat empfohlen.  \nDas FIT-SB hat in seiner Sitzung vom 04.12.2025 den Bedarf für XWärmeplan anerkannt.\n\n# Weiterführende Informationen\n\nInformationen über XWärmeplan auf der [Website der XLeitstelle Planen und Bauen](https://xleitstelle.de/releases/objektartenkatalogWaermeplan)",
+    "childResources": [
+      {
+        "name": "XBau",
+        "slug": "xbau"
+      },
+      {
+        "name": "XPlanung",
+        "slug": "xplanung"
+      },
+      {
+        "name": "XBreitband / XTrasse",
+        "slug": "xbreitband"
+      },
+      {
+        "name": "XWärmeplan",
+        "slug": "xwaermeplan"
+      }
+    ],
+    "support": [],
+    "artefacts": [
+      {
+        "title": null,
+        "name": "artefaktSpec",
+        "url": "https://gitlab.opencode.de/xleitstelle/xwaermeplan/spezifikation/-/blob/main/Struktur&Konzepte.pdf?ref_type=heads",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktDocumentation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktTestumgebung",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktRefImplementation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktBetriebskonzept",
+        "url": "https://xleitstelle.de/leitstelle/betrieb_finanzierung",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "Objektartenkatalog",
+        "url": "https://xleitstelle.de/releases/objektartenkatalogWaermeplan",
+        "license": null
+      },
+      {
+        "title": null,
+        "name": "Definition of Done",
+        "url": "https://fs.fitko.opendesk.live/s/qE9Rbk7dsNPxxR4",
+        "license": null
+      },
+      {
+        "title": null,
+        "name": "Konformitätskriterienprüfung",
+        "url": "https://fs.fitko.opendesk.live/s/4TDJmmzS5nssq7G",
+        "license": null
+      }
+    ],
+    "slugMaster": "xbau",
+    "logo": {
+      "path": "https://docs.fitko.de/img/fit-standards/icons/logo-xwaerme.jpg",
+      "title": "Logo XWärmeplan"
+    },
+    "slug": "xwaermeplan",
+    "artefactNames": [
+      "artefaktSpec",
+      "artefaktDocumentation",
+      "artefaktTestumgebung",
+      "artefaktRefImplementation",
+      "artefaktBetriebskonzept"
+    ],
+    "framework": {
+      "id": "XÖV"
+    },
+    "liability": [
+      {
+        "liability": "Nicht definiert",
+        "date": null,
+        "url": null
+      },
+      {
+        "liability": "Nicht definiert",
+        "date": null,
+        "url": null
+      }
+    ],
+    "dateLastUpdate": "2026-01-13T00:00:00Z",
+    "dateLastUpdateProject": null,
+    "contextRelation": [
+      "G2G"
+    ],
+    "contextContent": [
+      "Anderer Kontext"
+    ]
+  },
+  {
+    "funder": "",
+    "contactInformation": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "developer": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "steeringCommittee": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "operator": {
+      "organisation": "World Wide Web Consortium (W3C)",
+      "url": "https://www.w3.org/",
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": ""
+    },
+    "productOwner": {
+      "organisation": "Bundeministerium für Arbeit und Soziales",
+      "url": "https://www.bmas.de/DE/Service/Gesetze-und-Gesetzesvorhaben/barrierefreie-informationstechnik-verordnung-2-0.html",
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": ""
+    },
+    "initiator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "docsUrl": "",
+    "apiSpecUrl": "",
+    "name": "Web Content Accessibility Guidelines (WCAG)",
+    "shortDescription": "WCAG ist ein internationaler Standard zur barrierefreien Gestaltung von Internetangeboten, der durch die BITV 2.0 und die Harmonisierte Europäische Norm (EN) 301 549 verbindlich wurde.",
+    "sourceCodeUrl": "",
+    "status": "regelbetrieb",
+    "tags": [
+      {
+        "name": "status",
+        "status": "regelbetrieb",
+        "value": "regelbetrieb"
+      },
+      {
+        "name": "type",
+        "type": "Designsprachen und -systeme",
+        "value": "Designsprachen und -systeme"
+      },
+      {
+        "name": "slug_master",
+        "slug": "servicestandard",
+        "value": "servicestandard"
+      }
+    ],
+    "initialized": true,
+    "text": "# Übersicht\n\nDer W3C Standard [_Web Content Accessibility Guidelines_](https://www.w3.org/WAI/standards-guidelines/wcag/) beinhaltet eine lange Reihe von Handlungsempfehlungen um diverse Inhalte im Internet barrierefreier für Menschen mit Behinderungen zu gestalten. Dabei werden **Blindheit** und **Sehbehinderung**, **Gehörlosigkeit** und nachlassendes **Hörvermögen**, eingeschränkte **Bewegungsfähigkeit**, **Sprachbehinderungen**, **Photosensibilität** und Kombinationen aus diesen Behinderungen sowie Lernbehinderungen und kognitive Einschränkungen berücksichtigt; Es werden jedoch nicht alle Anforderungen für Menschen mit diesen Behinderungen abgedeckt. Diese Richtlinien beziehen sich auf die Barrierefreiheit von Webinhalten auf Desktops, Laptops, Tablets und mobilen Geräten. WCAG wird schon seit vielen Jahren Entwickelt bietet viele nützliche Dokumente und Hilfestellungen.\n\n## Grundlagen der Barrierefreiheit\n\nDie [Web Accessibility Initiative](https://www.w3.org/WAI/) (WAI) des W3C empfiehlt, vor der Konsultation mit WCAG sich mit den folgenden Dokumenten zu beschäftigen:\n\n*   [Introduction to Web Accessibility](https://www.w3.org/WAI/fundamentals/accessibility-intro/)\n    \n*   [Accessibility Principles](https://www.w3.org/WAI/fundamentals/accessibility-principles/)\n    \n\n## Schnellreferenz / Checkliste\n\n[How to meet WCAG (Quick Reference)](https://www.w3.org/WAI/WCAG22/quickref/) ist das zentrale Tool im Umgang mit WCAG. Zum einen ist es eine übersichtliche Checkliste aller Prinzipien und Richtlinien, die in WCAG enthalten sind. Sie werden direkt mit hilfreichen Techniken und Gegenbeispielen verknüpft. Zum anderen können mit dem Tool diverse Suchkriterien und Filter eingestellt werden, um z.B. ein bestimmtes Konformitätsniveau (A, AA, AAA) zu erreichen, oder nur die für eine bestimmte Technologie relevanten Richtlinien anzuzeigen.\n\n## Unterstützende Dokumente\n\nZur Förderung der Adaption von WCAG wurden [umfangreiche Unterlagen](https://www.w3.org/WAI/standards-guidelines/wcag/docs/) angelegt, die formell nicht Teil der Spezifikation sind, für die Umsetzung dieser jedoch hilfreich sein können.\n\n### Techniken\n\nUnter Techniken werden generelle sowie technologie-spezifische Beispiele gesammelt, die die Erfolgskriterien der Richtlinien erfüllen. Dabei wird in drei Kategorien Unterschieden: &quot;ausreichend&quot; (sufficient), &quot;angeraten&quot; (advisory) und &quot;fehlerhaft&quot; (failure). Es gibt eine eigene [Übersichtsseite,](https://www.w3.org/WAI/WCAG22/Understanding/understanding-techniques) wie mit den bereitgestellten Informationen umzugehen ist. Außerdem gibt es eine [Liste aller Techniken für WCAG 2.2.](https://www.w3.org/WAI/WCAG22/Techniques/)\n\n### Verstehen\n\nDie Überlegungen hinter WCAG, ihre Effekte sowie assistive Technologien werden im Dokument [Understanding](https://www.w3.org/WAI/standards-guidelines/wcag/docs/#understanding) erklärt.\n\n### Ergänzende Informationen\n\n[Ergänzende Dokumente](https://www.w3.org/WAI/standards-guidelines/wcag/docs/#supplement) und Tools werden auf der [Website des Standards](https://www.w3.org/WAI/standards-guidelines/wcag/) zur Verfügung gestellt. Des Weiteren sammelt WAI weitere hilfreiche Informationen zum Thema Barrierefreiheit im Internet auf ihrer [Website](https://www.w3.org/WAI/), wie z.B. praktische [Tutorials](https://www.w3.org/WAI/tutorials/).\n\n# Rechtlicher Rahmen\n\n<img class=\"op-uc-image op-uc-image_inline\" src=\"https://gitlab.opencode.de/fitko/docs/portal/-/raw/main/public/img/fit-standards/standard-specifics/WCAG_Kontext.jpg\">\n\nDie obenstehende Grafik veranschaulicht die rechtliche Verbindlichkeit des WCAG-Standards für den Öffentlichen Sektor.\n\n*   Auf der äußersten Ebene regelt das [_Behindertengleichstellungsgesetz (BGG)_](https://www.gesetze-im-internet.de/bgg/index.html) die Verantwortung von Trägern öffentlicher Gewalt bzgl. der Eliminierung der Diskriminierungen von Menschen mit Behinderungen und der Förderung ihrer gleichberechtigten Teilhabe in der Gesellschaft.\n    \n*   Das BGG ermächtigt das [Bundesministerium für Arbeit und Soziales](https://www.bmas.de/DE/Startseite/start.html) zum Erlass der [_Barrierefreie Informationstechnik-Verordnung (BITV 2.0)_](https://www.gesetze-im-internet.de/bitv_2_0/index.html). Die Verordnung verweist wiederum auf s.g. harmonisierte europäische Normen, wie der EN 301 549.\n    \n*   Die [_EN 301 549_](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/03.02.01_60/en_301549v030201p.pdf) legt umfassende Anforderungen an die digitale Barrierefreiheit von IT-Produkten öffentlicher Stellen fest. Sie bezieht sich dabei auf WCAG, speziell auf die Konformitätsstufen A und AA, für die Gestaltung zugänglicher Webseiten und Applikationen.\n    \n*   Der Standard [_PDF/UA (DIN ISO 14289:1:2016-12)_](https://www.dinmedia.de/de/norm/din-iso-14289-1/264640771) basiert auf der Grundlage des PDF-Standards (ISO 32000) und beschreibt Anforderungen an barrierefreie PDF-Dokumente. Dokumente, die dem [PDF/UA](https://www.barrierefreiheit-dienstekonsolidierung.bund.de/Webs/PB/DE/service/lexikon/functions/bmi-lexikon.html?lv2=18267352&lv3=18581626#doc18581626) Standard entsprechen, sind besonders barrierefrei und ermöglichen assistiven Technologien wie Braille-Tastaturen oder Screenreadern eine geeignete Interpretation des Inhalts. Der Standard zählt als _Stand der Technik_, welcher von der BITV vorgegeben wird.\n    \n\nWeitere Informationen zu den genannten Rechtsnormen finden Sie auf der [Website des BMI](https://www.barrierefreiheit-dienstekonsolidierung.bund.de/Webs/PB/DE/gesetze-und-richtlinien/gesetze-und-richtlinien-node.html) oder in der Publikation von [Prof. Dr. Erdmuthe Meyer zu Bexten](https://www.inlibra.com/de/document/view/pdf/uuid/faba0b18-ab24-3439-867d-f9521b8a6b42)  \n[&amp; Randy Uelman](https://www.inlibra.com/de/document/view/pdf/uuid/faba0b18-ab24-3439-867d-f9521b8a6b42), welche Open Access unter [CC-BY-Lizenz](https://creativecommons.org/licenses/by/4.0/) auf [inlibra.com](https://doi.org/10.5771/9783748963349-133) publiziert wurde.\n\n## Privatwirtschaft sowie sonstige Produkte und Dienstleistungen\n\nMit dem [Barrierefreiheitsstärkungsgesetz (BFSG)](https://www.gesetze-im-internet.de/bfsg/) vom 16. Juli 2021 wurden die Bestimmungen der harmonisierten Europäische Norm [_EN 301 549_](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/03.02.01_60/en_301549v030201p.pdf) auf eine Reihe von Produkten und Dienstleistungen ausgeweitet, die nicht nur Trägern öffentlicher Gewalt sondern auch der Privatwirtschaft zugeordnet werden können. Genaueres ist in [§1 des BFSG](https://www.gesetze-im-internet.de/bfsg/__1.html) nachzulesen.\n\n# Weitere Informationen\n\nUnter der Leitung von Aktion Mensch e.V. wurde eine inoffizielle [deutsche Übersetzung](https://outline-rocks.github.io/wcag/translations/WCAG21-de/) der Version 2.1 erstellt. Dies ist nicht die neueste Version, dennoch kann die Übersetzung hilfreich sein, da seit dieser Version vor allem weitere Inhalte ergänzt wurden. Auch in den unterstützenden Dokumenten wird Abwärtskompatibilität angestrebt. Was sich genau geändert hat, finden Sie im [Überblick über die Versionen (eng).](https://www.w3.org/WAI/standards-guidelines/wcag/#versions)\n\nDer Standard wurde von der ISO als [ISO/IEC 40500](https://www.iso.org/standard/91029.html) übernommen.\n\n## Implementierungen\n\nDas [Informationstechnikzentrum Bund](https://www.itzbund.de/DE/itloesungen/standardloesungen/kolibri-barrierefreie-komponentenbibliothek/kolibri.html) (ITZ Bund) stellt die [Komponentenbibliothek für die Barrierefreiheit](https://public-ui.github.io/) besser bekannt als **KoliBri - Public UI** zur Verfügung. Von A wie Alert bis V wie Version-Tag bietet die Bibliothek etwa 50 framework-agnostische Komponenten, deren Konformität mit WCAG geprüft wurden.\n\nAuch das Design System [KERN UX](https://www.kern-ux.de/) gibt an, dass alle ihre Komponenten geprüft wurden und [WCAG entsprechen.](https://www.kern-ux.de/design-system/erste-schritte/projekt-produktverantwortliche) Sie betonen jedoch, dass immer auch die gesamte Anwendung im Kontext geprüft werden muss.\n\n# Lizenz\n\nWCAG steht unter Copyright des W3C. Copyright © \\[12 Dec. 2024\\] [World Wide Web Consortium](https://www.w3.org/). [https://www.w3.org/copyright/document-license-2023/](https://www.w3.org/copyright/document-license-2023/)&quot;\n\nDie Inhalte dieser Seite wurden erstellt auf Basis der Version 2.2, welche unter der [_W3C-Document License_](https://www.w3.org/copyright/document-license-2023/) am 12.12.2024 von der [Accessibility Guidelines Working Group](https://www.w3.org/groups/wg/ag) als Empfehlung mittels des [Recommendation track](https://www.w3.org/policies/process/20231103/#recs-and-notes) veröffentlicht wurde.",
+    "childResources": [
+      {
+        "name": "Servicestandard",
+        "slug": "servicestandard"
+      },
+      {
+        "name": "DIN SPEC 66336",
+        "slug": "servicestandard-dinspec"
+      },
+      {
+        "name": "Web Content Accessibility Guidelines (WCAG)",
+        "slug": "wcag"
+      }
+    ],
+    "support": [
+      {
+        "title": "GitHub",
+        "url": "https://github.com/w3c/wcag/issues"
+      },
+      {
+        "title": "Änderungsmanagement",
+        "url": "https://www.w3.org/WAI/standards-guidelines/wcag/commenting/"
+      },
+      {
+        "title": "Weiterentwicklung",
+        "url": "https://www.w3.org/WAI/standards-guidelines/w3c-process/"
+      },
+      {
+        "title": "Mailing List",
+        "url": "https://www.w3.org/WAI/about/groups/waiig/#mailinglist"
+      }
+    ],
+    "artefacts": [
+      {
+        "title": null,
+        "name": "artefaktSpec",
+        "url": "https://www.w3.org/TR/wcag/",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktDocumentation",
+        "url": "https://www.w3.org/WAI/standards-guidelines/wcag/docs/",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktTestumgebung",
+        "url": "https://www.w3.org/WAI/standards-guidelines/evaluation/",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktRefImplementation",
+        "url": "https://www.w3.org/WAI/WCAG22/Techniques/",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktBetriebskonzept",
+        "url": "https://www.w3.org/WAI/standards-guidelines/w3c-process/",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "Quickreference",
+        "url": "https://www.w3.org/WAI/WCAG22/quickref/",
+        "license": null
+      },
+      {
+        "title": null,
+        "name": "Understanding WCAG",
+        "url": "https://www.w3.org/WAI/standards-guidelines/wcag/docs/#understanding",
+        "license": null
+      }
+    ],
+    "slugMaster": "servicestandard",
+    "logo": null,
+    "slug": "wcag",
+    "artefactNames": [
+      "artefaktSpec",
+      "artefaktDocumentation",
+      "artefaktTestumgebung",
+      "artefaktRefImplementation",
+      "artefaktBetriebskonzept"
+    ],
+    "framework": null,
+    "liability": [
+      {
+        "liability": "Rechtsverordnung",
+        "date": "2011-09-12",
+        "url": "https://www.gesetze-im-internet.de/bitv_2_0/"
+      },
+      {
+        "liability": "Nicht definiert",
+        "date": null,
+        "url": null
+      }
+    ],
+    "dateLastUpdate": "2026-01-27T00:00:00Z",
+    "dateLastUpdateProject": null,
+    "contextRelation": [
+      "G2G",
+      "B2G",
+      "C2G"
+    ],
+    "contextContent": [
+      "Nicht definiert"
+    ]
+  },
+  {
+    "funder": "",
+    "contactInformation": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "developer": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "steeringCommittee": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "operator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "productOwner": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "initiator": {
+      "organisation": "Staatskanzlei Hamburg",
+      "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/senatskanzlei",
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": ""
+    },
+    "docsUrl": "",
+    "apiSpecUrl": "",
+    "name": "ReportDCAT-AP.de",
+    "shortDescription": "ReportDCAT-AP.de ist ein Subprofil des DCAT-AP.de-Standards. Es stellt die standardisierte Erfassung, Beschreibung und Verknüpfung von Metadaten über Datenbestände, Kennzahlen und Berichte (Reports) sicherstellt.",
+    "sourceCodeUrl": "",
+    "status": "bedarfsmeldung",
+    "tags": [
+      {
+        "name": "status",
+        "status": "bedarfsmeldung",
+        "value": "bedarfsmeldung"
+      },
+      {
+        "name": "type",
+        "type": "Datenaustausch-Standard",
+        "value": "Datenaustausch-Standard"
+      },
+      {
+        "name": "slug_master",
+        "slug": "dcat_ap_de",
+        "value": "dcat_ap_de"
+      }
+    ],
+    "initialized": true,
+    "text": "**ReportDCAT-AP.de** ist ein spezifisches Subprofil des [**DCAT-AP.de**](https://docs.fitko.de/fit-standards/dcat_ap_de/)\\-Standards. Es dient als technischer und inhaltlicher Rahmen, der die standardisierte **Erfassung**, **Beschreibung** und **Verknüpfung** von **Metadaten** über **Datenbestände**, **Kennzahlen** und **Berichte** sicherstellt.&nbsp;\n\nIm Rahmen des **Schwerpunktthemas Datennutzung** des IT-Planungsrat wird das Vorprojekt &quot;**Datenlandkarte föderal**&quot; (itPLR-25-008) durchgeführt. Ziel dieses Projekts ist die Vorbereitung der Erstellung einer **Datenlandkarte** als visuelle und strukturelle Darstellung von Datenressourcen. Sie zeigt, wo sich Metadaten befinden, wie sie miteinander verknüpft sind und wie sie genutzt werden. Im Rahmen dieses Vorprojekts  wird die Verbreitung und gemeinsame Weiterentwicklung des Metadatenstandards ReportDCAT-AP.de auf allen föderalen Ebenen gefördert, mit der Intention, den Standard maximal anschlussfähig zu gestalten\n\nUrsprünglich wurde **ReportDCAT-AP.de** in Hamburg entwickelt, um die strukturierte Darstellung aller Daten der Freien und Hansestadt Hamburg (FHH) in einer zentralen **Metadatenplattform, einer Datenlandkarte,** zu ermöglichen.\n\n##   \n\nReportDCAT-AP.de basiert auf dem im [Deutschland-Stack](https://technologie.deutschland-stack.gov.de/) festgelegten [Standard DCAT](https://deutschland-stack.gov.de/gesamtbild/#semantische-technologien-und-echtzeitanalytik) für die Beschreibung und den Austausch von Metadaten in RDF-Serialisierungen und fügt sich somit in die europäische und deutsche Landschaft der Metadaten-Standards ein.",
+    "childResources": [
+      {
+        "name": "DCAT-AP.de",
+        "slug": "dcat_ap_de"
+      },
+      {
+        "name": "ReportDCAT-AP.de",
+        "slug": "report_dcat_ap_de"
+      }
+    ],
+    "support": [
+      {
+        "title": "Konsultationsprozess",
+        "url": "https://gitlab.opencode.de/fhh-data/reportdcat-ap.de"
+      }
+    ],
+    "artefacts": [
+      {
+        "title": null,
+        "name": "artefaktSpec",
+        "url": "https://reportdcat-ap.de/",
+        "license": "CC-0"
+      },
+      {
+        "title": null,
+        "name": "artefaktDocumentation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktTestumgebung",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktRefImplementation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktBetriebskonzept",
+        "url": "",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "Beispiele",
+        "url": "https://gitlab.opencode.de/fhh-data/reportdcat-ap.de/-/tree/main/website/examples",
+        "license": null
+      },
+      {
+        "title": null,
+        "name": "Versionsübersicht",
+        "url": "https://gitlab.opencode.de/fhh-data/reportdcat-ap.de/-/tree/main/website/doc",
+        "license": null
+      }
+    ],
+    "slugMaster": "dcat_ap_de",
+    "logo": null,
+    "slug": "report_dcat_ap_de",
+    "artefactNames": [
+      "artefaktSpec",
+      "artefaktDocumentation",
+      "artefaktTestumgebung",
+      "artefaktRefImplementation",
+      "artefaktBetriebskonzept"
+    ],
+    "framework": {
+      "id": "RDF"
+    },
+    "liability": [
+      {
+        "liability": "Nicht definiert",
+        "date": null,
+        "url": null
+      },
+      {
+        "liability": "Nicht definiert",
+        "date": null,
+        "url": null
+      }
+    ],
+    "dateLastUpdate": "2026-03-17T00:00:00Z",
+    "dateLastUpdateProject": null,
+    "contextRelation": [
+      "G2G",
+      "C2G",
+      "B2G"
+    ],
+    "contextContent": [
+      "Nicht definiert"
+    ]
+  },
+  {
+    "funder": "",
+    "contactInformation": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "developer": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "steeringCommittee": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "operator": {
+      "organisation": "GDI-DE",
+      "url": "https://www.gdi-de.org/",
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": "mail@gdi-de.org"
+    },
+    "productOwner": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "initiator": {
+      "organisation": null,
+      "url": null,
+      "name": null,
+      "phone": null,
+      "contactform": null,
+      "mail": null
+    },
+    "docsUrl": "",
+    "apiSpecUrl": "",
+    "name": "Geodaten-Downloaddienste (Geo-DLS)",
+    "shortDescription": "**Geo-DLS** benennt verbindliche Anforderungen und Empfehlungen für eine interoperable Bereitstellung von Geodaten-Downloaddiensten.",
+    "sourceCodeUrl": "",
+    "status": "genehmigung_plr",
+    "tags": [
+      {
+        "name": "status",
+        "status": "genehmigung_plr",
+        "value": "genehmigung_plr"
+      },
+      {
+        "name": "type",
+        "type": "Architektur-Standard",
+        "value": "Architektur-Standard"
+      },
+      {
+        "name": "slug_master",
+        "slug": "",
+        "value": ""
+      }
+    ],
+    "initialized": true,
+    "text": "# Überblick\n\nDie Geodateninfrastruktur Deutschland (GDI-DE) hat das Ziel, Geodaten von Bund, Ländern und Kommunen für Wirtschaft, Wissenschaft, Verwaltung und Bürger interoperabel und zukunftsfähig bereitzustellen. Dabei wird auf offene Standards und genormte Schnittstellen gesetzt. Diese bilden auch die Grundvoraussetzung für die Integration von Geodaten in E-Governmentprozesse und Applikationen. Innerhalb der GDI-DE erfolgt der standardisierte Zugriff auf die verteilten Geodaten in der Regel über sogenannte **Downloaddienste.**\n\nDas Dokument **„Vorgaben der GDI-DE zur Bereitstellung von Downloaddiensten&quot;** beinhaltet Anforderungen und Empfehlungen, die für eine interoperable Bereitstellung von Downloaddiensten innerhalb Deutschlands notwendig sind bzw. eine solche verbessern. Es lässt darin einen breiten Handlungsspielraum, welcher internationale Standard für die Bereitstellung Anwendung finden kann (WFS, WCS, OAF, SensorThings API oder INSPIRE ATOM-Feed). Je nach verwendeter Technik zur Anwendung kommt, werden spezifische Anforderung an die Konfiguration gestellt, sowie zusätzliche Meta-Informationen gefordert.\n\nDas [Föderale IT-Standardisierungsboard](https://docs.fitko.de/standardisierungsagenda/docs/standardisierungsboard/) hat die Behandlung im [IT-Planungsrat](https://www.it-planungsrat.de/) empfohlen, welcher die verbindliche Anwendung des Standards für Bund und Länder beschließen kann.\n\n# **Beschlüsse**\n\nDas FIT-SB hat in seiner Sitzung am 23.09.2026 die Einbringung in den IT-Planungsrat empfohlen.\n\n<br>\n\n# **Weiterführende Informationen**\n\nInformationen zur GDI-DE: [https://www.gdi-de.org](https://www.gdi-de.org/)&nbsp;  \nDie Geo-DLS-Spezifikation auf Github: [https://gdi-de.github.io/arch-gdi-de-vg-dls/](https://gdi-de.github.io/arch-gdi-de-vg-dls/)\n\n<br>",
+    "childResources": [],
+    "support": [
+      {
+        "title": "Änderungsmanagement",
+        "url": "https://github.com/gdi-de/arch-gdi-de-vg-dls/"
+      }
+    ],
+    "artefacts": [
+      {
+        "title": null,
+        "name": "artefaktSpec",
+        "url": "https://gdi-de.github.io/arch-gdi-de-vg-dls/",
+        "license": "CC-0"
+      },
+      {
+        "title": null,
+        "name": "artefaktDocumentation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktTestumgebung",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktRefImplementation",
+        "url": "n.v.",
+        "license": ""
+      },
+      {
+        "title": null,
+        "name": "artefaktBetriebskonzept",
+        "url": "https://www.gdi-de.org/download/GDI-DE_Verwaltungsvereinbarung_2017.pdf",
+        "license": ""
+      }
+    ],
+    "slugMaster": "",
+    "logo": {
+      "path": "https://docs.fitko.de/img/fit-standards/icons/Logo_GDI-DE.jpg",
+      "title": "Logo Geodaten-Downloaddienste (Geo-DLS)"
+    },
+    "slug": "geo-dls",
+    "artefactNames": [
+      "artefaktSpec",
+      "artefaktDocumentation",
+      "artefaktTestumgebung",
+      "artefaktRefImplementation",
+      "artefaktBetriebskonzept"
+    ],
+    "framework": null,
+    "liability": [
+      {
+        "liability": "Nicht definiert",
+        "date": null,
+        "url": null
+      },
+      {
+        "liability": "Nicht definiert",
+        "date": null,
+        "url": null
+      }
+    ],
+    "dateLastUpdate": "2026-10-14T00:00:00Z",
+    "dateLastUpdateProject": null,
+    "contextRelation": [
+      "G2G",
+      "C2G",
+      "B2G"
+    ],
+    "contextContent": [
+      "Anderer Kontext"
+    ]
+  }
+]
