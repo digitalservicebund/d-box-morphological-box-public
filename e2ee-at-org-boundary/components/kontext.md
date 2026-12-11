@@ -1,6 +1,6 @@
 # Kontext (C4 Ebene 1)
 
-Verallgemeinerte Sicht auf Grundlage der [Komponentenübersicht](Komponentenuebersicht.md): die d-box als ein System, darum die Nutzergruppen, die infrastrukturnutzenden Systeme und die unterstützenden externen Systeme. Fachverfahren werden von Mitarbeiter:innen der Organisationen und Sachbearbeiter:innen der Behörden genutzt, Fachportale von Privatpersonen; diese Beziehungen sind zur Übersicht nicht eingezeichnet. Der Aufbau im Inneren folgt in [container.md](container.md).
+Verallgemeinerte Sicht auf Grundlage der [Komponentenübersicht](Komponentenuebersicht.md): die d-box als ein System, darum die Nutzergruppen, die infrastrukturnutzenden Systeme und die unterstützenden externen Systeme. Eingezeichnet ist, dass Sachbearbeiter:innen der Behörden Fachverfahren und Mitarbeiter:innen der Organisationen Organisationssoftware nutzen. Dass Privatpersonen Fachportale nutzen, ist aus Gründen der Übersichtlichkeit nicht eingezeichnet. Der Aufbau im Inneren folgt in [container.md](container.md).
 
 ```mermaid
 C4Context
@@ -11,7 +11,7 @@ C4Context
     Person(behoerde, "Sachbearbeiter:in, Behörde", "auch Justiz")
 
     System_Ext(orgsw, "Organisationssoftware", "z.B. ERP, Flottenverwaltung; nutzt das SDK")
-    System(dbox, "d-box", "Postfach-Zugang, SDK, Postfach-Backend")
+    System(dbox, "d-box", "Web-App, SDK, API, Backend")
     System_Ext(fach, "Fachverfahren und Fachportale", "nutzen das SDK")
 
     System_Ext(idp, "ID-Provider", "BundID, MUK, eID")
@@ -34,7 +34,7 @@ C4Context
 
 ## Föderierte d-box
 
-Erweiterung der Kontextsicht: Statt eines einzelnen Systems besteht die d-box aus mehreren föderierten d-box-Elementen, darunter zwei d-box-Elemente von Behörden. Das Fachverfahren in Behörde A spricht mit der d-box Behörde A, das Fachverfahren in Behörde B mit der d-box Behörde B; Organisationssoftware A und B sowie Privatpersonen nutzen die d-box Service. Ein eigenes d-box-Element für Organisationen gibt es nicht. Die Elemente tauschen Nachrichten über die Föderation aus (Server-Server). Nur die d-box Service ist an ID-Provider, externe Dienste sowie Fremd- und Altsysteme angebunden.
+Erweiterung der Kontextsicht: Statt eines einzelnen Systems besteht die d-box aus mehreren föderierten d-box-Elementen, darunter zwei d-box-Elemente von Behörden. Das Fachverfahren in Behörde A spricht mit der d-box Behörde A, das Fachverfahren in Behörde B mit der d-box Behörde B; Organisationssoftware A und B sowie Privatpersonen nutzen die d-box Service. Ein eigenes d-box-Element für Organisationen gibt es nicht. Die Elemente tauschen Nachrichten über die Föderation aus (Server-Server). Alle d-box-Elemente sind an ID-Provider, externe Dienste sowie Fremd- und Altsysteme angebunden. Mitarbeiter:innen der Organisationen und Behörden können als Rückfallebene auch die d-box Web-App (d-box Service) direkt nutzen; das ist aus Gründen der Übersichtlichkeit nicht eingezeichnet.
 
 ```mermaid
 C4Context
@@ -55,13 +55,13 @@ C4Context
     System(platzhalter_2, " ")
     System(platzhalter_3, " ")
     System(platzhalter_4, " ")
-    System(dbox_beh_a, "d-box Behörde A", "Nachrichtenräume")
+    System(dbox_beh_a, "d-box Behörde A", "SDK, API, Backend")
     System(platzhalter_5, " ")
     System(platzhalter_6, " ")
     System(platzhalter_7, " ")
-    System(dbox_service, "d-box Service", "Nachrichtenräume, SDK")
+    System(dbox_service, "d-box Service", "Web-App, SDK, API, Backend")
     System(platzhalter_8, " ")
-    System(dbox_beh_b, "d-box Behörde B", "Nachrichtenräume")
+    System(dbox_beh_b, "d-box Behörde B", "SDK, API, Backend")
 
     
     System(platzhalter_9, " ")
@@ -130,5 +130,5 @@ C4Context
 
 ## Offene Punkte
 
-- Verschlüsselung: Nachrichten und Anhänge werden im Client (SDK) Ende-zu-Ende-verschlüsselt, das Backend speichert nur Chiffrat. Offen ist, welche Metadaten (Raummitgliedschaften, MXIDs, Profileinträge) unverschlüsselt bleiben.
+- Verschlüsselung: Nachrichten und Anhänge werden im Client (SDK) Ende-zu-Ende-verschlüsselt, das Backend speichert nur Chiffrat. Offen ist, welche Metadaten (Kommunikationsbeziehungen, Adressen, Profileinträge) unverschlüsselt bleiben.
 - Weitere externe Systeme aus der Komponentenübersicht sind hier zur Vereinfachung weggelassen: PKI, Siegeldienst, Wallet-Adapter/ZID, Malware-Scanner, FöPD.
