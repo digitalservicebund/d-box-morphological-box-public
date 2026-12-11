@@ -14,3 +14,7 @@ pre-push:
       run: tools/check_mermaid/tests/run_tests.sh
     check-mermaid:
       run: tools/check_mermaid/check_mermaid.sh
+    test-check-links:
+      run: tools/check_links/tests/run_tests.sh
+    check-links:
+      run: tools/check_links/check_links.sh

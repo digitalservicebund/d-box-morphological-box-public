@@ -1,34 +1,34 @@
 #!/usr/bin/env bash
-# Prüft morph_box.csv, existing_solutions.csv, abkuerzungen.csv,
-# zentrale_dienste.csv und die CSV-Dateien in vergleich_betrieb/ und
-# vertraulichkeit/ (bzw. übergebene CSV-Dateien).
+# Checks morph_box.csv, existing_solutions.csv, abkuerzungen.csv,
+# zentrale_dienste.csv and the CSV files in vergleich_betrieb/ and
+# vertraulichkeit/ (or the CSV files passed as arguments).
 #
-# Geprüft wird:
-#   - Kodierung: gültiges UTF-8, kein BOM
-#   - Zeilenenden: einheitlich LF oder CRLF, keine Leerzeilen
-#   - CSV-Syntax: Komma als Trennzeichen, korrekt balancierte Anführungszeichen,
-#     Zeilenumbrüche nur in quotierten Zellen
-#   - Header: je nach Datei exakte Spaltennamen oder eindeutige Lösungsnamen
-#   - abkuerzungen.csv: Header "Abkürzung","Bedeutung", Abkürzungen eindeutig
-#   - Spaltenanzahl: jede Zeile hat genau so viele Spalten wie der Header
-#   - zentrale_dienste.csv: exakter Header, "Dienst" nicht leer und eindeutig,
-#     "Funktionen" nicht leer
-#   - vertraulichkeit_stufen.csv: exakter Header, "Stufe" nicht leer,
-#     "Verschlüsselung" nicht leer und eindeutig
-#   - vertraulichkeit_kurzfassung.csv: transponiert, eine Spalte je Stufe;
-#     Header "Stufe" plus nicht leere, eindeutige Stufennamen, erste Spalte
-#     mit exakten Zeilenbezeichnungen, Zeile "Verschlüsselung" nicht leer
-#     und eindeutig
-#   - vertraulichkeit_querschnittsthemen.csv: exakter Header, "Thema" nicht
-#     leer und eindeutig
-#   - Spalte "Dimension": nicht leer
-#   - morph_box.csv: gültige "Auswahl" und keine Lücken in Ausprägungen
-#   - Zellinhalte: kein Markdown (**fett**, *kursiv*, __, `code`, [Link](url),
-#     Aufzählungen, Überschriften)
+# Checks:
+#   - Encoding: valid UTF-8, no BOM
+#   - Line endings: consistently LF or CRLF, no empty lines
+#   - CSV syntax: comma as separator, correctly balanced quotes,
+#     line breaks only in quoted cells
+#   - Header: depending on the file, exact column names or unique solution names
+#   - abkuerzungen.csv: header "Abkürzung","Bedeutung", unique abbreviations
+#   - Column count: every row has exactly as many columns as the header
+#   - zentrale_dienste.csv: exact header, "Dienst" nonempty and unique,
+#     "Funktionen" nonempty
+#   - vertraulichkeit_stufen.csv: exact header, "Stufe" nonempty,
+#     "Verschlüsselung" nonempty and unique
+#   - vertraulichkeit_kurzfassung.csv: transposed, one column per level;
+#     header "Stufe" plus nonempty, unique level names, first column
+#     with exact row labels, row "Verschlüsselung" nonempty
+#     and unique
+#   - vertraulichkeit_querschnittsthemen.csv: exact header, "Thema"
+#     nonempty and unique
+#   - Column "Dimension": nonempty
+#   - morph_box.csv: valid "Auswahl" and no gaps in Ausprägungen
+#   - Cell contents: no Markdown (**bold**, *italic*, __, `code`, [link](url),
+#     lists, headings)
 #
-# Aufruf:  tools/check_csv/check_csv.sh [datei.csv ...]
-# Ohne Argument wird morph_box.csv im Repository-Root geprüft.
-# Exit-Code 0 = alles in Ordnung, 1 = Formatfehler gefunden.
+# Usage:  tools/check_csv/check_csv.sh [file.csv ...]
+# Without arguments, morph_box.csv in the repository root is checked.
+# Exit code 0 = everything OK, 1 = format errors found.
 
 set -euo pipefail
 
@@ -84,7 +84,7 @@ check_file() {
     return 1
   fi
 
-  # Kodierung
+  # Encoding
   if ! iconv -f UTF-8 -t UTF-8 "$file" 2>/dev/null | cat >/dev/null; then
     echo "$file: kein gültiges UTF-8" >&2
     errors=$((errors + 1))
@@ -94,7 +94,7 @@ check_file() {
     errors=$((errors + 1))
   fi
 
-  # Zeilenenden: entweder alle CRLF oder alle LF
+  # Line endings: either all CRLF or all LF
   local total crlf
   total=$(grep -c '' "$file" || true)
   crlf=$(grep -c $'\r$' "$file" || true)
@@ -103,7 +103,7 @@ check_file() {
     errors=$((errors + 1))
   fi
 
-  # CSV-Struktur und Inhalte
+  # CSV structure and contents
   if ! awk -v file="$file" -v expected="$header" -v schema="$schema" '
     BEGIN {
       ncols = split(expected, hdr, "|")

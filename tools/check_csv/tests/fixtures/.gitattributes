@@ -1,5 +1,5 @@
-# Fixtures enthalten absichtlich BOM, CRLF und ungültiges UTF-8.
-# Git darf daran nichts verändern.
+# Fixtures intentionally contain BOM, CRLF and invalid UTF-8.
+# Git must not modify them.
 * -text -diff
 .gitattributes text
 .editorconfig text

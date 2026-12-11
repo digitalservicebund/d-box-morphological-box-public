@@ -1,6 +1,6 @@
 # ZaPuK: Aktualisierung auf v1.1.1
 
-Stand: 2026-11-27. Die Quelle ist die lokale Kopie `quellen/zapuk-v1.1.1/` (Tag v1.1.1, <https://gitlab.opencode.de/it-planungsrat/fit-ab/zapuk/-/tree/v1.1.1>). Sie ersetzt `quellen/zapuk-v1.0.0-121-g7419d8b/` sowie die Kopien von `main` (12.11.2026) und vom Branch `architecture-v1.1` (13.11.2026).
+Stand: 2026-11-27. Die Quelle ist die lokale Kopie `quellen/zapuk-v1.1.1/` (Tag v1.1.1, Commit `e23bc4efa3396370ef19bb7ac3478708209b2e27` vom 26.11.2026, <https://gitlab.opencode.de/it-planungsrat/fit-ab/zapuk/-/tree/v1.1.1>). Sie ersetzt `quellen/zapuk-v1.0.0-121-g7419d8b/` sowie die Kopien von `main` (12.11.2026) und vom Branch `architecture-v1.1` (13.11.2026).
 
 ## Was sich bei ZaPuK geändert hat
 

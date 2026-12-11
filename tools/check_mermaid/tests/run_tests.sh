@@ -1,14 +1,14 @@
 #!/usr/bin/env bash
-# Tests für check_mermaid.sh.
+# Tests for check_mermaid.sh.
 #
-# Testdaten liegen in fixtures/:
-#   good/<name>.md        muss vom Checker als OK akzeptiert werden
-#   bad/<name>.md         muss vom Checker abgelehnt werden
-#   bad/<name>.expected   Text, der in der Fehlermeldung vorkommen muss
+# Test data lives in fixtures/:
+#   good/<name>.md        must be accepted by the checker as OK
+#   bad/<name>.md         must be rejected by the checker
+#   bad/<name>.expected   text that must appear in the error message
 #
-# Neuer Testfall: Datei in good/ oder bad/ anlegen (bei bad/ mit .expected).
+# New test case: add a file to good/ or bad/ (for bad/ with .expected).
 #
-# Aufruf:  tools/check_mermaid/tests/run_tests.sh
+# Usage:  tools/check_mermaid/tests/run_tests.sh
 
 set -uo pipefail
 

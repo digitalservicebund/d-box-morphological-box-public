@@ -1,0 +1,3 @@
+# Fixtures intentionally contain CRLF. Git must not modify them.
+* -text -diff
+.gitattributes text

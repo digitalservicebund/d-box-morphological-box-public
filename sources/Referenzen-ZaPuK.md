@@ -95,7 +95,7 @@ Belege für die Spalte `ZaPuK (Zielarchitektur, Deutschland)` in `existing_solut
 
 ### Abgleich mit v1.1.1, 2026-11-27
 
-Abgleich der Belege mit dem Tag v1.1.1 (26.11.2026) und B-2026/43-IT. Einzelheiten und Konkordanz alt → neu: `ZaPuK/quellen/architektur-technik/_befunde.md`, `ZaPuK/quellen/recht-governance/_befunde.md`, `ZaPuK/quellen/umsetzung-rezeption/_befunde.md`.
+Abgleich der Belege mit dem Tag v1.1.1 (Commit `e23bc4ef`, 26.11.2026) und B-2026/43-IT. Einzelheiten und Konkordanz alt → neu: `ZaPuK/quellen/architektur-technik/_befunde.md`, `ZaPuK/quellen/recht-governance/_befunde.md`, `ZaPuK/quellen/umsetzung-rezeption/_befunde.md`.
 
 - **Status v1.1:** B-2026/43-IT stellt nur fest, dass Phase II abgeschlossen ist (B43 Z. 10), und der Bund bestätigt die Programmverantwortung nach B-2026/18-IT (B43 Z. 12). Die v1.1-Dokumente sind Anlagen, nicht beschlossen; das Repo nennt v1.1 „Abgabefassung für die 51. Sitzung“ (`V/README.md` Z. 49, Z. 76–77). Nicht beschlossen sind die in ÜH Z. 48 erbetenen Punkte: Bestätigung der Zielarchitektur, verbindliche Konsolidierung, Phase III unter Federführung des BMDS, Rechtsetzungs- und Governance-Schritte; ebenso keine Finanzierung (Konzept zur 52. Sitzung, ÜH Z. 194). Die frühere Kennzeichnung der Version 1.1 als Entwurf ist durch „v1.1“ ersetzt; „Entwurf“ steht nur noch für TA, TB, TC, TE1, TE2. I1 und R4 angepasst.
 - **Neue ADRs:** ADR-1121 (Ausgestaltung der Abrufbestätigung) und ADR-1122 (Benachrichtigungsdienst für Bereitstellungen), beide „In Arbeit“ seit 23.11.2026 (ADR-IDX Z. 54–55). Die frühere Angabe „Benachrichtigungsdienst: ADR unbearbeitet“ ist überholt. P1, Ü4 und R3 ergänzt.

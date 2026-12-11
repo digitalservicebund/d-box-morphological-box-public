@@ -1,4 +1,4 @@
-# Fixtures enthalten absichtlich kaputte Bytes; Editoren sollen nichts korrigieren.
+# Fixtures intentionally contain broken bytes; editors must not correct anything.
 [*.{csv,expected}]
 charset = unset
 end_of_line = unset

@@ -1,17 +1,17 @@
 #!/usr/bin/env bash
-# Tests für check_csv.sh.
+# Tests for check_csv.sh.
 #
-# Testdaten liegen in fixtures/:
-#   good/<name>.csv       muss vom Checker als OK akzeptiert werden
-#   bad/<name>.csv        muss vom Checker abgelehnt werden
-#   bad/<name>.expected   Text, der in der Fehlermeldung vorkommen muss
+# Test data lives in fixtures/:
+#   good/<name>.csv       must be accepted by the checker as OK
+#   bad/<name>.csv        must be rejected by the checker
+#   bad/<name>.expected   text that must appear in the error message
 #
-# Neuer Testfall: Datei in good/ oder bad/ anlegen (bei bad/ mit .expected).
-# Die Fixtures enthalten absichtlich kaputte Bytes (BOM, CRLF, ungültiges
-# UTF-8); .gitattributes und .editorconfig in fixtures/ schützen sie davor,
-# von Git oder Editoren verändert zu werden.
+# New test case: add a file to good/ or bad/ (for bad/ with .expected).
+# The fixtures intentionally contain broken bytes (BOM, CRLF, invalid
+# UTF-8); .gitattributes and .editorconfig in fixtures/ protect them from
+# being modified by Git or editors.
 #
-# Aufruf:  tools/check_csv/tests/run_tests.sh
+# Usage:  tools/check_csv/tests/run_tests.sh
 
 set -uo pipefail
 
@@ -55,8 +55,8 @@ if out=$("$checker" 2>&1); then ok standard_morph_box
 else nok standard_morph_box "erwartet OK, bekam:"$'\n'"$out"; fi
 
 printf '\nMehrere Dateien in einem Aufruf\n'
-# Ein Fehler in einer Datei muss den Gesamtaufruf scheitern lassen,
-# egal ob die fehlerhafte Datei zuerst oder zuletzt geprüft wird.
+# An error in one file must make the whole invocation fail,
+# regardless of whether the faulty file is checked first or last.
 expect_multi() {
   local name="$1" msg="$2" out
   shift 2

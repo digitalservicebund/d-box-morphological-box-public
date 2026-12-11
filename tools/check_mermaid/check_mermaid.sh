@@ -1,31 +1,31 @@
 #!/usr/bin/env bash
-# Prüft die Mermaid-Diagramme (```mermaid-Blöcke) in Markdown-Dateien.
+# Checks the Mermaid diagrams (```mermaid blocks) in Markdown files.
 #
-# Ohne Mermaid-Parser: geprüft wird der C4-Teil der Mermaid-Syntax, wie er in
-# e2ee-at-org-boundary/components/ verwendet wird. Unterstützt ist nur das, was hier aufgeführt
-# ist; alles andere wird als Fehler gemeldet (lieber zu streng als zu lax).
+# Without a Mermaid parser: checks the C4 subset of the Mermaid syntax as used
+# in e2ee-at-org-boundary/components/. Only what is listed here is supported;
+# everything else is reported as an error (better too strict than too lax).
 #
-# Geprüft wird:
-#   - Block: mit ``` geschlossen, nicht leer
-#   - erste Zeile: C4Context, C4Container, C4Component, C4Dynamic oder
-#     C4Deployment (andere Diagrammtypen werden abgelehnt)
-#   - jede weitere Zeile ist leer, ein Kommentar (%%), "title ...", "}" oder
-#     ein Makro NAME(argumente) mit bekanntem NAME
-#   - Argumente: durch Komma getrennt, jeweils Alias (Buchstaben, Ziffern, _),
-#     "Text" (ohne weitere Anführungszeichen) oder $schluessel="Wert"
-#   - Elemente (Person, System, Container, Component ...): Alias und
-#     Bezeichnung, kein "{"
-#   - Boundaries (System_Boundary, Container_Boundary ...): Alias und
-#     Bezeichnung, "{" am Zeilenende; "{" und "}" ausgeglichen
-#   - Beziehungen (Rel, BiRel, Rel_U ...): Von, Nach und Bezeichnung
-#   - Aliase eindeutig, Beziehungen und Update*Style verweisen nur auf
-#     definierte Aliase
+# Checks:
+#   - block: closed with ```, not empty
+#   - first line: C4Context, C4Container, C4Component, C4Dynamic or
+#     C4Deployment (other diagram types are rejected)
+#   - every further line is empty, a comment (%%), "title ...", "}" or
+#     a macro NAME(arguments) with a known NAME
+#   - arguments: comma-separated, each an alias (letters, digits, _),
+#     "text" (without further quotes) or $key="value"
+#   - elements (Person, System, Container, Component ...): alias and
+#     label, no "{"
+#   - boundaries (System_Boundary, Container_Boundary ...): alias and
+#     label, "{" at end of line; "{" and "}" balanced
+#   - relationships (Rel, BiRel, Rel_U ...): from, to and label
+#   - aliases unique, relationships and Update*Style refer only to
+#     defined aliases
 #
-# Aufruf:  tools/check_mermaid/check_mermaid.sh [datei.md ...]
-# Ohne Argument werden alle von Git verwalteten Markdown-Dateien mit
-# Mermaid-Block geprüft, außer unter sources/ (Fremdmaterial) und den
-# Test-Fixtures.
-# Exit-Code 0 = alles in Ordnung, 1 = Fehler gefunden.
+# Usage:  tools/check_mermaid/check_mermaid.sh [file.md ...]
+# Without arguments, all Markdown files tracked by Git that contain a
+# Mermaid block are checked, except under sources/ (third-party material)
+# and the test fixtures.
+# Exit code 0 = everything OK, 1 = errors found.
 
 set -uo pipefail
 
@@ -51,7 +51,7 @@ rels='Rel|BiRel|Rel_U|Rel_Up|Rel_D|Rel_Down|Rel_L|Rel_Left|Rel_R|Rel_Right|Rel_B
 
 re_alias='^[A-Za-z0-9_]+$'
 re_macro='^[[:space:]]*([A-Za-z0-9_]+)\((.*)\)[[:space:]]*(\{)?[[:space:]]*$'
-# Ein Argument am Anfang von $rest, danach Komma oder Ende.
+# One argument at the start of $rest, followed by a comma or the end.
 re_arg='^[[:space:]]*([A-Za-z0-9_]+|"[^"]*"|\$[A-Za-z0-9_]+="[^"]*")[[:space:]]*(,(.*))?$'
 
 errors=0
@@ -62,8 +62,8 @@ err() {
   printf '%s:%s: %s\n' "$1" "$2" "$3" >&2
 }
 
-# Zerlegt "$1" in positionale Argumente (args) und benannte ($key=...).
-# Rückgabe 1 bei Syntaxfehler.
+# Splits "$1" into positional arguments (args) and named ones ($key=...).
+# Returns 1 on a syntax error.
 split_args() {
   local rest="$1"
   args=()
@@ -82,11 +82,11 @@ positional_count() {
   echo "$n"
 }
 
-check_alias() {  # datei zeile alias rolle
+check_alias() {  # file line alias role
   [[ "$3" =~ $re_alias ]] || err "$1" "$2" "$4 \"$3\" ist kein gültiger Alias (erlaubt: Buchstaben, Ziffern, _)"
 }
 
-check_block() {  # datei startzeile zeilen...
+check_block() {  # file start_line lines...
   local file="$1" start="$2"; shift 2
   local -a lines=("$@")
   local -A defined=()
