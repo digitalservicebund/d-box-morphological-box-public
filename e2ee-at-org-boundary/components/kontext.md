@@ -16,7 +16,7 @@ C4Context
     System(dbox, "d-box", "Web-App, SDK, API, Backend")
     System_Ext(fach, "Fachverfahren und Fachportale", "nutzen das SDK")
 
-    System_Ext(idp, "ID-Provider", "BundID, MUK, eID")
+    System_Ext(idp, "ID-Provider", "BundID, MUK, eID, EUDI-Wallet, EBW")
     System_Ext(dienste, "Externe Dienste", "Zeitstempel, Push, E-Mail")
     System_Ext(fremd, "Fremd- und Altsysteme", "EGVP, ZBP")
 
@@ -80,7 +80,7 @@ C4Context
     System(platzhalter_17, " ")
     System(platzhalter_18, " ")
     System(platzhalter_19, " ")
-    System_Ext(idp, "ID-Provider", "BundID, MUK, eID")
+    System_Ext(idp, "ID-Provider", "BundID, MUK, eID, EUDI-Wallet, EBW")
     System_Ext(dienste, "Externe Dienste", "Zeitstempel, Push, E-Mail")
     System_Ext(fremd, "Fremd- und Altsysteme", "EGVP, ZBP")
 
