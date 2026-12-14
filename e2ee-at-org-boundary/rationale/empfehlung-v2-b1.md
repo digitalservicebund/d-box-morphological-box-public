@@ -21,6 +21,7 @@ Grundlage sind die Betriebsvergleiche ([kompakt](../../vergleich_betrieb/kompakt
 | Sicherheit | einheitliche Standards zentral am leichtesten durchsetzbar; Betreiber sieht nur Chiffrat | heterogene Betriebs- und Sicherheitsqualität bei Dritt-Backends, größere Angriffsfläche an den Föderationsschnittstellen |
 | Ausfallwirkung (Blast Radius) | Fehler oder Ausfall betrifft strukturell alle Nutzenden, ist aber durch den Betrieb beherrschbar (Geo-Redundanz, gestufte Releases, 24/7-SOC) | geteilt; das zentrale Bürger-Backend und das Verzeichnis bleiben aber kritische Engpässe |
 | Metadaten | zentral an einer Stelle | verteilt (außer im Routing und Verzeichnis) |
+| Interesse an weiteren Betreibern | nicht erforderlich | unklar, ob Länder oder Fachdomänen eigene Backends betreiben wollen |
 | Passung zum Deutschland-Stack | ein einheitlicher Basisdienst Postfach | Basisdienst mit mehreren Betreibern |
 
 ## Gründe für V2-B1
@@ -44,8 +45,8 @@ Diese Punkte müssen bei V2-B1 gezielt adressiert werden:
 
 ## Für V2-B2 spräche
 
-Der Verbund spiegelt die föderale Realität wider, erlaubt schrittweise Migration statt „Big Bang“ und passt am ehesten zum NKR-Leitbild „Bündelung statt Zentralisierung“. Fachdomänen können eigene Backends betreiben. Beides kann erfahrungsgemäß auch zum Nachteil dienen.
+Der Verbund spiegelt die föderale Realität wider, erlaubt schrittweise Migration statt „Big Bang“ und passt am ehesten zum NKR-Leitbild „Bündelung statt Zentralisierung“. Fachdomänen können eigene Backends betreiben. Beides kann sich auch nachteilig auswirken. Zudem ist bei V2-B2 das Interesse unklar: Ob Länder oder Fachdomänen tatsächlich eigene Backends betreiben wollen, ist offen.
 
 ## Zusammenfassung
 
-Wir empfehlen **V2-B1**. Die d-box als Basisdienst des Deutschland-Stacks aus einer Hand vermeidet Betriebsaufwand und Kosten in den Ministerien, hält die Komplexität und damit die Angriffsfläche klein, verhindert Drift im Funktionsumfang und ist am schnellsten startklar. V2-B2 hat Vorteile bei der föderalen Passung, bezahlt sie aber mit höherem Aufwand und höherer Komplexität bei gleicher Vertraulichkeit. Die politischen Risiken von V2-B1 bleiben offen und sind mit offenen Schnittstellen und Standards zu adressieren.
+Wir empfehlen **V2-B1**. Die d-box als Basisdienst des Deutschland-Stacks aus einer Hand vermeidet Betriebsaufwand und Kosten in den Ministerien, hält die Komplexität und damit die Angriffsfläche klein, verhindert Drift im Funktionsumfang und ist am schnellsten startklar.Die Risiken von V2-B1 sind mit offenen Schnittstellen und Standards zu adressieren.
