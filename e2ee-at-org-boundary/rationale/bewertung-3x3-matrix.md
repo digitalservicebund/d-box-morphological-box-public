@@ -39,8 +39,17 @@ Wir schließen sieben der neun Varianten aus:
 1. **Betreiber und Subunternehmer haben vollen Zugriff auf alle Inhalte.** Der Betreiber des Postfach-Backends hat Zugriff auf Inhalt und Anhänge, Absender:in und Empfänger:in, Zeitpunkte und IP-Adressen, „alles, jederzeit“ ([Kurzfassung](../../vertraulichkeit/vertraulichkeit_kurzfassung.csv)). Speicher- und Transportverschlüsselung nutzen Schlüssel des Betreibers und schützen nicht vor ihm ([Stufen](../../vertraulichkeit/vertraulichkeit_stufen.csv)). Das gilt auch für potenzielle Subunternehmer des Betreibers, die im Betrieb Zugriff auf Systeme oder Schlüssel haben (Zeile „Dritte“ in der Kurzfassung).
 2. **Ein Leak betrifft alle Behörden, alle Bürger:innen.** Ein Leak (auch ein internes) enthielte potenziell die gesamte Behördenkommunikation mit allen Nutzenden der d-box. Je mehr Stellen mit Betriebszugriff, desto mehr Angriffs- und Leckpunkte.
 3. **Schutzbedarf Vertraulichkeit „sehr hoch“.** Die angenommene Einstufung nennt Steuer-, Sozial-, Gesundheits- und Justizdaten und einen Kumulationseffekt durch die Bündelung aller Personen an einer Stelle ([Pflichten](../pflichten.md), Entwurf, nicht förmlich festgestellt). Mit V1 liegt dieser Bestand für den Betreiber im Klartext vor.
+6. **Härtung.** Ein Server mit Klartext der gesamten Kommunikation wird zum sicherheitskritischen System und müsste entsprechend aufwendig gehärtet werden ([ZaPuK ADR-1100](../../sources/ZaPuK/quellen/zapuk-v1.1.1/Zielarchitektur/Architekturentscheidungen/ADR-1100-Bilaterale-Kommunikation-Festlegung-E2EE-Endpunkte.md)).
 4. **Nachrüsten nicht vorgesehen.** Die Pflichten sehen Ende-zu-Ende-Verschlüsselung von Beginn an vor, weil sie sich nicht nachrüsten lässt ([Pflichten](../pflichten.md)). V1 würde diese Vorgabe verfehlen.
-5. **Vorbilder sind keine Begründung.** BundID, Unternehmenskonto im Postfach 2.0, ELSTER und GOV.UK Notify arbeiten mit V1, Dänemark und Norwegen vermutlich auch (jeweils nur Indiz). Das zeigt, dass V1 technisch einfach ist (Aufwand „gering“), nicht dass es für den Schutzbedarf der d-box genügt.
+5. **Erwartung der Nutzenden.** Privatpersonen erwarten, dass ihre Daten nur von der zuständigen Person gelesen werden ([ZaPuK ADR-1100](../../sources/ZaPuK/quellen/zapuk-v1.1.1/Zielarchitektur/Architekturentscheidungen/ADR-1100-Bilaterale-Kommunikation-Festlegung-E2EE-Endpunkte.md)).
+7. **Vorbilder sind keine Begründung.** BundID, Unternehmenskonto im Postfach 2.0, ELSTER und GOV.UK Notify arbeiten mit V1, Dänemark und Norwegen vermutlich auch (jeweils nur Indiz). Das zeigt, dass V1 technisch einfach ist (Aufwand „gering“), nicht dass es für den Schutzbedarf der d-box genügt.
+
+**Der Ausschluss von V1 folgt diesen Empfehlungen und Vorgaben:**
+
+- **OZG:** Die Gesetzesbegründung zu § 2 Abs. 7 OZG (OZGÄndG, Juli 2024) sieht für das Nutzerkontopostfach den Umstieg auf Ende-zu-Ende-Verschlüsselung vor ([Neo, Treiber BD8](../../sources/neo-solution-architecture-develop/01_introduction_and_goals.md)).
+- **IT-Planungsrat:** Beschluss 2024/28 nennt die Förderung Ende-zu-Ende-verschlüsselter Lösungskonzepte als Projektziel ([ZaPuK ADR-0012](../../sources/ZaPuK/quellen/zapuk-v1.1.1/Zielarchitektur/Architekturentscheidungen/ADR-0012-Ende-zu-Ende-Verschlüsselungsschicht.md)).
+- **ZaPuK-Anforderung SIC_VER_ÜBE_032:** Die Verschlüsselung darf weder vom Betreiber noch von Dritten gebrochen, umgangen oder entschlüsselt werden können (ADR-0012, ADR-1100).
+- **ZaPuK ADR-1100:** Zero Trust ([ADR-1100](../../sources/ZaPuK/quellen/zapuk-v1.1.1/Zielarchitektur/Architekturentscheidungen/ADR-1100-Bilaterale-Kommunikation-Festlegung-E2EE-Endpunkte.md)).
 
 **Für V1 spräche:** geringster technischer Aufwand. Der Funktionsumfang ist wie in V2 voll (Funktionspostfächer mit Vertretung).
 
