@@ -1,6 +1,6 @@
 # Kontext (C4 Ebene 1)
 
-Verallgemeinerte Sicht auf Grundlage der [Komponentenübersicht](Komponentenuebersicht.md): die d-box als System, darum die Nutzergruppen, die infrastrukturnutzenden Systeme und die unterstützenden externen Systeme. Eingezeichnet ist, dass Sachbearbeiter:innen der Behörden Fachverfahren und Mitarbeiter:innen der Organisationen Organisationssoftware nutzen. Privatpersonen nutzen die d-box direkt über die Web-App oder über die D-App, in die der Postfach-Zugang eingebunden wird. Dass Privatpersonen Fachportale nutzen, ist aus Gründen der Übersichtlichkeit nicht eingezeichnet. Der Aufbau im Inneren folgt in [container.md](container.md).
+Verallgemeinerte Sicht auf Grundlage der [Komponentenübersicht](Komponentenuebersicht.md): die d-box als System, darum die Nutzergruppen, die infrastrukturnutzenden Systeme und die unterstützenden externen Systeme. Eingezeichnet ist, dass Sachbearbeiter:innen der Behörden Fachverfahren und Mitarbeiter:innen der Organisationen Organisationssoftware nutzen. Privatpersonen nutzen die d-box direkt über die Web-App oder über die D-App, in die der Postfach-Zugang eingebunden wird. Was bewusst nicht eingezeichnet ist, steht unter [Nicht eingezeichnet](#nicht-eingezeichnet). Der Aufbau im Inneren folgt in [container.md](container.md).
 
 ## Betriebsvariante 1: Zentraler Betrieb
 
@@ -51,7 +51,7 @@ C4Context
 
 ## Betriebsvariante 2: Föderierte d-box
 
-Statt eines einzelnen Systems besteht die d-box hier aus mehreren föderierten d-box-Systemen. Die d-box Gemeinschaftsinstanz enthält die Web-App und wird von Organisationssoftware und Privatpersonen genutzt, von Privatpersonen direkt oder über die D-App. Behörden ohne eigene d-box schließen sich an die d-box Gemeinschaftsinstanz an (exemplarisch Behörde A und B): Ihr Fachverfahren spricht mit der d-box Gemeinschaftsinstanz. Behörden können alternativ eine eigene d-box hosten (exemplarisch Behörde C und D): Ihr Fachverfahren spricht dann mit dieser. Die Systeme tauschen Nachrichten über die Föderation aus (Server-Server), damit mehrere Behörden am selben Vorgang beteiligt sein können, auch wenn sie unterschiedliche d-box-Systeme nutzen. Alle d-box-Systeme sind an ID-Provider, externe Dienste sowie Fremd- und Altsysteme angebunden. Mitarbeiter:innen der Organisationen und Behörden können als Rückfallebene auch die Web-App der d-box Gemeinschaftsinstanz direkt nutzen; das ist aus Gründen der Übersichtlichkeit nicht eingezeichnet.
+Statt eines einzelnen Systems besteht die d-box hier aus mehreren föderierten d-box-Systemen. Die d-box Gemeinschaftsinstanz enthält die Web-App und wird von Organisationssoftware und Privatpersonen genutzt, von Privatpersonen direkt oder über die D-App. Behörden ohne eigene d-box schließen sich an die d-box Gemeinschaftsinstanz an (exemplarisch Behörde A und B): Ihr Fachverfahren spricht mit der d-box Gemeinschaftsinstanz. Behörden können alternativ eine eigene d-box hosten (exemplarisch Behörde C und D): Ihr Fachverfahren spricht dann mit dieser. Die Systeme tauschen Nachrichten über die Föderation aus (Server-Server), damit mehrere Behörden am selben Vorgang beteiligt sein können, auch wenn sie unterschiedliche d-box-Systeme nutzen. Alle d-box-Systeme sind an ID-Provider, externe Dienste sowie Fremd- und Altsysteme angebunden. Mitarbeiter:innen der Organisationen und Behörden können als Rückfallebene auch die Web-App der d-box Gemeinschaftsinstanz direkt nutzen (nicht eingezeichnet).
 
 ```mermaid
 C4Context
@@ -135,9 +135,22 @@ C4Context
     UpdateLayoutConfig($c4ShapeInRow="5", $c4BoundaryInRow="1")
 ```
 
+## Nicht eingezeichnet
+
+Aus Gründen der Übersichtlichkeit sind folgende Teile nicht eingezeichnet:
+
+- Nutzungsbeziehungen: In Betriebsvariante 2 können Mitarbeiter:innen der Organisationen und Behörden als Rückfallebene die Web-App der d-box Gemeinschaftsinstanz nutzen.
+- Mögliche weitere Clients in die der Postfach-Zugang eingebunden wird (z. B. Bundesportal, Kommunalportal). Sie nutzen die d-box wie die D-App.
+- Weitere externe Systeme aus der Komponentenübersicht:
+  - PKI: Zertifikate für die Systeme der Organisationen und die APIs der Postfach-Backends.
+  - Siegeldienst: qualifiziertes elektronisches Siegeln von Dokumenten vor dem Versand.
+  - Wallet-Adapter/ZID: Ausstellung von Nachweisen in die EUDI-Wallet.
+  - Malware-Scanner: prüft empfangene Nachrichten im Machtbereich des E2EE-Endpunkts, also bei der empfangenden Organisation.
+  - FöPD: Autorisierung von System-zu-System-Zugriffen. Ob sie der Autorisierungsinfrastruktur (AP-API) des IT-PLR entspricht, ist zu klären.
+- Systeme der Verwaltungsprozesse ohne direkte Beziehung zur d-box: Online-Dienste und Serviceportale für die Antragstellung, NOOTS (Datenabruf) und die zentrale Bezahlinfrastruktur des D-Stack. Sie werden von den Fachverfahren genutzt. Die Bezahlinfrastruktur wäre nur einzuzeichnen, wenn Zahlungsaufforderungen über die d-box zugestellt werden.
+
 ## Offene Punkte
 
 - Verschlüsselung: Nachrichten und Anhänge werden im Client (SDK) Ende-zu-Ende-verschlüsselt, das Backend speichert nur Chiffrat. Offen ist, welche Metadaten (Kommunikationsbeziehungen, Adressen, Profileinträge) unverschlüsselt bleiben.
 - Adressierung: noch nicht entschieden. Mit pseudonymer Adresse je Bereich und föderiertem Adressregister (ZaPuK ADR-1105, ADR-1111) liegen Adressregister und Zuordnungsdienst innerhalb der d-box. Mit einem zentralen Verzeichnis mit Kennung, z. B. dem Melderegister, käme ein externes System hinzu.
 - FIT-Connect: Online-Dienste übermitteln Anträge über FIT-Connect an Fachverfahren, Bescheid und weitere Kommunikation laufen über die d-box (Rückkanal ins Postfach). Die d-box baut möglicherweise auf FIT-Connect-SDK und -SSP auf. Offen ist, wie ein über FIT-Connect eingegangener Antrag mit der Kommunikation in der d-box verknüpft wird, ob und wie sich ein Rückkanal von FIT-Connect davon abgrenzt und ob FIT-Connect als Nachbarsystem der Fachverfahren eingezeichnet werden soll.
-- Weitere externe Systeme aus der Komponentenübersicht sind hier zur Vereinfachung weggelassen: PKI, Siegeldienst, Wallet-Adapter/ZID, Malware-Scanner, FöPD.
