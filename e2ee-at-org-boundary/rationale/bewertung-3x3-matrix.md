@@ -24,7 +24,7 @@ Wir schließen sieben der neun Varianten aus:
 - V3 in jeder Betriebsvariante
 - B3 in jeder Vertraulichkeitsstufe
 
-Übrig bleiben **V2-B1** (Variante 1) und **V2-B2** (Variante 2), siehe [README.md](../README.md). Die Gründe für die Ausschlüsse stehen in den folgenden Abschnitten, für V3 und B3 sind sie noch zu sammeln.
+Übrig bleiben **V2-B1** (Variante 1) und **V2-B2** (Variante 2), siehe [README.md](../README.md). Die Gründe für die Ausschlüsse stehen in den folgenden Abschnitten, für B3 sind sie noch zu sammeln.
 
 | | **V1** Transport/Speicher | **V2** Organisationsgrenze | **V3** Endgerät |
 |---|---|---|---|
@@ -55,9 +55,23 @@ Wir schließen sieben der neun Varianten aus:
 
 **Zusammenfassung:** Wir empfehlen V1 in keiner Betriebsvariante, da der Vorteil die Gefahren bei weitem nicht aufwiegt.
 
-### Gegen V3
+### Gegen V3 (Ende-zu-Ende bis Endgerät)
 
-_Noch zu sammeln._
+1. **Keine automatische Übernahme in Fachverfahren und E-Akte.** Die Organisation hat keinen Zugriff auf den Klartext, die Übernahme in Fachverfahren und E-Akte ist nur von Hand durch Sachbearbeitende möglich ([Kurzfassung](../../vertraulichkeit/vertraulichkeit_kurzfassung.csv)). Der Export ist nur über die E2EE-Endpunkte möglich, am Endgerät müssen die Teilnehmenden „komplexe Prozesse“ selbst umsetzen und tragen Mehraufwand ([ZaPuK ADR-1135](../../sources/ZaPuK/quellen/zapuk-v1.1.1/Zielarchitektur/Architekturentscheidungen/ADR-1135-Veraktung-und-Aufbewahrung.md), Option C). Die Pflichten verlangen aber, Nachrichten und Quittungen in die E-Akte zu übernehmen ([Pflichten](../pflichten.md), Aufbewahrung).
+2. **Keine verlässlichen Funktionspostfächer, Vertretung und Weiterarbeit.** Funktionspostfächer mit automatischer Vertretung gibt es nur mit einem technischen Nutzer ohne Schlüssel, sonst ist Vertretung nur von Hand durch Moderation möglich, frühere Nachrichten sehen neue Mitglieder nur, wenn jemand die Schlüssel weitergibt, und fallen alle Teilnehmenden aus, gibt es keinen Zugriff mehr ([Kurzfassung](../../vertraulichkeit/vertraulichkeit_kurzfassung.csv)). ZaPuK bewertet das genauso: Bearbeitungsvertretung sei ohne technischen Nutzer „nicht möglich“, adressierbare Funktionspostfächer mit automatisierter Vertretung „nicht umsetzbar“ ([ZaPuK ADR-1101](../../sources/ZaPuK/quellen/zapuk-v1.1.1/Zielarchitektur/Architekturentscheidungen/ADR-1101-Mehrbenutzer-Kommunikation-Festlegung-E2EE-Endpunkte.md), Option A; ebenso [ADR-1102](../../sources/ZaPuK/quellen/zapuk-v1.1.1/Zielarchitektur/Architekturentscheidungen/ADR-1102-Umsetzung-von-Funktionspostfächern-und-Vorgangsräumen.md) und [ADR-1109](../../sources/ZaPuK/quellen/zapuk-v1.1.1/Zielarchitektur/Architekturentscheidungen/ADR-1109-Raumtopologie-Funktionspostfaecher.md)). Die Pflichten sehen Regeln zu Vertretung und Übergabe an Berechtigte vor, weil sonst Bescheide in verwaisten Postfächern landen und Fristen laufen ([Pflichten](../pflichten.md), Lebenszyklus).
+3. **Schlüsselverlust bedeutet Datenverlust.** Bei Verlust des Endgeräts sind die Nachrichten ohne Backup des Schlüssels verloren ([ZaPuK ADR-1100](../../sources/ZaPuK/quellen/zapuk-v1.1.1/Zielarchitektur/Architekturentscheidungen/ADR-1100-Bilaterale-Kommunikation-Festlegung-E2EE-Endpunkte.md)). Das Verlustrisiko ist besonders bei Privatpersonen hoch, die meist ein einziges Gerät nutzen und lange Wiederherstellungsschlüssel ablehnen ([ZaPuK ADR-1147](../../sources/ZaPuK/quellen/zapuk-v1.1.1/Zielarchitektur/Architekturentscheidungen/ADR-1147-Schluesselwiederherstellung.md)). Die Pflichten verlangen aber, dass Quittungen und Nachrichten beweissicher aufbewahrt werden.
+4. **Serverseitige Dienste entfallen.** Suche ist nur im Client möglich, serverseitige Archivierung nicht ([ZaPuK ADR-1100](../../sources/ZaPuK/quellen/zapuk-v1.1.1/Zielarchitektur/Architekturentscheidungen/ADR-1100-Bilaterale-Kommunikation-Festlegung-E2EE-Endpunkte.md)). Auch die Malware-Prüfung kann nur auf dem Endgerät stattfinden, nicht zentral oder im Server der Organisation ([Querschnittsthemen](../../vertraulichkeit/vertraulichkeit_querschnittsthemen.csv)). Ob und wie gut geprüft wird, hängt vom Endgerät ab, Privatpersonen ohne Schutz sind ungeschützt ([ZaPuK ADR-1130](../../sources/ZaPuK/quellen/zapuk-v1.1.1/Zielarchitektur/Architekturentscheidungen/ADR-1130-Malware-Prüfung.md), Option B; serverseitige Dienste „nicht umsetzbar“ nach [ADR-1101](../../sources/ZaPuK/quellen/zapuk-v1.1.1/Zielarchitektur/Architekturentscheidungen/ADR-1101-Mehrbenutzer-Kommunikation-Festlegung-E2EE-Endpunkte.md), Option A).
+5. **Hoher technischer Aufwand.** Alle Beteiligten brauchen Ende-zu-Ende-fähige Clients ([Kurzfassung](../../vertraulichkeit/vertraulichkeit_kurzfassung.csv)).
+
+**Der Ausschluss von V3 folgt diesen Empfehlungen und Vorgaben:**
+
+- **ADR-1101, Option A (E2EE ohne Automatisierung):** entspricht V3. Nachteile laut ZaPuK: Bearbeitungsvertretung nur manuell, keine serverseitigen Dienste, keine automatisierten Funktionspostfächer, kein Zugriff bei Ausfall aller Teilnehmenden ([ADR-1101](../../sources/ZaPuK/quellen/zapuk-v1.1.1/Zielarchitektur/Architekturentscheidungen/ADR-1101-Mehrbenutzer-Kommunikation-Festlegung-E2EE-Endpunkte.md))
+- **ADR-1135 (Veraktung):** Archivierung nur an E2EE-Endpunkten, am Endgerät mit komplexen Prozessen und Mehraufwand ([ADR-1135](../../sources/ZaPuK/quellen/zapuk-v1.1.1/Zielarchitektur/Architekturentscheidungen/ADR-1135-Veraktung-und-Aufbewahrung.md))
+- **ADR-1130 (Malware-Prüfung):** am Endgerät hängt die Prüfqualität vom Gerät ab ([ADR-1130](../../sources/ZaPuK/quellen/zapuk-v1.1.1/Zielarchitektur/Architekturentscheidungen/ADR-1130-Malware-Prüfung.md))
+
+**Für V3 spräche:** höchster Schutz, „die sicherste Option“ ([ADR-1101](../../sources/ZaPuK/quellen/zapuk-v1.1.1/Zielarchitektur/Architekturentscheidungen/ADR-1101-Mehrbenutzer-Kommunikation-Festlegung-E2EE-Endpunkte.md)). Klartext liegt nur auf dem Endgerät, weder der Betreiber noch die Organisation können Inhalte lesen, und ein Leak auf Serverseite enthielte keine Inhalte.
+
+**Zusammenfassung:** Wir empfehlen V3 in keiner Betriebsvariante, weil die Verwaltung ihre Vorgänge damit nicht verlässlich bearbeiten kann (Funktionspostfächer, Vertretung, Fachverfahren, Schlüsselverlust).
 
 ### Gegen B3
 
