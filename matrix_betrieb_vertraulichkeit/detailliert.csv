@@ -1,0 +1,56 @@
+"Betriebsmodell / Verschlüsselung","Transport- und Speicherverschlüsselung","Ende-zu-Ende bis Organisationsgrenze","Ende-zu-Ende bis Endgerät"
+"Ein staatlicher Betreiber","• Inhalt lesen: der Betreiber alle Inhalte aller Nutzenden, jede Organisation ihre eigenen Vorgänge
+• Metadaten: alle Kommunikationsbeziehungen bei einem Betreiber
+• Funktionsumfang: voll, Suche und Vertretung auf dem Server
+• Aufwand: gering, Standardtechnik, schnellster Start und niedrigste Kosten
+• Hauptrisiko: Angriff, Fehler oder Innentäter beim Betreiber legen die Inhalte aller Nutzenden offen (Kumulationseffekt)
+• Einordnung: bei sehr hohem Schutzbedarf kaum vertretbar
+• Beispiele: BundID, ELSTER, Dänemark [Indiz]","• Inhalt lesen: der Betreiber nur Chiffrat, jede Organisation ihre eigenen Vorgänge nach Entschlüsselung an ihrer Grenze
+• Metadaten: alle Kommunikationsbeziehungen bei einem Betreiber, mindestens bis zur empfangenden Organisation
+• Funktionsumfang: voll, über Systeme der Organisation
+• Aufwand: sehr hoch, Ende-zu-Ende-fähige Clients für Privatpersonen und Komponente mit Schlüsseln in jeder Organisation, aber nur ein Backend ohne Föderation
+• Hauptrisiko: Metadaten aller Nutzenden an einer Stelle, Schlüsselkomponenten in vielen Organisationen mit ungleichem Sicherheitsniveau
+• Einordnung: schützt die Inhalte vor dem Betreiber bei vollem Funktionsumfang, die Metadaten aller Nutzenden bleiben aber an einer Stelle
+• Beispiele: Gerichte gegenüber Mein Justizpostfach, Verschlüsselung endet an der Empfangskomponente [Indiz]","• Inhalt lesen: nur die Endgeräte der Beteiligten, die Organisation nicht automatisch
+• Metadaten: alle Kommunikationsbeziehungen bei einem Betreiber
+• Funktionsumfang: gering, Vertretung nur von Hand, kein Zugriff bei Ausfall aller Teilnehmenden, Übernahme in Fachverfahren und E-Akte nur von Hand
+• Aufwand: hoch, Ende-zu-Ende-fähige Clients für Privatpersonen und Beschäftigte, nur ein Backend
+• Hauptrisiko: Schlüsselverlust und fehlende Vertretung im Behördenalltag, Metadaten zentral
+• Einordnung: stärkster Schutz der Inhalte bei einfachstem Betrieb, für den Massenverkehr der Verwaltung zu eingeschränkt
+• Beispiele: Mein Justizpostfach mit Schlüsseldatei nur bei der Person"
+"Staatlich-föderierter Verbund (Hybrid)","• Inhalt lesen: jeder Betreiber die Inhalte seiner Teilnehmenden, jede Organisation ihre eigenen Vorgänge
+• Metadaten: verteilt auf die Backends, Verzeichnis zentral
+• Funktionsumfang: voll
+• Aufwand: mittel, Föderation, Verzeichnis und Abstimmung zwischen Betreibern, Standardtechnik bei der Verschlüsselung
+• Hauptrisiko: Inhalte im Klartext bei mehreren Stellen, das schwächste Backend bestimmt das Niveau, Föderationsschnittstellen als Angriffsfläche
+• Einordnung: Mehraufwand der Föderation ohne Gewinn an Vertraulichkeit der Inhalte","• Inhalt lesen: die Betreiber nur Chiffrat, jede Organisation ihre eigenen Vorgänge nach Entschlüsselung an ihrer Grenze, mit eigenem Backend vollständig in eigener Hand
+• Metadaten: verteilt, jeder Betreiber sieht die Beziehungen seiner Teilnehmenden
+• Funktionsumfang: voll, über Systeme der Organisation
+• Aufwand: sehr hoch, höchster der Matrix: Ende-zu-Ende-fähige Clients, Komponente mit Schlüsseln in jeder Organisation, Föderation über Betreibergrenzen
+• Hauptrisiko: Komplexität und langsamer Start, ungleiches Sicherheitsniveau der Schlüsselkomponenten und eigenen Backends
+• Einordnung: schützt die Inhalte vor den Betreibern bei vollem Funktionsumfang und verteilt die Metadaten, verlangt aber den höchsten Aufwand
+• Beispiele: ZaPuK-Zielbild mit technischem Nutzer mit Schlüsseln","• Inhalt lesen: nur die Endgeräte der Beteiligten, die Organisation nicht automatisch
+• Metadaten: verteilt, jeder Betreiber sieht die Beziehungen seiner Teilnehmenden
+• Funktionsumfang: gering, Vertretung nur von Hand, kein Zugriff bei Ausfall aller Teilnehmenden, Übernahme in Fachverfahren und E-Akte nur von Hand
+• Aufwand: hoch, Ende-zu-Ende-fähige Clients für Privatpersonen und Beschäftigte, dazu Föderation
+• Hauptrisiko: geringer Funktionsumfang im Behördenalltag, dazu Abstimmungsaufwand zwischen Betreibern
+• Einordnung: stärkster Schutz der Inhalte und verteilte Metadaten, für den Massenverkehr der Verwaltung zu eingeschränkt
+• Beispiele: ZaPuK-Zielbild für höchsten Schutzbedarf, Pilot Neo"
+"Markt / Offener Betreiberverbund","• Inhalt lesen: jeder private Anbieter die Inhalte seiner Kundinnen und Kunden
+• Metadaten: bei den Anbietern und im zentralen Verzeichnis
+• Funktionsumfang: voll, Zusatzfunktionen im Wettbewerb
+• Aufwand: technisch gering, aber hoher Aufwand für Zulassung, Aufsicht und Verträge
+• Hauptrisiko: kommerzielle Zweitverwertung, ungleiches Sicherheitsniveau, Marktaustritt eines Anbieters
+• Einordnung: nur mit strenger Zulassung und Aufsicht vertretbar
+• Beispiele: Norwegen [Indiz]","• Inhalt lesen: die Anbieter nur Chiffrat, jede Organisation ihre eigenen Vorgänge nach Entschlüsselung an ihrer Grenze
+• Metadaten: bei den Anbietern und im zentralen Verzeichnis
+• Funktionsumfang: voll, über Systeme der Organisation
+• Aufwand: sehr hoch, Ende-zu-Ende-fähige Clients aller Anbieter müssen zusammenarbeiten, Komponente mit Schlüsseln in jeder Organisation, Zulassung und Prüfung der Anbieter
+• Hauptrisiko: Ende-zu-Ende-Verschlüsselung muss bei allen Anbietern gleich gut umgesetzt und laufend geprüft werden, Metadaten bei Privaten, kein tragfähiger Markt
+• Einordnung: schützt die Inhalte vor den Anbietern, löst aber die Probleme des Marktmodells nicht
+• Beispiele: TI-Messenger der gematik mit mehreren zugelassenen Anbietern [Annahme]","• Inhalt lesen: nur die Endgeräte der Beteiligten, die Organisation nicht automatisch
+• Metadaten: bei den Anbietern und im zentralen Verzeichnis
+• Funktionsumfang: gering, Vertretung nur von Hand, kein Zugriff bei Ausfall aller Teilnehmenden, Übernahme in Fachverfahren und E-Akte nur von Hand
+• Aufwand: hoch, Ende-zu-Ende-fähige Clients aller Anbieter müssen zusammenarbeiten, Schlüssel müssen beim Anbieterwechsel mitgehen
+• Hauptrisiko: geringer Funktionsumfang macht das Angebot unattraktiv und verschärft das Henne-Ei-Problem
+• Einordnung: stärkster Schutz der Inhalte vor den Anbietern, aber kaum Geschäftsmodell für sie"
