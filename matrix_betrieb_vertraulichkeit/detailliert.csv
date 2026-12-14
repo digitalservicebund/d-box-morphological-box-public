@@ -4,7 +4,7 @@
 • Funktionsumfang: voll, Suche und Vertretung auf dem Server
 • Aufwand: gering, Standardtechnik, schnellster Start und niedrigste Kosten
 • Hauptrisiko: Angriff, Fehler oder Innentäter beim Betreiber legen die Inhalte aller Nutzenden offen (Kumulationseffekt)
-• Einordnung: bei sehr hohem Schutzbedarf kaum vertretbar
+• Einordnung: nicht empfohlen, Risiko bei sehr hohem Schutzbedarf zu groß
 • Beispiele: BundID, ELSTER, Dänemark [Indiz]","• Inhalt lesen: der Betreiber nur Chiffrat, jede Organisation ihre eigenen Vorgänge nach Entschlüsselung an ihrer Grenze
 • Metadaten: alle Kommunikationsbeziehungen bei einem Betreiber, mindestens bis zur empfangenden Organisation
 • Funktionsumfang: voll, über Systeme der Organisation
@@ -23,7 +23,7 @@
 • Funktionsumfang: voll
 • Aufwand: mittel, Föderation, Verzeichnis und Abstimmung zwischen Betreibern, Standardtechnik bei der Verschlüsselung
 • Hauptrisiko: Inhalte im Klartext bei mehreren Stellen, das schwächste Backend bestimmt das Niveau, Föderationsschnittstellen als Angriffsfläche
-• Einordnung: Mehraufwand der Föderation ohne Gewinn an Vertraulichkeit der Inhalte","• Inhalt lesen: die Betreiber nur Chiffrat, jede Organisation ihre eigenen Vorgänge nach Entschlüsselung an ihrer Grenze, mit eigenem Backend vollständig in eigener Hand
+• Einordnung: nicht empfohlen, Risiko bei sehr hohem Schutzbedarf zu groß, dazu Mehraufwand der Föderation ohne Gewinn an Vertraulichkeit der Inhalte","• Inhalt lesen: die Betreiber nur Chiffrat, jede Organisation ihre eigenen Vorgänge nach Entschlüsselung an ihrer Grenze, mit eigenem Backend vollständig in eigener Hand
 • Metadaten: verteilt, jeder Betreiber sieht die Beziehungen seiner Teilnehmenden
 • Funktionsumfang: voll, über Systeme der Organisation
 • Aufwand: sehr hoch, höchster der Matrix: Ende-zu-Ende-fähige Clients, Komponente mit Schlüsseln in jeder Organisation, Föderation über Betreibergrenzen
@@ -41,7 +41,7 @@
 • Funktionsumfang: voll, Zusatzfunktionen im Wettbewerb
 • Aufwand: technisch gering, aber hoher Aufwand für Zulassung, Aufsicht und Verträge
 • Hauptrisiko: kommerzielle Zweitverwertung, ungleiches Sicherheitsniveau, Marktaustritt eines Anbieters
-• Einordnung: nur mit strenger Zulassung und Aufsicht vertretbar
+• Einordnung: nicht empfohlen, Risiko auch mit strenger Zulassung und Aufsicht zu groß
 • Beispiele: Norwegen [Indiz]","• Inhalt lesen: die Anbieter nur Chiffrat, jede Organisation ihre eigenen Vorgänge nach Entschlüsselung an ihrer Grenze
 • Metadaten: bei den Anbietern und im zentralen Verzeichnis
 • Funktionsumfang: voll, über Systeme der Organisation
