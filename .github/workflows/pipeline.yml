@@ -1,0 +1,62 @@
+name: Pipeline
+
+# Runs the same checks as the lefthook pre-commit hooks (see lefthook.yml).
+# The three check groups (CSV, links, Mermaid) run in parallel; within each
+# group the checker's tests must pass before the check itself runs.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  csv:
+    name: CSV
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+
+      - name: Test the CSV checker
+        run: tools/check_csv/tests/run_tests.sh
+
+      - name: Check CSV files
+        run: >-
+          tools/check_csv/check_csv.sh
+          morph_box.csv
+          existing_solutions.csv
+          abkuerzungen.csv
+          zentrale_dienste.csv
+          vertraulichkeit/vertraulichkeit_stufen.csv
+          vertraulichkeit/vertraulichkeit_kurzfassung.csv
+          vertraulichkeit/vertraulichkeit_querschnittsthemen.csv
+          vergleich_betrieb/detailliert.csv
+          vergleich_betrieb/kompakt.csv
+          matrix_betrieb_vertraulichkeit/detailliert.csv
+          matrix_betrieb_vertraulichkeit/kompakt.csv
+
+  links:
+    name: Links
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+
+      - name: Test the link checker
+        run: tools/check_links/tests/run_tests.sh
+
+      - name: Check internal Markdown links
+        run: tools/check_links/check_links.sh
+
+  mermaid:
+    name: Mermaid
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+
+      - name: Test the Mermaid checker
+        run: tools/check_mermaid/tests/run_tests.sh
+
+      - name: Check Mermaid diagrams
+        run: tools/check_mermaid/check_mermaid.sh
