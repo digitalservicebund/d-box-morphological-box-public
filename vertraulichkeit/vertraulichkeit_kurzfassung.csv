@@ -3,7 +3,7 @@
 "Zugriff auf Inhalt: Endgerät Absender:in / Empfänger:in","ja","ja","ja","ja"
 "Zugriff auf Inhalt: Organisation (Server, Fachverfahren)","ja","ja","ja","nein"
 "Zugriff auf Inhalt: Betreiber des Postfach-Backends","ja","nein","nein","nein"
-"Zugriff auf Inhalt: Dritte (Netz, Hoster, externe Dienstleister)","nein","nein","nein","nein"
+"Zugriff auf Inhalt: Dritte (Netz, Hoster, externe Dienstleister)","nein, außer Subunternehmer des Betreibers","nein","nein","nein"
 "Zugriff auf Inhalt: Details im Regelbetrieb","Betreiber: alles, jederzeit","Organisation: alle Vorgänge an zentraler Stelle, auch IT-Dienstleister in Auftragsverarbeitung","Organisation: nur in den Räumen, denen der technische Nutzer zugewiesen ist","Endgerät: nur hier"
 "Daten, auf die die Organisation im Klartext Zugriff hat","Inhalt und Anhänge; Absender:in und Empfänger:in; Zeitpunkte","Inhalt und Anhänge; Absender:in und Empfänger:in; Zeitpunkte","Inhalt und Anhänge; Absender:in und Empfänger:in; Zeitpunkte","Absender:in und Empfänger:in sowie Zeitpunkte nur in Räumen mit technischem Nutzer ohne Schlüssel"
 "Daten, auf die der Betreiber im Klartext Zugriff hat","Inhalt und Anhänge; Absender:in und Empfänger:in; Zeitpunkte; IP-Adressen","Absender:in und empfangende Organisation, nicht die interne Empfänger:in; Zeitpunkte; IP-Adressen","Absender:in und Empfänger:in (MXIDs); Raummitgliedschaften; Geräte-ID und Geräteschlüssel der Absender:in; Zeitpunkte; IP-Adressen","Absender:in und Empfänger:in (MXIDs); Raummitgliedschaften; Geräte-ID und Geräteschlüssel der Absender:in; Zeitpunkte; IP-Adressen"
