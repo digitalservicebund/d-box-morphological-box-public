@@ -38,6 +38,7 @@ Die Tabelle enthält angenommene Werte. Eine förmliche Einstufung, z. B. eine S
 
 - **[A, S]** Schutzbedarfsfeststellung nach BSI-Standard 200-2 für die d-box als Ganzes, mit Angaben der Fachbehörden zu ihren Daten, weil die Einstufung für alle Instanzen gleich sein muss.
 - **[B]** ISMS nach BSI-Standard 200-1, Sicherheitskonzept nach IT-Grundschutz auf Basis dieser Schutzbedarfsfeststellung mit Risikoanalyse (BSI-Standard 200-3), ISO 27001 anstreben, BSIG und Mindeststandards des BSI, Vorfälle an das BSI melden, Sicherheitsüberprüfung privilegierten Personals prüfen.
+- **[A, B]** NIS2 über das BSIG 2025 (in Kraft seit 6. Dezember 2025): Betreibt eine Einrichtung der Bundesverwaltung die d-box, z. B. eine Bundesbehörde oder ein öffentlich-rechtlich organisierter IT-Dienstleister des Bundes, gelten für sie die Regeln für besonders wichtige Einrichtungen (§ 29 BSIG). Dazu gehören Risikomanagementmaßnahmen nach dem Stand der Technik mit Dokumentation, u. a. zu Lieferkette, Kryptografie und Multi-Faktor-Authentifizierung (§ 30), Meldung erheblicher Sicherheitsvorfälle an die gemeinsame Meldestelle von BSI und BBK mit Frühwarnung binnen 24 Stunden, Meldung binnen 72 Stunden und Abschlussbericht einen Monat danach (§ 32), Mindestanforderungen aus IT-Grundschutz und Mindeststandards, deren Einhaltung § 30 erfüllt (§ 44), sowie Informationssicherheitsbeauftragte (§ 45). Für private Betreiber und Betreiber der Länder und Kommunen ist die Einordnung zu prüfen (§ 28 BSIG, Landesrecht). Bei mehreren Betreibern können so unterschiedliche Regime gelten, die Anschlussbedingungen müssen das ausgleichen.
 - **[H]** Sicherer Entwicklungsprozess (BSI TR-03185, OWASP ASVS höchste Stufe), keine eigene Kryptografie, unabhängiges Krypto-Audit, SBOM und signierte Builds. Cyber Resilience Act prüfen, wenn Software an Dritte geht.
 - **[A, H, B]** Quantensichere Kryptografie und Krypto-Agilität nach der Leitlinie von BMDS, BMI und BSI zur Umstellung auf Post-Quanten-Kryptografie: hybride Verfahren nach TR-02102 von Beginn an, Krypto-Kataster, austauschbare Verfahren. Hohes Quantenrisiko, weil verschlüsselte Nachrichten heute gespeichert und später entschlüsselt werden können. Hochrisiko-Anwendungen sollen bis Ende 2030 umgestellt sein.
 - **[A]** Bei mehreren Betreibern gleiches Sicherheitsniveau über verbindliche Anschlussbedingungen und übergreifende Steuerung der ISMS mit gemeinsamer Leitlinie, Zuständigkeiten und Berichtswegen, weil die schwächste Instanz die Sicherheit bestimmt und Vorfälle alle Instanzen betreffen können.
@@ -101,7 +102,7 @@ Die Tabelle enthält angenommene Werte. Eine förmliche Einstufung, z. B. eine S
 - AO § 30 (Steuergeheimnis), § 87a (elektronische Übermittlung): <https://www.gesetze-im-internet.de/ao_1977/__30.html>, <https://www.gesetze-im-internet.de/ao_1977/__87a.html>
 - SGB I § 35 (Sozialgeheimnis): <https://www.gesetze-im-internet.de/sgb_1/__35.html>
 - StGB § 203 (Verletzung von Privatgeheimnissen): <https://www.gesetze-im-internet.de/stgb/__203.html>
-- BSIG: <https://www.gesetze-im-internet.de/bsig_2025/>
+- BSIG 2025, Umsetzung der NIS2-Richtlinie (§§ 28 bis 32, 44, 45): <https://www.gesetze-im-internet.de/bsig_2025/>
 - BITV 2.0: <https://www.gesetze-im-internet.de/bitv_2_0/>
 - Art. 91c GG: <https://www.gesetze-im-internet.de/gg/art_91c.html>
 
