@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Checks morph_box.csv, existing_solutions.csv, abkuerzungen.csv,
-# zentrale_dienste.csv and the CSV files in vergleich_betrieb/ and
-# vertraulichkeit/ (or the CSV files passed as arguments).
+# zentrale_dienste.csv and the CSV files in vergleich_betrieb/,
+# vertraulichkeit/ and matrix_betrieb_vertraulichkeit/ (or the CSV files
+# passed as arguments).
 #
 # Checks:
 #   - Encoding: valid UTF-8, no BOM
@@ -21,6 +22,9 @@
 #     and unique
 #   - vertraulichkeit_querschnittsthemen.csv: exact header, "Thema"
 #     nonempty and unique
+#   - matrix_betrieb_vertraulichkeit/*.csv: exact header (one column per
+#     confidentiality level), exactly one row per operating model with the
+#     exact row labels, no empty cells
 #   - Column "Dimension": nonempty
 #   - morph_box.csv: valid "Auswahl" and no gaps in Ausprägungen
 #   - Cell contents: no Markdown (**bold**, *italic*, __, `code`, [link](url),
@@ -44,6 +48,8 @@ detailed_header='Aspekt|1. Ein zentraler staatlicher Betreiber|2. Staatlich-föd
 compact_header='Kriterium|Ein staatlicher Betreiber|Staatlich-föderierter Verbund (Hybrid)|Markt / Offener Betreiberverbund'
 levels_header='Stufe|Verschlüsselung|Endgerät Absender:in / Empfänger:in|Organisation (Server, Fachverfahren)|Betreiber des Postfach-Backends|Dritte (Netz, Hoster, externe Dienstleister)|Daten, auf die die Organisation im Klartext Zugriff hat|Daten, auf die der Betreiber im Klartext Zugriff hat|Funktionsumfang für Nutzende|Technischer Aufwand|ZaPuK-Status|Beispiele'
 crosscut_header='Thema|Zugriff auf Inhalt: Endgerät Absender:in / Empfänger:in|Zugriff auf Inhalt: Organisation (Server, Fachverfahren)|Zugriff auf Inhalt: Betreiber des Postfach-Backends|Zugriff auf Inhalt: Dritte (Netz, Hoster, externe Dienstleister)|Daten, auf die die Organisation im Klartext Zugriff hat|Daten, auf die der Betreiber im Klartext Zugriff hat|Funktionsumfang für Nutzende|Technischer Aufwand|ZaPuK-Status|Beispiele'
+matrix_header='Betriebsmodell / Verschlüsselung|Transport- und Speicherverschlüsselung|Ende-zu-Ende bis Organisationsgrenze|Ende-zu-Ende bis Endgerät'
+matrix_rows='Ein staatlicher Betreiber|Staatlich-föderierter Verbund (Hybrid)|Markt / Offener Betreiberverbund'
 levels_short_header='Stufe|Verschlüsselung|Zugriff auf Inhalt: Endgerät Absender:in / Empfänger:in|Zugriff auf Inhalt: Organisation (Server, Fachverfahren)|Zugriff auf Inhalt: Betreiber des Postfach-Backends|Zugriff auf Inhalt: Dritte (Netz, Hoster, externe Dienstleister)|Zugriff auf Inhalt: Details im Regelbetrieb|Daten, auf die die Organisation im Klartext Zugriff hat|Daten, auf die der Betreiber im Klartext Zugriff hat|Funktionsumfang für Nutzende|Technischer Aufwand|Beispiele'
 
 status=0
@@ -68,6 +74,9 @@ check_file() {
   elif [[ "/$file" == */vergleich_betrieb/kompakt.csv ]]; then
     schema=comparison
     header="$compact_header"
+  elif [[ "/$file" == */matrix_betrieb_vertraulichkeit/*.csv ]]; then
+    schema=matrix
+    header="$matrix_header"
   elif [[ "$(basename "$file")" == "vertraulichkeit_stufen.csv" ]]; then
     schema=levels
     header="$levels_header"
@@ -104,12 +113,13 @@ check_file() {
   fi
 
   # CSV structure and contents
-  if ! awk -v file="$file" -v expected="$header" -v schema="$schema" '
+  if ! awk -v file="$file" -v expected="$header" -v schema="$schema" -v rows="$matrix_rows" '
     BEGIN {
       ncols = split(expected, hdr, "|")
       if (schema == "levels_t") nlab = split(expected, lab, "|")
+      if (schema == "matrix") nrow = split(rows, rlab, "|")
       zeile = 2; auswahl = 3; first_option = 6
-      if (schema == "solutions" || schema == "glossary" || schema == "services" || schema == "comparison" || schema == "levels" || schema == "levels_t" || schema == "crosscut") zeile = 1
+      if (schema == "solutions" || schema == "glossary" || schema == "services" || schema == "comparison" || schema == "levels" || schema == "levels_t" || schema == "crosscut" || schema == "matrix") zeile = 1
       errs = 0; rec = 0; nf = 0; buf = ""
       in_q = 0; was_q = 0; after_q = 0; bad = 0
     }
@@ -190,6 +200,11 @@ check_file() {
       if (schema == "crosscut") {
         if (f[1] != "" && known[f[1]]++) err(start, "doppeltes Thema: \"" f[1] "\"")
       }
+      if (schema == "matrix") {
+        if (rec - 1 <= nrow && f[1] != rlab[rec - 1]) err(start, "Zeile " rec - 1 ": erwartet \"" rlab[rec - 1] "\", gefunden \"" f[1] "\"")
+        for (i = 2; i <= ncols; i++)
+          if (f[i] == "") err(start, "Zelle \"" f[1] "\" / \"" hdr[i] "\" ist leer")
+      }
       if (schema == "morph") {
         if (f[auswahl] != "exklusiv" && f[auswahl] != "Bündel" && f[auswahl] != "gesetzt")
           err(start, "Spalte \"Auswahl\" muss \"exklusiv\", \"Bündel\" oder \"gesetzt\" sein, gefunden \"" f[auswahl] "\"")
@@ -241,6 +256,7 @@ check_file() {
       if (in_q) err(start, "Anführungszeichen nicht geschlossen (Datensatz beginnt hier)")
       if (NR == 0) err(1, "Datei ist leer")
       if (schema == "levels_t" && NR > 0 && rec != nlab) err(NR, "erwartet " nlab " Zeilen, gefunden " rec)
+      if (schema == "matrix" && NR > 0 && rec - 1 != nrow) err(NR, "erwartet " nrow " Betriebsmodelle, gefunden " rec - 1)
       exit errs > 0
     }
   ' "$file"; then

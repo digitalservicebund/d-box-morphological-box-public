@@ -50,6 +50,8 @@ expect_error vergleich_markdown "$fixtures/comparison/bad/markdown/vergleich_bet
 expect_ok vertraulichkeit_stufen "$tests_dir/../../../vertraulichkeit/vertraulichkeit_stufen.csv"
 expect_ok vertraulichkeit_kurzfassung "$tests_dir/../../../vertraulichkeit/vertraulichkeit_kurzfassung.csv"
 expect_ok vertraulichkeit_querschnittsthemen "$tests_dir/../../../vertraulichkeit/vertraulichkeit_querschnittsthemen.csv"
+expect_ok matrix_detailliert "$tests_dir/../../../matrix_betrieb_vertraulichkeit/detailliert.csv"
+expect_ok matrix_kompakt "$tests_dir/../../../matrix_betrieb_vertraulichkeit/kompakt.csv"
 expect_error datei_fehlt "$fixtures/gibt_es_nicht.csv" "Datei nicht gefunden"
 if out=$("$checker" 2>&1); then ok standard_morph_box
 else nok standard_morph_box "erwartet OK, bekam:"$'\n'"$out"; fi
@@ -187,6 +189,20 @@ for file in "$fixtures"/crosscut/bad/*/vertraulichkeit_querschnittsthemen.csv; d
     continue
   fi
   expect_error "crosscut_$name" "$file" "$(<"$expected")"
+done
+
+printf '\nDaten für matrix_betrieb_vertraulichkeit/\n'
+for file in "$fixtures"/matrix/good/*/matrix_betrieb_vertraulichkeit/*.csv; do
+  expect_ok "matrix_$(basename "$(dirname "$(dirname "$file")")")" "$file"
+done
+for file in "$fixtures"/matrix/bad/*/matrix_betrieb_vertraulichkeit/*.csv; do
+  dir="$(dirname "$(dirname "$file")")"
+  name="$(basename "$dir")"
+  if [[ ! -f "$dir/expected" ]]; then
+    nok "matrix_$name" "fehlende Datei $dir/expected"
+    continue
+  fi
+  expect_error "matrix_$name" "$file" "$(<"$dir/expected")"
 done
 
 printf '\n%d bestanden, %d fehlgeschlagen\n' "$pass" "$fail"
