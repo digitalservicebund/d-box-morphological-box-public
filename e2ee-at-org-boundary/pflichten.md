@@ -88,3 +88,49 @@ Die Tabelle enthält angenommene Werte. Eine förmliche Einstufung, z. B. eine S
 - **[H, B]** Quittungen und Ausfallzeiten beweissicher aufbewahren, weil sie Bekanntgabe und Fristen belegen. Updates ohne Ausfall, offene und versionierte Schnittstellen.
 - **[A]** Governance: Anschlussbedingungen, bei mehreren Betreibern Zulassung und Audits, Zusammenarbeit von Bund und Ländern (Art. 91c GG).
 - **[S]** Vertrauensniveau und Übermittlungsart je Nachricht nach Fachrecht festlegen.
+
+## Referenzen
+
+> [!note]
+> Die Links wurden am 14.12.2026 auf Erreichbarkeit geprüft (HTTP-Status, nicht Inhalt). EUR-Lex antwortet automatisierten Abrufen mit Status 202, die Seiten sind dort nicht inhaltlich geprüft. Die Verweise ersetzen nicht die Prüfung am Volltext.
+
+**Nationales Recht**
+
+- OZG § 6 Abs. 1 und OZSV: [OZSV](https://www.gesetze-im-internet.de/ozsv/BJNR0DD0A0025.html), [OZG § 6](https://www.gesetze-im-internet.de/ozg/__6.html)
+- VwVfG § 3a (Schriftformersatz): <https://www.gesetze-im-internet.de/vwvfg/__3a.html>
+- AO § 30 (Steuergeheimnis), § 87a (elektronische Übermittlung): <https://www.gesetze-im-internet.de/ao_1977/__30.html>, <https://www.gesetze-im-internet.de/ao_1977/__87a.html>
+- SGB I § 35 (Sozialgeheimnis): <https://www.gesetze-im-internet.de/sgb_1/__35.html>
+- StGB § 203 (Verletzung von Privatgeheimnissen): <https://www.gesetze-im-internet.de/stgb/__203.html>
+- BSIG: <https://www.gesetze-im-internet.de/bsig_2025/>
+- BITV 2.0: <https://www.gesetze-im-internet.de/bitv_2_0/>
+- Art. 91c GG: <https://www.gesetze-im-internet.de/gg/art_91c.html>
+
+**EU-Recht**
+
+- DSGVO (Art. 9, 25, 26, 28): <https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu>
+- eIDAS-Verordnung in der Fassung der Verordnung (EU) 2024/1183 (Art. 2, 5b, 5f, 6, 13, 20 bis 24a, 27, 34, 37, 40 bis 46b): <https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02014R0910-20241018>, [Änderungsverordnung](https://eur-lex.europa.eu/eli/reg/2024/1183/oj/eng)
+- NIS2-Richtlinie (EU) 2022/2555 (Art. 21): <https://eur-lex.europa.eu/eli/dir/2022/2555/oj>
+- Cyber Resilience Act (EU) 2024/2847: <https://eur-lex.europa.eu/eli/reg/2024/2847/oj>
+- Single-Digital-Gateway-Verordnung (EU) 2018/1724: <https://eur-lex.europa.eu/eli/reg/2018/1724/>
+- Interoperable Europe Act (EU) 2024/903: <https://eur-lex.europa.eu/eli/reg/2024/903/>
+
+**BSI und IT-Sicherheit**
+
+- BSI-Standards 200-1, 200-2, 200-3: [200-1](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Grundschutz/BSI_Standards/standard_200_1.pdf?__blob=publicationFile&v=2), [200-2](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Grundschutz/BSI_Standards/standard_200_2.pdf?__blob=publicationFile&v=2), [200-3](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Grundschutz/BSI_Standards/standard_200_3.pdf?__blob=publicationFile&v=2). [BSI-Standard 200-4](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Grundschutz/BSI_Standards/standard_200_4.pdf) (Business Continuity Management).
+- BSI TR-02102 (kryptografische Verfahren): <https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Publikationen/TechnischeRichtlinien/TR02102/BSI-TR-02102.pdf>
+- BSI TR-03125 (TR-ESOR, Beweiswerterhaltung): <https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/Technische-Richtlinien/TR-nach-Thema-sortiert/tr03125/TR-03125_node.html>
+- BSI Mindeststandards: <https://www.bsi.bund.de/DE/Themen/Oeffentliche-Verwaltung/Mindeststandards/Mindeststandards_node.html>
+- BSI TR-03185 (sicherer Software-Lebenszyklus): <https://www.bsi.bund.de/dok/TR-03185>
+- OWASP Application Security Verification Standard (ASVS): <https://asvs.owasp.org/>
+- Gemeinsame Leitlinie von BMDS, BMI und BSI „Nationale Umsetzung der EU-Roadmap zur Umstellung auf Post-Quanten-Kryptografie“: <https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Krypto/Leitlinie-Umstellung-PQC.html>. Das Datum (Titelblatt 11.09.2026, Pressemitteilung 12.10.2026) und die Frist Ende 2030 für Hochrisiko-Anwendungen sind am Volltext zu prüfen.
+
+**Qualität, Architektur und Standards**
+
+- Servicestandard: <https://servicestandard.gov.de/>
+- [DIN SPEC 66336](https://www.din.de/en/innovation-and-research/din-spec-en/current-din-specs/wdc-beuth:din21:389553818) (Qualitätsanforderungen für Onlineservices und -portale der öffentlichen Verwaltung, Servicestandard)
+- Föderale IT-Architekturrichtlinie, IT-Planungsrat-Beschlüsse und weitere nationale Vorgaben: [Referenzen-Nationale-Vorgaben-Richtlinien.md](../sources/Referenzen-Nationale-Vorgaben-Richtlinien.md)
+
+**Verwandte Quellen im Repository**
+
+- ZaPuK (Zielarchitektur für Postfach- und Kommunikationslösungen): [Referenzen-ZaPuK.md](../sources/Referenzen-ZaPuK.md)
+- Übersicht aller Quellen: [sources.md](../sources.md)
