@@ -37,6 +37,13 @@ jobs:
           matrix_betrieb_vertraulichkeit/detailliert.csv
           matrix_betrieb_vertraulichkeit/kompakt.csv
 
+      - name: Send failure to Slack
+        uses: digitalservicebund/notify-on-failure-gha@13f4beb1ff65d1161a68ee2a71621ecfbb830e9f  # v1.10.0
+        if: ${{ failure() && github.ref == 'refs/heads/main' }}
+        with:
+          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          SLACK_CHANNEL_ID: C0CB2P90LNN  # #1_d-box-tech-alerts
+
   links:
     name: Links
     runs-on: ubuntu-latest
@@ -49,6 +56,13 @@ jobs:
       - name: Check internal Markdown links
         run: tools/check_links/check_links.sh
 
+      - name: Send failure to Slack
+        uses: digitalservicebund/notify-on-failure-gha@13f4beb1ff65d1161a68ee2a71621ecfbb830e9f  # v1.10.0
+        if: ${{ failure() && github.ref == 'refs/heads/main' }}
+        with:
+          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          SLACK_CHANNEL_ID: C0CB2P90LNN  # #1_d-box-tech-alerts
+
   mermaid:
     name: Mermaid
     runs-on: ubuntu-latest
@@ -60,3 +74,10 @@ jobs:
 
       - name: Check Mermaid diagrams
         run: tools/check_mermaid/check_mermaid.sh
+
+      - name: Send failure to Slack
+        uses: digitalservicebund/notify-on-failure-gha@13f4beb1ff65d1161a68ee2a71621ecfbb830e9f  # v1.10.0
+        if: ${{ failure() && github.ref == 'refs/heads/main' }}
+        with:
+          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          SLACK_CHANNEL_ID: C0CB2P90LNN  # #1_d-box-tech-alerts
