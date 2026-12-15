@@ -17,11 +17,12 @@ Grundlage sind die Betriebsvergleiche ([kompakt](../../vergleich_betrieb/kompakt
 | Komplexität | niedrig, keine Föderationsschicht | hoch: Föderation, Verzeichnis, Anschlussbedingungen, E2EE über Betreibergrenzen hinweg |
 | Weiterentwicklung | schnellste Entscheidungs- und Produktzyklen, eine Produktverantwortung | langsamer, weil Protokoll- und Standardänderungen abgestimmt werden müssen |
 | Funktionsumfang und Kompatibilität | ein Stand für alle | Gefahr von Abweichungen zwischen Backends und Versionen |
+| Anpassbarkeit (für Fachdomänen sowie des Fachverfahrens / der Fachanwendung) | im Backend gering (ein Stand für alle, wenig Spielraum für Sonderwünsche); Anpassung von Fachverfahren / Fachanwendung über offene Client-APIs möglich (alternative Frontends, Anbindung eigener Fachsoftware) | höher: Fachdomänen können eigene Backends betreiben und an ihr Fachverfahren / ihre Fachanwendung anpassen, auf Kosten von Drift und eigenem Betriebsaufwand |
 | Kosten und Tempo | niedrigste Gesamtkosten, schnellster Start (MVP) | moderate Mehrkosten, mittlere Vorlaufzeit |
 | Sicherheit | einheitliche Standards zentral am leichtesten durchsetzbar; Betreiber sieht nur Chiffrat | heterogene Betriebs- und Sicherheitsqualität bei Dritt-Backends, größere Angriffsfläche an den Föderationsschnittstellen |
 | Ausfallwirkung (Blast Radius) | Fehler oder Ausfall betrifft strukturell alle Nutzenden, ist aber durch den Betrieb beherrschbar (Geo-Redundanz, gestufte Releases, 24/7-SOC) | geteilt; das zentrale Bürger-Backend und das Verzeichnis bleiben aber kritische Engpässe |
 | Metadaten | zentral an einer Stelle | verteilt (außer im Routing und Verzeichnis) |
-| Interesse an weiteren Betreibern | nicht erforderlich | unklar, ob Länder oder Fachdomänen eigene Backends betreiben wollen |
+| Interesse von weiteren Betreibern | nicht erforderlich | unklar, ob Länder oder Fachdomänen eigene Backends betreiben wollen |
 | Passung zum Deutschland-Stack | ein einheitlicher Basisdienst Postfach | Basisdienst mit mehreren Betreibern |
 
 ## Gründe für V2-B1
@@ -41,11 +42,11 @@ Diese Punkte müssen bei V2-B1 gezielt adressiert werden:
 - **Blast Radius: Betrieb (Geo-Redundanz, gestufte Releases, 24/7-SOC).** Fehlerhafte Releases, kompromittierte zentrale Admin-Rechte oder der Ausfall des Dienstleisters betreffen strukturell alle Nutzenden. Das lässt sich durch den Betrieb lösen: Geo-Redundanz, gestufte Releases, 24/7-SOC und Ende-zu-Ende-Verschlüsselung (Betreiber sieht keine Inhalte). Die Hochverfügbarkeit hängt nach dem Betriebsvergleich primär von Betriebsarchitektur und SLAs ab, nicht von der Zahl der Betreiber ([Betriebsvergleich detailliert](../../vergleich_betrieb/detailliert.csv)). Der Punkt wird daher als betrieblich lösbar und nicht als struktureller Nachteil gewertet.
 - **Metadaten zentral: strenge Zugriffsregeln und Protokollierung.** Auch mit V2 bleiben Metadaten beim Betreiber sichtbar ([Matrix kompakt](../../matrix_betrieb_vertraulichkeit/kompakt.csv)). Zugriff und Protokollierung beim Betreiber sind entsprechend streng zu regeln.
 - **Abhängigkeit von einem Dienstleister: offene Protokolle und Open Source.** Das Lock-in-Risiko steigt, wenn ein Dienstleister oder Cloud-Anbieter den Betrieb dominiert ([Betriebsvergleich detailliert](../../vergleich_betrieb/detailliert.csv)). Offene Protokolle und Open Source mindern es.
-- **Spielraum für Fachdomänen: offene Client-APIs.** Justiz oder Steuer haben bei einem Betreiber wenig Spielraum für Sonderwünsche ([Betriebsvergleich detailliert](../../vergleich_betrieb/detailliert.csv)). Durch die Entkopplung von Backend und Frontend über offene Client-APIs sind alternative Frontends und die Anbindung eigener Fachsoftware dennoch möglich (ebd.).
+- **Anpassbarkeit für Fachdomänen und Fachverfahren: offene Client-APIs.** Justiz oder Steuer haben bei einem Betreiber wenig Spielraum für Sonderwünsche ([Betriebsvergleich detailliert](../../vergleich_betrieb/detailliert.csv)). Durch die Entkopplung von Backend und Frontend über offene Client-APIs sind alternative Frontends und die Anbindung eigener Fachsoftware dennoch möglich (ebd.). Damit lassen sich Fachverfahren bzw. Fachanwendungen auf Client-Ebene anpassen, ohne den einheitlichen Stand des Backends zu verlassen.
 
 ## Für V2-B2 spräche
 
-Der Verbund spiegelt die föderale Realität wider, Fachdomänen können eigene Backends betreiben. Beides kann sich auch nachteilig auswirken. Zudem ist bei V2-B2 das Interesse unklar: Ob Länder oder Fachdomänen tatsächlich eigene Backends betreiben wollen, ist offen.
+Der Verbund spiegelt die föderale Realität wider, Fachdomänen können eigene Backends betreiben und diese an ihr Fachverfahren bzw. ihre Fachanwendung anpassen. Beides kann sich auch nachteilig auswirken (Betriebsaufwand und Drift, siehe Gründe 1 und 3). Zudem ist bei V2-B2 das Interesse unklar: Ob Länder oder Fachdomänen tatsächlich eigene Backends betreiben wollen, ist offen.
 
 ## Zusammenfassung
 
