@@ -33,3 +33,7 @@ Die beiden Varianten unterscheiden sich nur im Betriebsmodell.
 1. **Überblick:** Clients, d-box Service (Web-App, API, Backend) und d-box Client SDK
 2. **Einbindung des Client SDK:** Überblick plus die Einbindung des SDK im Code der Clients (hellgrüne Pfeile)
 3. **Wahlweise Nutzung der Web-App:** Überblick plus die Nutzung der Web-App durch Mitarbeiter:innen und Sachbearbeiter:innen (hellblaue Pfeile)
+
+## Recherche zu MLS
+
+[sources/MLS/README.md](../sources/MLS/README.md) bündelt die Recherche zum Verschlüsselungsverfahren MLS (Messaging Layer Security, RFC 9420) mit Protokollgrundlagen, Implementierungen, BSI-Einordnung und einer Bewertung der Eignung für die d-box.
