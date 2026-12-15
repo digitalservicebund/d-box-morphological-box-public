@@ -39,7 +39,7 @@ tools/check_mermaid/tests/run_tests.sh
 
 ## Links in Markdown files
 
-The internal links in Markdown files are checked before each push and in CI by `tools/check_links/check_links.sh`, a plain Bash script. It checks inline links and images, reference definitions and `href`/`src` in HTML tags: relative paths (and paths starting with `/`, relative to the repository root) must point to an existing file or directory inside the repository, and anchors (`#abschnitt`) in Markdown files must match a heading, slugified like GitHub does (lowercase, punctuation removed, spaces to `-`, duplicates with `-1`, `-2` ...), or an `<a id="...">`. Links inside code blocks and inline code are skipped. External links (`https:`, `mailto:` ...) are not checked, so that the hook and CI do not depend on the network.
+The internal links in Markdown files are checked before each push and in CI by `tools/check_links/check_links.sh`, a plain Bash script. It checks inline links and images, reference definitions and `href`/`src` in HTML tags: relative paths (and paths starting with `/`, relative to the repository root) must point to an existing file or directory inside the repository that is tracked by Git (committed or staged; an untracked target would work locally but fail in CI), and anchors (`#abschnitt`) in Markdown files must match a heading, slugified like GitHub does (lowercase, punctuation removed, spaces to `-`, duplicates with `-1`, `-2` ...), or an `<a id="...">`. Links inside code blocks and inline code are skipped. External links (`https:`, `mailto:` ...) are not checked, so that the hook and CI do not depend on the network. Every output line starts with `OK:` or `FEHLER:`.
 
 Without arguments it checks all Markdown files tracked by Git, except third-party material in `sources/*/quellen/` and `sources/neo-solution-architecture-develop/`:
 
@@ -48,7 +48,7 @@ tools/check_links/check_links.sh
 tools/check_links/check_links.sh README.md sources.md
 ```
 
-When changing the checker, add test cases in `tools/check_links/tests/fixtures/` (`good/<name>.md`, or `bad/<name>.md` plus `bad/<name>.expected` containing the expected error message; `good/ziel.md` serves as link target) and run:
+When changing the checker, add test cases in `tools/check_links/tests/fixtures/` (`good/<name>.md`, or `bad/<name>.md` plus `bad/<name>.expected` containing the expected error message; `good/ziel.md` serves as link target; `git add` new link targets first) and run:
 
 ```sh
 tools/check_links/tests/run_tests.sh

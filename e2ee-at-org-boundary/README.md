@@ -26,8 +26,6 @@ Der Betreiber des Postfach-Backends hat in beiden Varianten keinen Zugriff auf I
 
 Die beiden Varianten unterscheiden sich nur im Betriebsmodell.
 
-[rationale/umsetzungswege.md](rationale/umsetzungswege.md) vergleicht für beide Varianten, wie sich die d-box umsetzen lässt: neu bauen, kaufen, ZaPuK/Neo ausbauen oder einen bestehenden Dienst erweitern.
-
 ## Architekturdiagramme
 
 [components/container.md](components/container.md) zeigt die Container der d-box (C4 Ebene 2) in drei Diagrammen:

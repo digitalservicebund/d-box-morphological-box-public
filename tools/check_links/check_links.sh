@@ -7,6 +7,8 @@
 #   - relative paths (to the file's directory) and paths starting with "/"
 #     (to the repository root) point to an existing file or directory in
 #     the repository; %-encoding (e.g. %20) is decoded first
+#   - the target is tracked by Git (committed or staged); otherwise the link
+#     works locally, but not in CI or for others
 #   - anchors (#section) in the same or another Markdown file match a
 #     heading (spelled as on GitHub: lowercase, punctuation removed,
 #     spaces to "-", duplicates with -1, -2 ...) or an <a id="..."> or
@@ -22,6 +24,7 @@
 # Without arguments, all Markdown files tracked by Git are checked,
 # except third-party material under sources/ (sources/*/quellen/ and
 # sources/neo-solution-architecture-develop/) and the test fixtures.
+# Every output line starts with "OK:" or "FEHLER:".
 # Exit code 0 = everything OK, 1 = errors found.
 
 set -uo pipefail
@@ -65,7 +68,7 @@ file_errors=0
 err() {
   errors=$((errors + 1))
   file_errors=$((file_errors + 1))
-  printf '%s:%s: %s\n' "$1" "$2" "$3" >&2
+  printf 'FEHLER: %s:%s: %s\n' "$1" "$2" "$3" >&2
 }
 
 # Absolute path without symlinks and ../ for the existing file or
@@ -77,6 +80,23 @@ abs_path() {
   else
     REPLY="$(cd "$(dirname "$1")" && pwd -P)/$(basename "$1")"
   fi
+}
+
+# Is the existing file or directory "$1" (absolute path in the repository)
+# tracked by Git? A directory counts if it contains a tracked file.
+declare -A tracked=()
+is_tracked() {
+  local rel="${1#"$repo_root"}"
+  rel="${rel#/}"
+  [[ -z "$rel" ]] && return 0  # repository root
+  if [[ -z "${tracked[$rel]+x}" ]]; then
+    if [[ -n "$(git -C "$repo_root" --literal-pathspecs ls-files -- "$rel")" ]]; then
+      tracked[$rel]=1
+    else
+      tracked[$rel]=0
+    fi
+  fi
+  [[ "${tracked[$rel]}" -eq 1 ]]
 }
 
 # Decodes %XX encoding. Result in REPLY.
@@ -220,6 +240,10 @@ check_target() {
     abs_path "$resolved"; abs="$REPLY"
     if [[ "$abs" != "$repo_root" && "$abs" != "$repo_root"/* ]]; then
       err "$file" "$lineno" "Ziel liegt außerhalb des Repositorys: $target"
+      return
+    fi
+    if ! is_tracked "$abs"; then
+      err "$file" "$lineno" "Ziel nicht in Git erfasst (git add fehlt): $target"
       return
     fi
   fi
