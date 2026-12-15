@@ -269,6 +269,7 @@ Aus Gründen der Übersichtlichkeit – oder weil ihre Rolle noch nicht geklärt
   - Malware-Scanner: prüft empfangene Nachrichten im Machtbereich des E2EE-Endpunkts, also bei der empfangenden Organisation.
   - FöPD: Autorisierung von System-zu-System-Zugriffen. Ob sie der Autorisierungsinfrastruktur (AP-API) des IT-PLR entspricht, ist zu klären.
 - Systeme der Verwaltungsprozesse ohne direkte Beziehung zur d-box: Online-Dienste und Serviceportale für die Antragstellung, NOOTS (Datenabruf) und die zentrale Bezahlinfrastruktur des D-Stack. Sie werden von den Fachverfahren genutzt. Die Bezahlinfrastruktur wäre nur einzuzeichnen, wenn Zahlungsaufforderungen über die d-box zugestellt werden.
+- Standards und Austauschformate, z. B. XÖV für die fachlichen Inhalte der Nachrichten zwischen Fachverfahren, Organisationssoftware und Clients: Sie sind keine Systeme, sondern Vorgaben an die Schnittstellen und Nachrichten der d-box.
 - Rechtliche und regulatorische Vorgaben, z. B. eIDAS, NIS2 (BSIG), IT-Grundschutz und ISO 27001: Sie sind keine Systeme und stehen in den [Pflichten](../pflichten.md).
 
 ## Offene Punkte
