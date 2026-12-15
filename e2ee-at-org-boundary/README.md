@@ -36,4 +36,4 @@ Die beiden Varianten unterscheiden sich nur im Betriebsmodell.
 
 ## Recherche zu MLS
 
-[sources/MLS/README.md](../sources/MLS/README.md) bündelt die Recherche zum Verschlüsselungsverfahren MLS (Messaging Layer Security, RFC 9420) mit Protokollgrundlagen, Implementierungen, BSI-Einordnung und einer Bewertung der Eignung für die d-box.
+[sources/MLS/MLS-Zusammenfassung.md](../sources/MLS/MLS-Zusammenfassung.md) bündelt die Recherche zum Verschlüsselungsverfahren MLS (Messaging Layer Security, RFC 9420) mit Protokollgrundlagen, Implementierungen, BSI-Einordnung und einer Bewertung der Eignung für die d-box.

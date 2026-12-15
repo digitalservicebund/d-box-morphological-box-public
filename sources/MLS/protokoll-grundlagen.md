@@ -49,7 +49,7 @@ Beide Dienste sind abstrakt; sie können zentral, föderiert, Peer-to-Peer oder 
 | | Authentication Service (AS) | Delivery Service (DS) |
 |---|---|---|
 | Aufgabe | Credentials ausstellen/prüfen, Identität an Signaturschlüssel binden; prüfen, ob zwei Credentials derselbe Client sind; optional Widerruf (4, 7) [R9750] | Verzeichnis für KeyPackages (Abruf verbraucht sie), Weiterleitung von Gruppennachrichten und Welcomes; optional GroupInfo, PSKs (5, 7) [R9750] |
-| Vertrauensannahme | "trusted" bzw. stark vertraut (5.3.1 [R9420]; 4 [R9750]) | "largely untrusted", muss nur zuverlässig zustellen (3) [R9420] |
+| Vertrauensannahme | "trusted" bzw. stark vertraut (3 [R9420]; 4 [R9750]) | "largely untrusted", muss nur zuverlässig zustellen (3) [R9420] |
 | Kompromittierung | Schwerwiegender: kann beliebige Schlüssel an Identitäten binden, imitieren, Gruppen beitreten (16.10 [R9420]; 4, 8.4.3 [R9750]). Gegenmittel: Key Transparency/CONIKS, HSM für Root-Keys (8.4.3 [R9750]) | Kann Nachrichten nicht fälschen und den Gruppenschlüssel nicht gewinnen, aber verzögern, verwerfen, blockieren und beeinflussen, welcher konkurrierende Commit gilt; mit kompromittiertem Mitglied kann PCS ausgehebelt werden (16.9 [R9420]; 5 [R9750]) |
 
 Was sieht der DS bzw. ein Beobachter (Metadaten):

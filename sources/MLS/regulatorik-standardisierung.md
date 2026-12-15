@@ -97,7 +97,7 @@ Frage: Wie einsetzbar ist MLS (Messaging Layer Security, RFC 9420) im deutschen 
 | draft-ietf-mls-partial (-02) | abgelaufen | [IETF-MLS] |
 | draft-ietf-mimi-protocol (-07), -content (-10), -arch (-03), -room-policy (-04) | WG-Drafts, kein RFC | [IETF-MIMI] |
 
-- `draft-ietf-mls-pq-ciphersuites` definiert hybride Suites mit ML-KEM-768+X25519 (0x647a), ML-KEM-768+P-256 (0x0050), ML-KEM-1024+P-384 (0x0051), reine ML-KEM-Suites sowie Suites mit ML-DSA-44/65/87 (PQ-Signaturen) [IETF-PQ].
+- `draft-ietf-mls-pq-ciphersuites` definiert elf Suites: hybride mit ML-KEM-768+X25519 (HPKE-KEM-ID 0x647a; Suites 0x0010 und 0x0011), ML-KEM-768+P-256 (KEM-ID 0x0050; Suites 0x0012 und 0x0013), ML-KEM-1024+P-384 (KEM-ID 0x0051; Suite 0x0014), reine ML-KEM-Suites (0x0015 bis 0x0017) sowie Suites mit ML-DSA-44/65/87 (PQ-Signaturen, 0x0020 bis 0x0022) [IETF-PQ]. Geprüft gegen die lokale Kopie `quellen/ietf-drafts/draft-ietf-mls-pq-ciphersuites.txt` (Revision -08).
 - Passung zum BSI: Die Hybrid-Suites ML-KEM-768+P-256 und ML-KEM-1024+P-384 entsprechen der Kombination, die das BSI für TLS als SecP256r1MLKEM768/SecP384r1MLKEM1024 vorsieht [IETF-PQ, TR2]. Ob das BSI sie für MLS aufnimmt, ist offen `[Indiz]`. Reine ML-KEM-Suites widersprechen der BSI-Hybridempfehlung [TR1, IETF-PQ].
 - Wegen IESG-Defer und SECDIR "Not ready" ist eine RFC-Veröffentlichung vor Mitte 2027 unsicher `[Indiz]` (Schluss aus Statusstand).
 - MIMI (Interoperabilität zwischen Anbietern) hat bislang kein RFC; Drafts sind laut IETF nur "work in progress" [IETF-MIMI, MIMI-Proto].

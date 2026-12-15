@@ -1,6 +1,6 @@
-# MLS (Messaging Layer Security): Recherche
+# MLS (Messaging Layer Security): Zusammenfassung für die d-box
 
-Dieser Ordner bündelt die Recherche zu MLS (RFC 9420, RFC 9750) als mögliches Verfahren für die Ende-zu-Ende-Verschlüsselung der d-box (siehe [README der Varianten](../../e2ee-at-org-boundary/README.md)). Stand der Recherche: 2026-12-15.
+Dieser Ordner bündelt die Recherche zu MLS (RFC 9420, RFC 9750) als mögliches Verfahren für die Ende-zu-Ende-Verschlüsselung der d-box (siehe [README der Varianten](../../e2ee-at-org-boundary/README.md)). Stand der Recherche: 2026-12-15. Die Quellen mit Evidenzstufen je Dimension stehen in [../Referenzen-MLS.md](../Referenzen-MLS.md), die lokalen Kopien der Primärquellen (RFCs, BSI TR-02102, IETF-Entwürfe, README der Bibliotheken) in [quellen/](quellen/) mit je einer `_index.md` (URL, Abrufdatum, SHA-256).
 
 ## Dokumente
 

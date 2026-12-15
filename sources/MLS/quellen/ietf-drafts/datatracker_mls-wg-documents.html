@@ -1,0 +1,3145 @@
+
+<!DOCTYPE html>
+
+
+
+
+
+
+<html data-bs-theme="auto" lang="en" >
+    <head>
+        
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>
+            Messaging Layer Security (mls)
+        </title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="traceparent" content="">
+        <link href="https://static.ietf.org/fonts/inter/import.css" rel="stylesheet">
+        <link href="https://static.ietf.org/fonts/noto-sans-mono/import.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://static.ietf.org/dt/12.85.1-scr.98a6ab5/ietf/css/ietf.css">
+        <link rel="stylesheet" href="https://static.ietf.org/dt/12.85.1-scr.98a6ab5/ietf/css/select2.css">
+        
+        <script src="https://static.ietf.org/dt/12.85.1-scr.98a6ab5/ietf/js/theme.js"></script>
+        <style>
+            
+        </style>
+        
+        
+    <link rel="stylesheet" href="https://static.ietf.org/dt/12.85.1-scr.98a6ab5/ietf/css/list.css">
+
+        <script type="module" crossorigin="" src="https://static.ietf.org/dt/12.85.1-scr.98a6ab5/assets/embedded-3deb72a3.js"></script>
+<link href="https://static.ietf.org/dt/12.85.1-scr.98a6ab5/assets/create-pinia-singleton-cf0e8cb7.js" type="text/javascript" crossorigin="anonymous" rel="modulepreload" as="script" />
+<link href="https://static.ietf.org/dt/12.85.1-scr.98a6ab5/assets/Scrollbar-bb44ac00.js" type="text/javascript" crossorigin="anonymous" rel="modulepreload" as="script" />
+        
+
+<link rel="apple-touch-icon"
+      sizes="180x180"
+      href="https://static.ietf.org/dt/12.85.1-scr.98a6ab5/ietf/images/ietf-logo-nor-180.png">
+<link rel="icon"
+      sizes="32x32"
+      href="https://static.ietf.org/dt/12.85.1-scr.98a6ab5/ietf/images/ietf-logo-nor-32.png">
+<link rel="icon"
+      sizes="16x16"
+      href="https://static.ietf.org/dt/12.85.1-scr.98a6ab5/ietf/images/ietf-logo-nor-16.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="mask-icon"
+      href="https://static.ietf.org/dt/12.85.1-scr.98a6ab5/ietf/images/ietf-logo-nor-mask.svg"
+      color="#ffffff">
+<meta name="msapplication-TileColor"
+      content="#ffffff">
+<meta name="theme-color"
+      content="#ffffff">
+        <script src="https://static.ietf.org/dt/12.85.1-scr.98a6ab5/ietf/js/ietf.js"></script>
+        
+    </head>
+    <body  class="navbar-offset position-relative"
+          data-group-menu-data-url="/group/groupmenu.json">
+        
+        <noscript><iframe class="status" title="Site status" src="/status/latest"></iframe></noscript>
+<div class="vue-embed" data-component="Status"></div>
+        <a class="visually-hidden visually-hidden-focusable" href="#content">Skip to main content</a>
+        <nav class="navbar navbar-expand-lg fixed-top bg-secondary-subtle">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="/">
+                    
+
+
+
+<img alt="IETF Logo"
+     class="d-lm-none me-2"
+     
+     
+        
+             src="https://static.ietf.org/dt/12.85.1-scr.98a6ab5/ietf/images/ietf-logo-nor-white.svg"
+        
+     
+     >
+
+<img alt="IETF Logo"
+     class="d-dm-none me-2"
+     
+     
+        
+             src="https://static.ietf.org/dt/12.85.1-scr.98a6ab5/ietf/images/ietf-logo-nor.svg"
+        
+     
+     >
+                    Datatracker
+                    
+                </a>
+                <div class="collapse navbar-collapse" id="navbar-collapse">
+                    <ul class="nav navbar-nav flex-nowrap">
+                        
+
+
+
+
+<li class="nav-item dropdown">
+    
+        <a href="#"
+           class="nav-link dropdown-toggle"
+           role="button"
+           data-bs-toggle="dropdown"
+           aria-expanded="false">
+            Groups
+        </a>
+        <ul class="dropdown-menu mt-n1">
+        
+    <li class="dropdown-header">By area/parent</li>
+    
+
+
+
+    
+    <li class="dropend group-menu group-parent-2010">
+        <a class="dropdown-item dropdown-toggle "
+           href="/wg/#ART">
+            Apps &amp; Realtime
+        </a>
+    </li>
+
+    
+    <li class="dropend group-menu group-parent-1008">
+        <a class="dropdown-item dropdown-toggle "
+           href="/wg/#GEN">
+            General
+        </a>
+    </li>
+
+    
+    <li class="dropend group-menu group-parent-1052">
+        <a class="dropdown-item dropdown-toggle "
+           href="/wg/#INT">
+            Internet
+        </a>
+    </li>
+
+    
+    <li class="dropend group-menu group-parent-1193">
+        <a class="dropdown-item dropdown-toggle "
+           href="/wg/#OPS">
+            Ops &amp; Management
+        </a>
+    </li>
+
+    
+    <li class="dropend group-menu group-parent-1249">
+        <a class="dropdown-item dropdown-toggle "
+           href="/wg/#RTG">
+            Routing
+        </a>
+    </li>
+
+    
+    <li class="dropend group-menu group-parent-1260">
+        <a class="dropdown-item dropdown-toggle "
+           href="/wg/#SEC">
+            Security
+        </a>
+    </li>
+
+    
+    <li class="dropend group-menu group-parent-2412">
+        <a class="dropdown-item dropdown-toggle "
+           href="/wg/#WIT">
+            Web and Internet Transport
+        </a>
+    </li>
+
+    
+        <li><a class="dropdown-item" href="/group/iesg/about/">IESG</a></li>
+    
+    <li class="dropend group-menu group-parent-7">
+        <a class="dropdown-item dropdown-toggle "
+           href="/program/">
+            IAB
+        </a>
+    </li>
+
+    
+    <li class="dropend group-menu group-parent-3">
+        <a class="dropdown-item dropdown-toggle "
+           href="/rg/">
+            IRTF
+        </a>
+    </li>
+
+    
+    <li class="dropend group-menu group-parent-2309">
+        <a class="dropdown-item dropdown-toggle "
+           href="/adm/">
+            IETF LLC
+        </a>
+    </li>
+
+    
+    <li class="dropend group-menu group-parent-1876">
+        <a class="dropdown-item dropdown-toggle "
+           href="/rfcedtyp/">
+            RFC Editor
+        </a>
+    </li>
+
+
+    <li class="dropend">
+        <a class="dropdown-item dropdown-toggle "
+           href="/group/">
+            Other
+        </a>
+        
+
+
+<ul class="dropdown-menu ms-n1">
+    
+        <li>
+            <a class="dropdown-item "
+               href="/ag/">Active AGs</a>
+        </li>
+    
+        <li>
+            <a class="dropdown-item "
+               href="/area/">Active Areas</a>
+        </li>
+    
+        <li>
+            <a class="dropdown-item "
+               href="/dir/">Active Directorates</a>
+        </li>
+    
+        <li>
+            <a class="dropdown-item "
+               href="/iabworkshop/">Active IAB Workshops</a>
+        </li>
+    
+        <li>
+            <a class="dropdown-item "
+               href="/program/">Active Programs</a>
+        </li>
+    
+        <li>
+            <a class="dropdown-item "
+               href="/rag/">Active RAGs</a>
+        </li>
+    
+        <li>
+            <a class="dropdown-item "
+               href="/team/">Active Teams</a>
+        </li>
+    
+    
+</ul>
+
+    </li>
+    <li><hr class="dropdown-divider"></li>
+    <li class="dropdown-header">New work</li>
+    <li>
+        <a class="dropdown-item"
+           href="/group/chartering/">
+            Chartering groups
+        </a>
+    </li>
+    <li>
+        <a class="dropdown-item"
+           href="/wg/bofs/">
+            BOFs
+        </a>
+    </li>
+    <li>
+        <a class="dropdown-item"
+           href="/doc/bof-requests">
+            BOF Requests
+        </a>
+    </li>
+    <li><hr class="dropdown-divider"></li>
+    <li class="dropdown-header">Other groups</li>
+    <li>
+        <a class="dropdown-item"
+           href="/group/concluded/">
+            Concluded groups
+        </a>
+    </li>
+    <li>
+        <a class="dropdown-item"
+           href="/list/nonwg">
+            Non-WG lists
+        </a>
+    </li>
+    
+    </ul>
+</li>
+
+<li class="nav-item dropdown">
+    
+        <a href="#"
+           class="nav-link dropdown-toggle"
+           role="button"
+           data-bs-toggle="dropdown"
+           aria-expanded="false">
+            Documents
+        </a>
+        <ul class="dropdown-menu mt-n1">
+        
+    <li>
+        <a class="dropdown-item"
+           href="/doc/search">
+            Search
+        </a>
+    </li>
+    <li>
+        <a class="dropdown-item"
+           href="/doc/recent">
+            Recent I-Ds
+        </a>
+    </li>
+    <li>
+        <a class="dropdown-item"
+           href="/submit/">
+            Submit an Internet-Draft
+        </a>
+    </li>
+    
+    
+        <li><hr class="dropdown-divider">
+        </li>
+    
+    <li class="dropdown-header">
+        RFC streams
+    </li>
+    <li>
+        <a class="dropdown-item"
+           href="/stream/iab/">
+            IAB
+        </a>
+    </li>
+    <li>
+        <a class="dropdown-item"
+           href="/stream/irtf/">
+            IRTF
+        </a>
+    </li>
+    <li>
+        <a class="dropdown-item"
+           href="/stream/ise/">
+            ISE
+        </a>
+    </li>
+    <li>
+        <a class="dropdown-item"
+           href="/stream/editorial/">
+            Editorial
+        </a>
+    </li>
+    
+        <li><hr class="dropdown-divider">
+        </li>
+    
+    <li class="dropdown-header">
+        Subseries
+    </li>
+    <li>
+        <a class="dropdown-item"
+           href="/doc/std">
+            STD
+        </a>
+        <a class="dropdown-item"
+           href="/doc/bcp">
+            BCP
+        </a>
+        <a class="dropdown-item"
+           href="/doc/fyi">
+            FYI
+        </a>
+    </li>
+    
+    </ul>
+</li>
+
+<li class="nav-item dropdown">
+    
+        <a href="#"
+           class="nav-link dropdown-toggle"
+           role="button"
+           data-bs-toggle="dropdown"
+           aria-expanded="false">
+            Meetings
+        </a>
+        <ul class="dropdown-menu mt-n1">
+        
+    <li>
+        <a class="dropdown-item"
+           href="/meeting/agenda">
+            Agenda
+        </a>
+    </li>
+    <li>
+        <a class="dropdown-item"
+           href="/meeting/materials">
+            Materials
+        </a>
+    </li>
+    <li>
+        <a class="dropdown-item"
+           href="/meeting/floor-plan">
+            Floor plan
+        </a>
+    </li>
+    <li>
+        <a class="dropdown-item"
+           href="https://www.ietf.org/how/meetings/register/">
+            Registration
+        </a>
+    </li>
+    <li>
+        <a class="dropdown-item"
+           href="/meeting/important-dates/">
+            Important dates
+        </a>
+    </li>
+    <li>
+        <a class="dropdown-item"
+           href="/meeting/session/request/">
+            Request a session
+        </a>
+    </li>
+    
+    <li>
+        <a class="dropdown-item"
+           href="/meeting/requests">
+            Session requests
+        </a>
+    </li>
+    
+    
+        
+            <li><hr class="dropdown-divider">
+            </li>
+        
+        <li class="dropdown-header">
+            Upcoming meetings
+        </li>
+    
+    <li>
+        <a class="dropdown-item"
+           href="/meeting/upcoming">
+            Upcoming meetings
+        </a>
+    </li>
+    
+        
+            <li><hr class="dropdown-divider">
+            </li>
+        
+        <li class="dropdown-header">
+            Past meetings
+        </li>
+    
+    <li>
+        <a class="dropdown-item"
+           href="/meeting/past">
+            Past IETF meetings
+        </a>
+    </li>
+    <li>
+        <a class="dropdown-item"
+           href="/meeting/past/interim">
+            Past interim meetings
+        </a>
+    </li>
+    
+    </ul>
+</li>
+
+<li class="nav-item dropdown">
+    
+        <a href="#"
+           class="nav-link dropdown-toggle"
+           role="button"
+           data-bs-toggle="dropdown"
+           aria-expanded="false">
+            Other
+        </a>
+        <ul class="dropdown-menu mt-n1">
+        
+    <li>
+        <a class="dropdown-item"
+           href="/ipr/">
+            IPR disclosures
+        </a>
+    </li>
+    <li>
+        <a class="dropdown-item"
+           href="/liaison/">
+            Liaison statements
+        </a>
+    </li>
+    
+    <li>
+        <a class="dropdown-item"
+           href="/iesg/agenda/">
+            IESG agenda
+        </a>
+    </li>
+    <li>
+        <a class="dropdown-item"
+           href="/nomcom/">
+            NomComs
+        </a>
+    </li>
+    <li>
+        <a class="dropdown-item"
+           href="/doc/downref">
+            Downref registry
+        </a>
+    </li>
+    <li class="dropend">
+        <a class="dropdown-item dropdown-toggle" href="#">
+            Statistics
+        </a>
+        <ul class="dropdown-menu">
+            <li>
+                <a class="dropdown-item"
+                   href="/stats/document/">
+                    I-Ds/RFCs
+                </a>
+            </li>
+            <li>
+                <a class="dropdown-item"
+                   href="/stats/meeting/">
+                    Meetings
+                </a>
+            </li>
+            
+            
+        </ul>
+    </li>
+    <li>
+        <a class="dropdown-item"
+           href="/api/">
+            API Help
+        </a>
+    </li>
+    <li>
+        <a class="dropdown-item"
+           href="/release/">
+            Release notes
+        </a>
+    </li>
+    <li>
+        <a class="dropdown-item"
+           target="_blank" href="https://status.ietf.org">
+            System status
+        </a>
+    </li>
+    
+        <li><hr class="dropdown-divider">
+        </li>
+    
+    <li>
+        <a class="dropdown-item text-danger "
+           target="_blank" href="https://github.com/ietf-tools/datatracker/issues/new/choose">
+            <i class="bi bi-bug">
+            </i>
+            Report a bug
+        </a>
+    </li>
+    
+    </ul>
+</li>
+
+
+    
+
+
+
+<li class="nav-item dropdown">
+    
+        <a href="#"
+           class="nav-link dropdown-toggle"
+           role="button"
+           data-bs-toggle="dropdown"
+           aria-expanded="false">
+            
+                User
+            
+        </a>
+        <ul class="dropdown-menu  mt-n1 ">
+        
+    
+    
+        
+            <li>
+                <a class="dropdown-item "
+                   rel="nofollow"
+                   href="/accounts/login/?next=/wg/mls/documents/">
+                    Sign in
+                </a>
+            </li>
+            <li>
+                <a class="dropdown-item "
+                   rel="nofollow"
+                   href="/accounts/reset/">
+                    Password reset
+                </a>
+            </li>
+            <li>
+                <a class="dropdown-item "
+                   href="/accounts/settings/"
+                   rel="nofollow">
+                    Preferences
+                </a>
+            </li>
+        
+    
+    
+        <li>
+            <a class="dropdown-item "
+               href="/accounts/create/">
+                New account
+            </a>
+        </li>
+    
+    <li class="dropend">
+      <a class="dropdown-item dropdown-toggle" href="#">
+        List subscriptions
+      </a>
+      <ul class="dropdown-menu">
+            <li>
+                <a class="dropdown-item "
+                href="https://mailman3.ietf.org/mailman3/lists/">
+                    IETF Lists
+                </a>
+            </li>
+            <li>
+                <a class="dropdown-item "
+                href="https://mailman3.irtf.org/mailman3/lists/">
+                IRTF Lists
+                </a>
+            </li>
+            <li>
+                <a class="dropdown-item "
+                href="https://mailman3.iab.org/mailman3/lists/">
+                    IAB Lists
+                </a>
+            </li>
+            <li>
+                <a class="dropdown-item "
+                href="https://mailman3.rfc-editor.org/mailman3/lists/">
+                    RFC-Editor Lists
+                </a>
+            </li>
+        </ul>
+    </li>
+    
+    
+    
+    </ul></li>
+
+
+                    </ul>
+                </div>
+                <div class="d-flex align-items-center">
+                    <a class="nav-link text-danger d-none d-xl-inline me-xl-4"
+                       target="_blank"
+                       href="https://github.com/ietf-tools/datatracker/issues/new/choose">
+                        Report a bug
+                        <i class="bi bi-bug"></i>
+                    </a>
+
+                    
+                        <a class="btn me-1  btn-warning  d-none d-sm-block"
+                           rel="nofollow"
+                           href="/accounts/login/?next=/wg/mls/documents/">
+                            Sign in
+                        </a>
+                    
+
+                    <div class="d-none d-md-block dropdown" id="navbar-doc-search-wrapper">
+                        <input class="form-control"
+                               id="navbar-doc-search"
+                               type="text"
+                               placeholder="Document search"
+                               autocomplete="off"
+                               data-ajax-url="/doc/select2search/document/all/"
+                               aria-label="Document search">
+                        <ul class="dropdown-menu" id="navbar-doc-search-results">
+                        </ul>
+                    </div>
+                </div>
+                <button class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#navbar-collapse"
+                        aria-controls="navbar-collapse"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation">
+                    <i class="navbar-toggler-icon"></i>
+                </button>
+            </div>
+        </nav>
+        
+        <main class="pt-3 container-fluid" id="main">
+            <div class="row">
+                
+                <div class="col mx-lg-3 ietf-auto-nav" id="content">
+                    <noscript data-nosnippet>
+                        <div class="alert alert-danger alert-ignore my-3">
+                            <b>Javascript disabled?</b> Like other modern websites, the IETF Datatracker relies on Javascript.
+                            Please enable Javascript for full functionality.
+                        </div>
+                    </noscript>
+                    
+                    
+    
+    <h1>
+        
+        
+        
+        
+        Messaging Layer Security (mls)
+    </h1>
+    <ul class="nav nav-tabs my-3">
+        
+            <li class="nav-item">
+                <a class="nav-link "
+                   href="/wg/mls/about/">About</a>
+            </li>
+        
+            <li class="nav-item">
+                <a class="nav-link active"
+                   href="/wg/mls/documents/">Documents</a>
+            </li>
+        
+            <li class="nav-item">
+                <a class="nav-link "
+                   href="/wg/mls/meetings/">Meetings</a>
+            </li>
+        
+            <li class="nav-item">
+                <a class="nav-link "
+                   href="/wg/mls/liaisons/">Liaison Statements</a>
+            </li>
+        
+            <li class="nav-item">
+                <a class="nav-link "
+                   href="/wg/mls/history/">History</a>
+            </li>
+        
+            <li class="nav-item">
+                <a class="nav-link "
+                   href="/wg/mls/photos/">Photos</a>
+            </li>
+        
+            <li class="nav-item">
+                <a class="nav-link "
+                   href="/wg/mls/email/">Email expansions</a>
+            </li>
+        
+            <li class="nav-item">
+                <a class="nav-link "
+                   href="https://mailarchive.ietf.org/arch/browse/mls/">List archive &raquo;</a>
+            </li>
+        
+    </ul>
+    <div class="buttonlist">
+        
+            
+        
+    </div>
+    
+    
+    
+        
+
+
+
+
+
+
+    <table class="table table-sm table-striped tablesorter">
+        <thead>
+            <tr>
+                <th scope="col"></th>
+                
+                    
+                        <th scope="col" data-sort="document"
+                            >
+                            
+                                Document
+                            
+                        </th>
+                    
+                
+                    
+                
+                    
+                        <th scope="col" data-sort="date"
+                            
+                              data-default-sort="desc"
+                            >
+                            
+                                Date
+                            
+                        </th>
+                    
+                
+                    
+                        <th scope="col" data-sort="status"
+                            >
+                            
+                                Status
+                            
+                        </th>
+                    
+                
+                    
+                        <th scope="col" data-sort="ipr"
+                            
+                              class="d-none d-sm-table-cell"
+                            >
+                            
+                                IPR
+                            
+                        </th>
+                    
+                
+                    
+                        <th scope="col" data-sort="ad"
+                            
+                              class="d-none d-sm-table-cell"
+                            >
+                            
+                                AD/Shepherd
+                            
+                        </th>
+                    
+                
+            </tr>
+        </thead>
+
+
+
+    <tbody>
+        <tr class="table-info">
+            <td></td>
+            <th scope="col" colspan="5">
+            Active Internet-Drafts (4 hits)
+            </th>
+        </tr>
+    </tbody>
+    <tbody>
+        
+            
+
+
+
+
+
+
+
+<tr >
+    <td class="bg-transparent">
+        
+        
+        
+    </td>
+    <td class="doc bg-transparent" data-sort-number="draft-ietf-mls-extensions">
+        <small class="float-end text-body-secondary d-none d-sm-block">40 pages</small>
+        <div>
+            <a href="/doc/draft-ietf-mls-extensions/">
+                
+                    draft-ietf-mls-extensions-11
+                
+            </a>
+
+            <br>
+            
+            <b>The Messaging Layer Security (MLS) Extensions</b>
+            
+        </div>
+        
+    </td>
+    <td class="bg-transparent">
+        
+        
+            2026-11-02
+        
+        
+        
+        
+    </td>
+    
+
+
+
+<td class="status bg-transparent">
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-mls-extensions"></div>
+    
+        I-D Exists
+        
+        
+        
+        
+            
+        
+        
+        
+            
+        
+        
+            <br>
+            
+                Waiting for Implementation
+                
+                    :
+                
+            
+        
+        Proposed Standard
+        
+        
+        
+            <br>
+            <span title="Part of mls milestone: Submit MLS extensions I-D to IESG as Proposed Standard"
+                  class="milestone">Aug 2025</span>
+        
+        
+        
+    
+</td>
+    <td class="text-center d-none d-sm-table-cell bg-transparent">
+        
+    </td>
+    
+        <td class="d-none d-sm-table-cell bg-transparent">
+            
+            <br>
+            
+                <span class="small text-body-secondary"
+      ><a class="text-reset"
+           title="Shepherd"
+            href="/person/sean@sn3rd.com" >Sean Turner</a> <a class="text-reset"
+               href="mailto:sean%40sn3rd.com"
+               aria-label="Compose email to sean@sn3rd.com"
+               title="Compose email to sean@sn3rd.com">
+                <i class="bi bi-envelope"></i></a></span>
+            
+        </td>
+    
+</tr>
+
+        
+            
+
+
+
+
+
+
+
+<tr >
+    <td class="bg-transparent">
+        
+        
+        
+    </td>
+    <td class="doc bg-transparent" data-sort-number="draft-ietf-mls-ratchet-tree-options">
+        <small class="float-end text-body-secondary d-none d-sm-block">10 pages</small>
+        <div>
+            <a href="/doc/draft-ietf-mls-ratchet-tree-options/">
+                
+                    draft-ietf-mls-ratchet-tree-options-02
+                
+            </a>
+
+            <br>
+            
+            <b>Ways to convey the Ratchet Tree in Messaging Layer Security</b>
+            
+        </div>
+        
+    </td>
+    <td class="bg-transparent">
+        
+        
+            2026-11-01
+        
+        
+        
+        
+    </td>
+    
+
+
+
+<td class="status bg-transparent">
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-mls-ratchet-tree-options"></div>
+    
+        I-D Exists
+        
+        
+        
+        
+            
+        
+        
+        
+            
+        
+        
+            <br>
+            
+                WG Document
+                
+            
+        
+        
+        
+        
+        
+        
+        
+    
+</td>
+    <td class="text-center d-none d-sm-table-cell bg-transparent">
+        
+    </td>
+    
+        <td class="d-none d-sm-table-cell bg-transparent">
+            
+            <br>
+            
+        </td>
+    
+</tr>
+
+        
+            
+
+
+
+
+
+
+
+<tr >
+    <td class="bg-transparent">
+        
+        
+        
+    </td>
+    <td class="doc bg-transparent" data-sort-number="draft-ietf-mls-targeted-messages">
+        <small class="float-end text-body-secondary d-none d-sm-block">20 pages</small>
+        <div>
+            <a href="/doc/draft-ietf-mls-targeted-messages/">
+                
+                    draft-ietf-mls-targeted-messages-02
+                
+            </a>
+
+            <br>
+            
+            <b>Messaging Layer Security (MLS) Targeted Messages</b>
+            
+        </div>
+        
+    </td>
+    <td class="bg-transparent">
+        
+        
+            2026-11-02
+        
+        
+        
+        
+    </td>
+    
+
+
+
+<td class="status bg-transparent">
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-mls-targeted-messages"></div>
+    
+        I-D Exists
+        
+        
+        
+        
+            
+        
+        
+        
+            
+        
+        
+            <br>
+            
+                WG Document
+                
+            
+        
+        
+        
+        
+        
+        
+        
+    
+</td>
+    <td class="text-center d-none d-sm-table-cell bg-transparent">
+        
+    </td>
+    
+        <td class="d-none d-sm-table-cell bg-transparent">
+            
+            <br>
+            
+        </td>
+    
+</tr>
+
+        
+            
+
+
+
+
+
+
+
+<tr >
+    <td class="bg-transparent">
+        
+        
+        
+    </td>
+    <td class="doc bg-transparent" data-sort-number="draft-ietf-mls-virtual-clients">
+        <small class="float-end text-body-secondary d-none d-sm-block">41 pages</small>
+        <div>
+            <a href="/doc/draft-ietf-mls-virtual-clients/">
+                
+                    draft-ietf-mls-virtual-clients-02
+                
+            </a>
+
+            <br>
+            
+            <b>MLS Virtual Clients</b>
+            
+        </div>
+        
+    </td>
+    <td class="bg-transparent">
+        
+        
+            2026-11-02
+        
+        
+        
+        
+    </td>
+    
+
+
+
+<td class="status bg-transparent">
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-mls-virtual-clients"></div>
+    
+        I-D Exists
+        
+        
+        
+        
+            
+        
+        
+        
+            
+        
+        
+            <br>
+            
+                WG Document
+                
+            
+        
+        
+        
+        
+        
+        
+        
+    
+</td>
+    <td class="text-center d-none d-sm-table-cell bg-transparent">
+        
+    </td>
+    
+        <td class="d-none d-sm-table-cell bg-transparent">
+            
+            <br>
+            
+        </td>
+    
+</tr>
+
+        
+    </tbody>
+
+    <tbody>
+        <tr class="table-info">
+            <td></td>
+            <th scope="col" colspan="5">
+            Active with the IESG Internet-Draft (1 hit)
+            </th>
+        </tr>
+    </tbody>
+    <tbody>
+        
+            
+
+
+
+
+
+
+
+<tr >
+    <td class="bg-transparent">
+        
+        
+        
+    </td>
+    <td class="doc bg-transparent" data-sort-number="draft-ietf-mls-pq-ciphersuites">
+        <small class="float-end text-body-secondary d-none d-sm-block">9 pages</small>
+        <div>
+            <a href="/doc/draft-ietf-mls-pq-ciphersuites/">
+                
+                    draft-ietf-mls-pq-ciphersuites-08
+                
+            </a>
+
+            <br>
+            
+            <b>ML-KEM and Hybrid Cipher Suites for Messaging Layer Security</b>
+            
+        </div>
+        
+    </td>
+    <td class="bg-transparent">
+        
+        
+            2026-11-18
+        
+        
+        
+        
+    </td>
+    
+
+
+
+<td class="status bg-transparent">
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-mls-pq-ciphersuites"><a  href="/doc/draft-ietf-mls-pq-ciphersuites/ballotpopup/1249554/?ballot_edit_return_point=%2Fwg%2Fmls%2Fdocuments%2F" data-bs-toggle="modal" data-bs-target="#modal-1249554" aria-label="IESG positions" title="IESG positions (click to show more)" class="ballot-icon"><table><tbody><tr><td class="position-discuss"></td><td class="position-discuss"></td><td class="position-yes"></td><td class="position-noobj"></td><td class="position-noobj"></td></tr><tr><td class="position-norecord"></td><td class="position-norecord"></td><td class="position-norecord"></td><td class="position-norecord"></td><td class="position-norecord"></td></tr><tr><td class="position-norecord"></td><td class="position-norecord"></td><td class="position-norecord"></td><td class="position-norecord"></td><td class="position-empty"></td></tr></tbody></table></a><div id="modal-1249554" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable modal-xl modal-fullscreen-lg-down"><div class="modal-content"></div></div></div></div>
+    
+        IESG Evaluation - Defer
+        
+        
+        
+        
+            
+        
+        
+            <br>
+            IESG telechat: 2027-01-07
+        
+        
+            
+                <br>
+                Deferred by Deb Cooley on 2026-12-14)
+            
+        
+        
+            <br>
+            
+                Submitted to IESG for Publication
+                
+                    :
+                
+            
+        
+        Proposed Standard
+        
+        
+            <br>
+            Reviews:
+            
+                
+                    <span title="SECDIR IETF Last Call review of draft-ietf-mls-pq-ciphersuites-08: Not Ready"
+                    class="badge rounded-pill text-bg-danger">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-mls-pq-ciphersuites-08-secdir-lc-melnikov-2026-12-10/">
+                        secdir
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                        <span title="Incomplete, due 2026-12-03" class="badge rounded-pill text-bg-secondary">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/draft-ietf-mls-pq-ciphersuites/reviewrequest/25325/">
+                        genart
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+        
+        
+        
+            <br>
+            Action Holder:
+            
+                <span ><a 
+           title="Responsible AD"
+            href="/person/stndrds-inacio@andrew.cmu.edu" >Christopher Inacio</a> <a 
+               href="mailto:stndrds-inacio%40andrew.cmu.edu"
+               aria-label="Compose email to stndrds-inacio@andrew.cmu.edu"
+               title="Compose email to stndrds-inacio@andrew.cmu.edu">
+                <i class="bi bi-envelope"></i></a></span>
+            
+        
+        
+    
+</td>
+    <td class="text-center d-none d-sm-table-cell bg-transparent">
+        
+    </td>
+    
+        <td class="d-none d-sm-table-cell bg-transparent">
+            
+                <span ><a 
+           title="Area Director"
+            href="/person/stndrds-inacio@andrew.cmu.edu" >Christopher Inacio</a> <a 
+               href="mailto:stndrds-inacio%40andrew.cmu.edu"
+               aria-label="Compose email to stndrds-inacio@andrew.cmu.edu"
+               title="Compose email to stndrds-inacio@andrew.cmu.edu">
+                <i class="bi bi-envelope"></i></a></span>
+            
+            <br>
+            
+                <span class="small text-body-secondary"
+      ><a class="text-reset"
+           title="Shepherd"
+            href="/person/sean@sn3rd.com" >Sean Turner</a> <a class="text-reset"
+               href="mailto:sean%40sn3rd.com"
+               aria-label="Compose email to sean@sn3rd.com"
+               title="Compose email to sean@sn3rd.com">
+                <i class="bi bi-envelope"></i></a></span>
+            
+        </td>
+    
+</tr>
+
+        
+    </tbody>
+
+    <tbody>
+        <tr class="table-info">
+            <td></td>
+            <th scope="col" colspan="5">
+            Expired Internet-Drafts (3 hits)
+            </th>
+        </tr>
+    </tbody>
+    <tbody>
+        
+            
+
+
+
+
+
+
+
+<tr >
+    <td class="bg-transparent">
+        
+        
+        
+    </td>
+    <td class="doc bg-transparent" data-sort-number="draft-ietf-mls-combiner">
+        <small class="float-end text-body-secondary d-none d-sm-block">19 pages</small>
+        <div>
+            <a href="/doc/draft-ietf-mls-combiner/">
+                
+                    draft-ietf-mls-combiner-02
+                
+            </a>
+
+            <br>
+            
+            <b>Amortized PQ MLS Combiner</b>
+            
+        </div>
+        
+    </td>
+    <td class="bg-transparent">
+        
+        
+            2025-10-22
+        
+        
+        
+        
+    </td>
+    
+
+
+
+<td class="status bg-transparent">
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-mls-combiner"></div>
+    
+        Expired
+        
+        
+        
+        
+            
+        
+        
+        
+            
+        
+        
+            <br>
+            
+                Waiting for WG Chair Go-Ahead
+                
+                    :
+                
+            
+        
+        Proposed Standard
+        
+        
+        
+            <br>
+            <span title="Part of mls milestone: Post Quantum security for MLS"
+                  class="milestone">Dec 2026</span>
+        
+        
+        
+    
+</td>
+    <td class="text-center d-none d-sm-table-cell bg-transparent">
+        
+    </td>
+    
+        <td class="d-none d-sm-table-cell bg-transparent">
+            
+            <br>
+            
+                <span class="small text-body-secondary"
+      ><a class="text-reset"
+           title="Shepherd"
+            href="/person/nicholas.sullivan+ietf@gmail.com" >Nick Sullivan</a> <a class="text-reset"
+               href="mailto:nicholas.sullivan%2Bietf%40gmail.com"
+               aria-label="Compose email to nicholas.sullivan+ietf@gmail.com"
+               title="Compose email to nicholas.sullivan+ietf@gmail.com">
+                <i class="bi bi-envelope"></i></a></span>
+            
+        </td>
+    
+</tr>
+
+        
+            
+
+
+
+
+
+
+
+<tr >
+    <td class="bg-transparent">
+        
+        
+        
+    </td>
+    <td class="doc bg-transparent" data-sort-number="draft-ietf-mls-federation">
+        <small class="float-end text-body-secondary d-none d-sm-block">8 pages</small>
+        <div>
+            <a href="/doc/draft-ietf-mls-federation/">
+                
+                    draft-ietf-mls-federation-03
+                
+            </a>
+
+            <br>
+            
+            <b>The Messaging Layer Security (MLS) Federation</b>
+            
+        </div>
+        
+    </td>
+    <td class="bg-transparent">
+        
+        
+            2023-09-09
+        
+        
+        
+        
+    </td>
+    
+
+
+
+<td class="status bg-transparent">
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-mls-federation"></div>
+    
+        Expired
+        
+        
+        
+        
+            
+        
+        
+        
+            
+        
+        
+            <br>
+            
+                WG Document
+                
+            
+        
+        
+        
+        
+        
+        
+        
+    
+</td>
+    <td class="text-center d-none d-sm-table-cell bg-transparent">
+        
+    </td>
+    
+        <td class="d-none d-sm-table-cell bg-transparent">
+            
+            <br>
+            
+        </td>
+    
+</tr>
+
+        
+            
+
+
+
+
+
+
+
+<tr >
+    <td class="bg-transparent">
+        
+        
+        
+    </td>
+    <td class="doc bg-transparent" data-sort-number="draft-ietf-mls-partial">
+        <small class="float-end text-body-secondary d-none d-sm-block">56 pages</small>
+        <div>
+            <a href="/doc/draft-ietf-mls-partial/">
+                
+                    draft-ietf-mls-partial-02
+                
+            </a>
+
+            <br>
+            
+            <b>Partial MLS</b>
+            
+        </div>
+        
+    </td>
+    <td class="bg-transparent">
+        
+        
+            2026-05-07
+        
+        
+        
+        
+    </td>
+    
+
+
+
+<td class="status bg-transparent">
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-mls-partial"></div>
+    
+        Expired
+        
+        
+        
+        
+            
+        
+        
+        
+            
+        
+        
+            <br>
+            
+                Waiting for WG Chair Go-Ahead
+                
+                    :
+                
+            
+        
+        Proposed Standard
+        
+        
+        
+        
+        
+    
+</td>
+    <td class="text-center d-none d-sm-table-cell bg-transparent">
+        
+    </td>
+    
+        <td class="d-none d-sm-table-cell bg-transparent">
+            
+            <br>
+            
+                <span class="small text-body-secondary"
+      ><a class="text-reset"
+           title="Shepherd"
+            href="/person/sean@sn3rd.com" >Sean Turner</a> <a class="text-reset"
+               href="mailto:sean%40sn3rd.com"
+               aria-label="Compose email to sean@sn3rd.com"
+               title="Compose email to sean@sn3rd.com">
+                <i class="bi bi-envelope"></i></a></span>
+            
+        </td>
+    
+</tr>
+
+        
+    </tbody>
+
+    <tbody>
+        <tr class="table-info">
+            <td></td>
+            <th scope="col" colspan="5">
+            RFCs (2 hits)
+            </th>
+        </tr>
+    </tbody>
+    <tbody>
+        
+            
+
+
+
+
+
+
+
+<tr >
+    <td class="bg-transparent">
+        
+        
+        
+    </td>
+    <td class="doc bg-transparent" data-sort-number="9420">
+        <small class="float-end text-body-secondary d-none d-sm-block">132 pages</small>
+        <div>
+            <a href="/doc/rfc9420/">
+                
+                    RFC 9420
+                
+            </a>
+
+            <br>
+            
+            <b>The Messaging Layer Security (MLS) Protocol</b>
+            
+                <a class="badge rounded-pill text-bg-danger text-decoration-none float-end"
+                   href="https://www.rfc-editor.org/errata_search.php?rfc=9420">
+                    Errata
+                </a>
+            
+        </div>
+        
+    </td>
+    <td class="bg-transparent">
+        
+        
+            2023-07
+        
+        
+        
+        
+    </td>
+    
+
+
+
+<td class="status bg-transparent">
+    <div class="float-end ms-1 mb-1" id="ballot-icon-rfc9420"></div>
+    
+        
+        Proposed Standard RFC
+        
+        
+        
+    
+</td>
+    <td class="text-center d-none d-sm-table-cell bg-transparent">
+        
+    </td>
+    
+        <td class="d-none d-sm-table-cell bg-transparent">
+            
+                <span ><a 
+           title="Area Director"
+            href="/person/paul.wouters@aiven.io" >Paul Wouters</a> <a 
+               href="mailto:paul.wouters%40aiven.io"
+               aria-label="Compose email to paul.wouters@aiven.io"
+               title="Compose email to paul.wouters@aiven.io">
+                <i class="bi bi-envelope"></i></a></span>
+            
+            <br>
+            
+        </td>
+    
+</tr>
+
+        
+            
+
+
+
+
+
+
+
+<tr >
+    <td class="bg-transparent">
+        
+        
+        
+    </td>
+    <td class="doc bg-transparent" data-sort-number="9750">
+        <small class="float-end text-body-secondary d-none d-sm-block">41 pages</small>
+        <div>
+            <a href="/doc/rfc9750/">
+                
+                    RFC 9750
+                
+            </a>
+
+            <br>
+            
+            <b>The Messaging Layer Security (MLS) Architecture</b>
+            
+                <a class="badge rounded-pill text-bg-warning text-decoration-none float-end"
+                   href="https://www.rfc-editor.org/errata_search.php?rfc=9750">
+                    Errata
+                </a>
+            
+        </div>
+        
+    </td>
+    <td class="bg-transparent">
+        
+        
+            2025-04
+        
+        
+        
+        
+    </td>
+    
+
+
+
+<td class="status bg-transparent">
+    <div class="float-end ms-1 mb-1" id="ballot-icon-rfc9750"></div>
+    
+        
+        Informational RFC
+        
+        
+        
+    
+</td>
+    <td class="text-center d-none d-sm-table-cell bg-transparent">
+        
+    </td>
+    
+        <td class="d-none d-sm-table-cell bg-transparent">
+            
+                <span ><a 
+           title="Area Director"
+            href="/person/paul.wouters@aiven.io" >Paul Wouters</a> <a 
+               href="mailto:paul.wouters%40aiven.io"
+               aria-label="Compose email to paul.wouters@aiven.io"
+               title="Compose email to paul.wouters@aiven.io">
+                <i class="bi bi-envelope"></i></a></span>
+            
+            <br>
+            
+        </td>
+    
+</tr>
+
+        
+    </tbody>
+
+
+    
+    
+
+
+
+
+
+
+
+
+    <tbody>
+        <tr class="table-info">
+            <td></td>
+            <th scope="col" colspan="5">
+            Related Internet-Drafts and RFCs (15 hits)
+            </th>
+        </tr>
+    </tbody>
+    <tbody>
+        
+            
+
+
+
+
+
+
+
+<tr >
+    <td class="bg-transparent">
+        
+        
+        
+    </td>
+    <td class="doc bg-transparent" data-sort-number="draft-adyta-mls-pq">
+        <small class="float-end text-body-secondary d-none d-sm-block">17 pages</small>
+        <div>
+            <a href="/doc/draft-adyta-mls-pq/">
+                
+                    draft-adyta-mls-pq-00
+                
+            </a>
+
+            <br>
+            
+            <b>A Hybrid Post-Quantum KEM for the Messaging Layer Security (MLS) Protocol</b>
+            
+        </div>
+        
+    </td>
+    <td class="bg-transparent">
+        
+        
+            2026-10-26
+        
+        
+        
+        
+    </td>
+    
+
+
+
+<td class="status bg-transparent">
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-adyta-mls-pq"></div>
+    
+        I-D Exists
+        
+        
+        
+        
+            
+        
+        
+        
+            
+        
+        
+        
+        
+        
+        
+        
+        
+    
+</td>
+    <td class="text-center d-none d-sm-table-cell bg-transparent">
+        
+    </td>
+    
+        <td class="d-none d-sm-table-cell bg-transparent">
+            
+            <br>
+            
+        </td>
+    
+</tr>
+
+        
+            
+
+
+
+
+
+
+
+<tr >
+    <td class="bg-transparent">
+        
+        
+        
+    </td>
+    <td class="doc bg-transparent" data-sort-number="draft-atwood-mls-didwebvh-credential">
+        <small class="float-end text-body-secondary d-none d-sm-block">25 pages</small>
+        <div>
+            <a href="/doc/draft-atwood-mls-didwebvh-credential/">
+                
+                    draft-atwood-mls-didwebvh-credential-00
+                
+            </a>
+
+            <br>
+            
+            <b>User-Controlled Device Authorization for MLS using did:webvh Credentials</b>
+            
+        </div>
+        
+    </td>
+    <td class="bg-transparent">
+        
+        
+            2026-11-15
+        
+        
+        
+        
+    </td>
+    
+
+
+
+<td class="status bg-transparent">
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-atwood-mls-didwebvh-credential"></div>
+    
+        I-D Exists
+        
+        
+        
+        
+            
+        
+        
+        
+            
+        
+        
+        
+        
+        
+        
+        
+        
+    
+</td>
+    <td class="text-center d-none d-sm-table-cell bg-transparent">
+        
+    </td>
+    
+        <td class="d-none d-sm-table-cell bg-transparent">
+            
+            <br>
+            
+        </td>
+    
+</tr>
+
+        
+            
+
+
+
+
+
+
+
+<tr >
+    <td class="bg-transparent">
+        
+        
+        
+    </td>
+    <td class="doc bg-transparent" data-sort-number="draft-kohbrok-mls-opportunistic-channels">
+        <small class="float-end text-body-secondary d-none d-sm-block">16 pages</small>
+        <div>
+            <a href="/doc/draft-kohbrok-mls-opportunistic-channels/">
+                
+                    draft-kohbrok-mls-opportunistic-channels-00
+                
+            </a>
+
+            <br>
+            
+            <b>Opportunistic Channels</b>
+            
+        </div>
+        
+    </td>
+    <td class="bg-transparent">
+        
+        
+            2026-07-06
+        
+        
+        
+        
+    </td>
+    
+
+
+
+<td class="status bg-transparent">
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-kohbrok-mls-opportunistic-channels"></div>
+    
+        I-D Exists
+        
+        
+        
+        
+            
+        
+        
+        
+            
+        
+        
+        
+        
+        
+        
+        
+        
+    
+</td>
+    <td class="text-center d-none d-sm-table-cell bg-transparent">
+        
+    </td>
+    
+        <td class="d-none d-sm-table-cell bg-transparent">
+            
+            <br>
+            
+        </td>
+    
+</tr>
+
+        
+            
+
+
+
+
+
+
+
+<tr >
+    <td class="bg-transparent">
+        
+        
+        
+    </td>
+    <td class="doc bg-transparent" data-sort-number="draft-kohbrok-mls-tls">
+        <small class="float-end text-body-secondary d-none d-sm-block">7 pages</small>
+        <div>
+            <a href="/doc/draft-kohbrok-mls-tls/">
+                
+                    draft-kohbrok-mls-tls-01
+                
+            </a>
+
+            <br>
+            
+            <b>The MLS-TLS secure channel protocol</b>
+            
+        </div>
+        
+    </td>
+    <td class="bg-transparent">
+        
+        
+            2026-07-06
+        
+        
+        
+        
+    </td>
+    
+
+
+
+<td class="status bg-transparent">
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-kohbrok-mls-tls"></div>
+    
+        I-D Exists
+        
+        
+        
+        
+            
+        
+        
+        
+            
+        
+        
+        
+        
+        
+        
+        
+        
+    
+</td>
+    <td class="text-center d-none d-sm-table-cell bg-transparent">
+        
+    </td>
+    
+        <td class="d-none d-sm-table-cell bg-transparent">
+            
+            <br>
+            
+        </td>
+    
+</tr>
+
+        
+            
+
+
+
+
+
+
+
+<tr >
+    <td class="bg-transparent">
+        
+        
+        
+    </td>
+    <td class="doc bg-transparent" data-sort-number="draft-kohbrok-mls-two-party-profile">
+        <small class="float-end text-body-secondary d-none d-sm-block">15 pages</small>
+        <div>
+            <a href="/doc/draft-kohbrok-mls-two-party-profile/">
+                
+                    draft-kohbrok-mls-two-party-profile-01
+                
+            </a>
+
+            <br>
+            
+            <b>A two-party profile for MLS</b>
+            
+        </div>
+        
+    </td>
+    <td class="bg-transparent">
+        
+        
+            2026-07-30
+        
+        
+        
+        
+    </td>
+    
+
+
+
+<td class="status bg-transparent">
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-kohbrok-mls-two-party-profile"></div>
+    
+        I-D Exists
+        
+        
+        
+        
+            
+        
+        
+        
+            
+        
+        
+        
+        
+        
+        
+        
+        
+    
+</td>
+    <td class="text-center d-none d-sm-table-cell bg-transparent">
+        
+            <a href="/ipr/search/?submit=draft&amp;id=draft-kohbrok-mls-two-party-profile">
+                <span class="badge rounded-pill text-bg-info">4</span>
+            </a>
+        
+    </td>
+    
+        <td class="d-none d-sm-table-cell bg-transparent">
+            
+            <br>
+            
+        </td>
+    
+</tr>
+
+        
+            
+
+
+
+
+
+
+
+<tr >
+    <td class="bg-transparent">
+        
+        
+        
+    </td>
+    <td class="doc bg-transparent" data-sort-number="draft-mahy-mls-credential-by-ref">
+        <small class="float-end text-body-secondary d-none d-sm-block">4 pages</small>
+        <div>
+            <a href="/doc/draft-mahy-mls-credential-by-ref/">
+                
+                    draft-mahy-mls-credential-by-ref-00
+                
+            </a>
+
+            <br>
+            
+            <b>Credentials By-Reference in the Messaging Layer Security (MLS) Protocol</b>
+            
+        </div>
+        
+    </td>
+    <td class="bg-transparent">
+        
+        
+            2026-11-01
+        
+        
+        
+        
+    </td>
+    
+
+
+
+<td class="status bg-transparent">
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-mahy-mls-credential-by-ref"></div>
+    
+        I-D Exists
+        
+        
+        
+        
+            
+        
+        
+        
+            
+        
+        
+        
+        
+        
+        
+        
+        
+    
+</td>
+    <td class="text-center d-none d-sm-table-cell bg-transparent">
+        
+    </td>
+    
+        <td class="d-none d-sm-table-cell bg-transparent">
+            
+            <br>
+            
+        </td>
+    
+</tr>
+
+        
+            
+
+
+
+
+
+
+
+<tr >
+    <td class="bg-transparent">
+        
+        
+        
+    </td>
+    <td class="doc bg-transparent" data-sort-number="draft-mahy-mls-ext-commit-pp">
+        <small class="float-end text-body-secondary d-none d-sm-block">7 pages</small>
+        <div>
+            <a href="/doc/draft-mahy-mls-ext-commit-pp/">
+                
+                    draft-mahy-mls-ext-commit-pp-02
+                
+            </a>
+
+            <br>
+            
+            <b>Including Pending Proposals in External Commits in the Messaging Layer Security protocol</b>
+            
+        </div>
+        
+    </td>
+    <td class="bg-transparent">
+        
+        
+            2026-11-01
+        
+        
+        
+        
+    </td>
+    
+
+
+
+<td class="status bg-transparent">
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-mahy-mls-ext-commit-pp"></div>
+    
+        I-D Exists
+        
+        
+        
+        
+            
+        
+        
+        
+            
+        
+        
+        
+        
+        
+        
+        
+        
+    
+</td>
+    <td class="text-center d-none d-sm-table-cell bg-transparent">
+        
+    </td>
+    
+        <td class="d-none d-sm-table-cell bg-transparent">
+            
+            <br>
+            
+        </td>
+    
+</tr>
+
+        
+            
+
+
+
+
+
+
+
+<tr >
+    <td class="bg-transparent">
+        
+        
+        
+    </td>
+    <td class="doc bg-transparent" data-sort-number="draft-mahy-mls-new-content-types">
+        <small class="float-end text-body-secondary d-none d-sm-block">9 pages</small>
+        <div>
+            <a href="/doc/draft-mahy-mls-new-content-types/">
+                
+                    draft-mahy-mls-new-content-types-02
+                
+            </a>
+
+            <br>
+            
+            <b>New Content Types for Messaging Layer Security (MLS)</b>
+            
+        </div>
+        
+    </td>
+    <td class="bg-transparent">
+        
+        
+            2026-11-01
+        
+        
+        
+        
+    </td>
+    
+
+
+
+<td class="status bg-transparent">
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-mahy-mls-new-content-types"></div>
+    
+        I-D Exists
+        
+        
+        
+        
+            
+        
+        
+        
+            
+        
+        
+        
+        
+        
+        
+        
+        
+    
+</td>
+    <td class="text-center d-none d-sm-table-cell bg-transparent">
+        
+    </td>
+    
+        <td class="d-none d-sm-table-cell bg-transparent">
+            
+            <br>
+            
+        </td>
+    
+</tr>
+
+        
+            
+
+
+
+
+
+
+
+<tr >
+    <td class="bg-transparent">
+        
+        
+        
+    </td>
+    <td class="doc bg-transparent" data-sort-number="draft-mahy-mls-new-framed-content-tbs">
+        <small class="float-end text-body-secondary d-none d-sm-block">5 pages</small>
+        <div>
+            <a href="/doc/draft-mahy-mls-new-framed-content-tbs/">
+                
+                    draft-mahy-mls-new-framed-content-tbs-02
+                
+            </a>
+
+            <br>
+            
+            <b>A more efficient FramedContentTBS structure in Messsaging Layer Security (MLS)</b>
+            
+        </div>
+        
+    </td>
+    <td class="bg-transparent">
+        
+        
+            2026-11-01
+        
+        
+        
+        
+    </td>
+    
+
+
+
+<td class="status bg-transparent">
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-mahy-mls-new-framed-content-tbs"></div>
+    
+        I-D Exists
+        
+        
+        
+        
+            
+        
+        
+        
+            
+        
+        
+        
+        
+        
+        
+        
+        
+    
+</td>
+    <td class="text-center d-none d-sm-table-cell bg-transparent">
+        
+    </td>
+    
+        <td class="d-none d-sm-table-cell bg-transparent">
+            
+            <br>
+            
+        </td>
+    
+</tr>
+
+        
+            
+
+
+
+
+
+
+
+<tr >
+    <td class="bg-transparent">
+        
+        
+        
+    </td>
+    <td class="doc bg-transparent" data-sort-number="draft-mahy-mls-private-external">
+        <small class="float-end text-body-secondary d-none d-sm-block">15 pages</small>
+        <div>
+            <a href="/doc/draft-mahy-mls-private-external/">
+                
+                    draft-mahy-mls-private-external-02
+                
+            </a>
+
+            <br>
+            
+            <b>Private External Message extensions for Messaging Layer Security (MLS)</b>
+            
+        </div>
+        
+    </td>
+    <td class="bg-transparent">
+        
+        
+            2026-11-01
+        
+        
+        
+        
+    </td>
+    
+
+
+
+<td class="status bg-transparent">
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-mahy-mls-private-external"></div>
+    
+        I-D Exists
+        
+        
+        
+        
+            
+        
+        
+        
+            
+        
+        
+        
+        
+        
+        
+        
+        
+    
+</td>
+    <td class="text-center d-none d-sm-table-cell bg-transparent">
+        
+    </td>
+    
+        <td class="d-none d-sm-table-cell bg-transparent">
+            
+            <br>
+            
+        </td>
+    
+</tr>
+
+        
+            
+
+
+
+
+
+
+
+<tr >
+    <td class="bg-transparent">
+        
+        
+        
+    </td>
+    <td class="doc bg-transparent" data-sort-number="draft-mahy-mls-sd-cwt-credential">
+        <small class="float-end text-body-secondary d-none d-sm-block">8 pages</small>
+        <div>
+            <a href="/doc/draft-mahy-mls-sd-cwt-credential/">
+                
+                    draft-mahy-mls-sd-cwt-credential-03
+                
+            </a>
+
+            <br>
+            
+            <b>Messaging Layer Security Credentials using Selective Disclosure JSON and CBOR Web Tokens</b>
+            
+        </div>
+        
+    </td>
+    <td class="bg-transparent">
+        
+        
+            2026-11-01
+        
+        
+        
+        
+    </td>
+    
+
+
+
+<td class="status bg-transparent">
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-mahy-mls-sd-cwt-credential"></div>
+    
+        I-D Exists
+        
+        
+        
+        
+            
+        
+        
+        
+            
+        
+        
+        
+        
+        
+        
+        
+        
+    
+</td>
+    <td class="text-center d-none d-sm-table-cell bg-transparent">
+        
+    </td>
+    
+        <td class="d-none d-sm-table-cell bg-transparent">
+            
+            <br>
+            
+        </td>
+    
+</tr>
+
+        
+            
+
+
+
+
+
+
+
+<tr >
+    <td class="bg-transparent">
+        
+        
+        
+    </td>
+    <td class="doc bg-transparent" data-sort-number="draft-mahy-mls-semiprivatemessage">
+        <small class="float-end text-body-secondary d-none d-sm-block">10 pages</small>
+        <div>
+            <a href="/doc/draft-mahy-mls-semiprivatemessage/">
+                
+                    draft-mahy-mls-semiprivatemessage-08
+                
+            </a>
+
+            <br>
+            
+            <b>Semi-Private Messages in the Messaging Layer Security (MLS) Protocol</b>
+            
+        </div>
+        
+    </td>
+    <td class="bg-transparent">
+        
+        
+            2026-11-01
+        
+        
+        
+        
+    </td>
+    
+
+
+
+<td class="status bg-transparent">
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-mahy-mls-semiprivatemessage"></div>
+    
+        I-D Exists
+        
+        
+        
+        
+            
+        
+        
+        
+            
+        
+        
+        
+        
+        
+        
+        
+        
+    
+</td>
+    <td class="text-center d-none d-sm-table-cell bg-transparent">
+        
+    </td>
+    
+        <td class="d-none d-sm-table-cell bg-transparent">
+            
+            <br>
+            
+        </td>
+    
+</tr>
+
+        
+            
+
+
+
+
+
+
+
+<tr >
+    <td class="bg-transparent">
+        
+        
+        
+    </td>
+    <td class="doc bg-transparent" data-sort-number="draft-robert-mls-slim">
+        <small class="float-end text-body-secondary d-none d-sm-block">35 pages</small>
+        <div>
+            <a href="/doc/draft-robert-mls-slim/">
+                
+                    draft-robert-mls-slim-01
+                
+            </a>
+
+            <br>
+            
+            <b>SlimMLS</b>
+            
+        </div>
+        
+    </td>
+    <td class="bg-transparent">
+        
+        
+            2026-07-06
+        
+        
+        
+        
+    </td>
+    
+
+
+
+<td class="status bg-transparent">
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-robert-mls-slim"></div>
+    
+        I-D Exists
+        
+        
+        
+        
+            
+        
+        
+        
+            
+        
+        
+        
+        
+        
+        
+        
+        
+    
+</td>
+    <td class="text-center d-none d-sm-table-cell bg-transparent">
+        
+    </td>
+    
+        <td class="d-none d-sm-table-cell bg-transparent">
+            
+            <br>
+            
+        </td>
+    
+</tr>
+
+        
+            
+
+
+
+
+
+
+
+<tr >
+    <td class="bg-transparent">
+        
+        
+        
+    </td>
+    <td class="doc bg-transparent" data-sort-number="draft-sullivan-mls-attachments">
+        <small class="float-end text-body-secondary d-none d-sm-block">15 pages</small>
+        <div>
+            <a href="/doc/draft-sullivan-mls-attachments/">
+                
+                    draft-sullivan-mls-attachments-01
+                
+            </a>
+
+            <br>
+            
+            <b>Encrypted Attachments for MLS</b>
+            
+        </div>
+        
+    </td>
+    <td class="bg-transparent">
+        
+        
+            2026-07-21
+        
+        
+        
+        
+    </td>
+    
+
+
+
+<td class="status bg-transparent">
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-sullivan-mls-attachments"></div>
+    
+        I-D Exists
+        
+        
+        
+        
+            
+        
+        
+        
+            
+        
+        
+        
+        
+        
+        
+        
+        
+    
+</td>
+    <td class="text-center d-none d-sm-table-cell bg-transparent">
+        
+    </td>
+    
+        <td class="d-none d-sm-table-cell bg-transparent">
+            
+            <br>
+            
+        </td>
+    
+</tr>
+
+        
+            
+
+
+
+
+
+
+
+<tr >
+    <td class="bg-transparent">
+        
+        
+        
+    </td>
+    <td class="doc bg-transparent" data-sort-number="draft-xue-mls-decentralized">
+        <small class="float-end text-body-secondary d-none d-sm-block">8 pages</small>
+        <div>
+            <a href="/doc/draft-xue-mls-decentralized/">
+                
+                    draft-xue-mls-decentralized-00
+                
+            </a>
+
+            <br>
+            
+            <b>Distributed and Decentralized Uses of MLS</b>
+            
+        </div>
+        
+    </td>
+    <td class="bg-transparent">
+        
+        
+            2026-06-30
+        
+        
+        
+        
+    </td>
+    
+
+
+
+<td class="status bg-transparent">
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-xue-mls-decentralized"></div>
+    
+        I-D Exists
+        
+        
+        
+        
+            
+        
+        
+        
+            
+        
+        
+        
+        
+        
+        
+        
+        
+    
+</td>
+    <td class="text-center d-none d-sm-table-cell bg-transparent">
+        
+    </td>
+    
+        <td class="d-none d-sm-table-cell bg-transparent">
+            
+            <br>
+            
+        </td>
+    
+</tr>
+
+        
+    </tbody>
+
+</table>
+    <div class="text-end">
+    <label id="list-feeds">Atom feed:</label>
+    <div class="btn-group" role="group" aria-labelledby="list-feeds">
+        <a class="btn btn-primary"
+           title="Feed of all changes"
+           href="/group/mls/documents/feed/">
+            <i class="bi bi-rss"></i> All changes
+        </a>
+        <a class="btn btn-primary"
+           title="Feed of only significant state changes"
+           href="/group/mls/documents/feed/?significant=1">
+            <i class="bi bi-rss"></i> Significant
+        </a>
+    </div>
+    
+        <a class="btn btn-primary"
+           href="/group/mls/documents/subscription/">
+            <i class="bi bi-envelope"></i>
+            
+                Subscribe to changes
+            
+        </a>
+    
+    <a class="btn btn-primary"
+       href="/group/mls/documents/csv/">
+        <i class="bi bi-file-ruled"></i> Export as CSV
+    </a>
+</div>
+
+
+
+                    
+                </div>
+            </div>
+        </main>
+        
+            <footer class="col-md-12 col-sm-12 border-top mt-5 py-5 bg-light-subtle text-center position-sticky">
+                <a href="https://www.ietf.org/" class="p-3">IETF</a>
+                <a href="https://www.ietf.org/iesg/" class="p-3">IESG</a>
+                <a href="https://www.iab.org/" class="p-3">IAB</a>
+                <a href="https://www.irtf.org/" class="p-3">IRTF</a>
+                <a href="https://www.ietf.org/llc/" class="p-3 text-nowrap">IETF LLC</a>
+                <a href="https://www.ietf-ipm.org" class="p-3 text-nowrap">IPMC</a>
+                <a href="https://www.rfc-editor.org/" class="p-3 text-nowrap">RFC Editor</a>
+                <a href="https://www.iana.org/" class="p-3">IANA</a>
+                <a href="https://www.ietf.org/privacy-statement/" class="p-3 text-nowrap">Privacy Statement</a>
+                <div class="small text-body-secondary py-3">
+                    
+                        <a class="mx-2" href="/release/about">About IETF Datatracker</a>
+                        <span class="mx-2">
+                            
+                                <a href="https://github.com/ietf-tools/datatracker/releases/tag/12.85.1-scr.98a6ab5">
+                            
+                            Version 12.85.1-scr.98a6ab5
+                            (scr - 98a6ab5)
+                            
+                                </a>
+                            
+                        </span>
+                    
+                    <a class="mx-2" href="https://status.ietf.org" target="_blank">System Status</a>
+                    <span class="mx-2 text-danger">
+                        <i class="bi bi-bug"></i>
+                        Report a bug:
+                        <a class="text-reset" target="_blank" href="https://github.com/ietf-tools/datatracker/issues/new/choose">GitHub</a>
+                        
+                            <a class="text-reset" href="mailto:tools-help@ietf.org">Email</a>
+                        
+                    </span>
+                    
+                </div>
+            </footer>
+        
+        
+    <script src="https://static.ietf.org/dt/12.85.1-scr.98a6ab5/ietf/js/list.js"></script>
+
+        <script src="https://static.ietf.org/dt/12.85.1-scr.98a6ab5/ietf/js/select2.js"></script>
+        <script src="https://static.ietf.org/dt/12.85.1-scr.98a6ab5/ietf/js/navbar-doc-search.js"></script>
+      
+<script>
+  var _paq = window._paq || [];
+  
+  _paq.push(['disableCookies']);
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="//analytics.ietf.org/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', 7]);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.type='text/javascript'; g.async=true; g.defer=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<noscript><p><img src="//analytics.ietf.org/matomo.php?idsite=7" style="border:0;" alt="" /></p></noscript>
+
+    <script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6a45bb4dd813237',t:'MTc5NzMyNjI3Nw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6a45bb4dd813237',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
