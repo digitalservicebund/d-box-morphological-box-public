@@ -113,7 +113,7 @@ Pfade relativ zu `quellen/`.
 | Zeile | ZBP |
 |---|---|
 | I1 Betrieb und Governance | Bund (BMDS verantwortlich, ITZBund Betrieb, AKDB Entwicklung); FITKO für den Adapter. Ministerielle Zuständigkeit BMI vs. BMDS formal unklar (siehe 2.). |
-| I2 Datenhaltung und Versand | Zentral beim ITZBund in Deutschland (DSE § 3). Inhalte für den Betreiber lesbar **[Folgerung aus fehlender E2EE]**. |
+| I2 Datenhaltung und Versand | Zentral beim ITZBund in Deutschland (DSE § 3). Inhalte für den Betreiber lesbar (zwingender Rückschluss, `Nachweis-keine-E2EE.md`). |
 | I3 Betriebsmodell für Organisationen | Nicht anwendbar (nur natürliche Personen). |
 | I4 Funktionspostfächer und interne Bearbeitung | Nicht vorhanden. |
 | I5 Aufnahme in den Verbund | Behörden über das BundID-SSP (Admin-Registrierung mit ELSTER-Organisationszertifikat, Postfach-Zertifikat, Nutzungsbedingungen); reine ZBP-Anbindung ohne Login möglich (SID Folien 23–40). Adapter zusätzlich: FIT-Connect-Client-ID im SSP eintragen mit Begründung, warum kein NdB-Anschluss besteht; Destination-IDs für Stage/Prod vom BMDS-Anbindungsmanagement (FC-E, FC-T). Rollen: `fitko-fit-connect/fitko_zbp-adapter_prozessgrafik_*.pdf`. |

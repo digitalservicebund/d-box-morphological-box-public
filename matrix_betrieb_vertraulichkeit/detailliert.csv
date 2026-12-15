@@ -5,7 +5,7 @@
 • Aufwand: gering, Standardtechnik, schnellster Start und niedrigste Kosten
 • Hauptrisiko: Angriff, Fehler oder Innentäter beim Betreiber legen die Inhalte aller Nutzenden offen (Kumulationseffekt)
 • Einordnung: nicht empfohlen, Risiko bei sehr hohem Schutzbedarf zu groß
-• Beispiele: BundID, ELSTER, Dänemark [Indiz]","• Inhalt lesen: der Betreiber nur Chiffrat, jede Organisation ihre eigenen Vorgänge nach Entschlüsselung an ihrer Grenze
+• Beispiele: BundID, ELSTER, Dänemark","• Inhalt lesen: der Betreiber nur Chiffrat, jede Organisation ihre eigenen Vorgänge nach Entschlüsselung an ihrer Grenze
 • Metadaten: alle Kommunikationsbeziehungen bei einem Betreiber, mindestens bis zur empfangenden Organisation
 • Funktionsumfang: voll, über Systeme der Organisation
 • Aufwand: sehr hoch, Ende-zu-Ende-fähige Clients für Privatpersonen und Komponente mit Schlüsseln in jeder Organisation, aber nur ein Backend ohne Föderation

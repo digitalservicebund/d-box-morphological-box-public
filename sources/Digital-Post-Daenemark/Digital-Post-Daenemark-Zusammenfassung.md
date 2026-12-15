@@ -9,7 +9,7 @@ Stand: 2026-11-23. Grundlage ist `../Referenzen-Digital-Post-Daenemark.md`, erg�
 Wie in `../Referenzen-Digital-Post-Daenemark.md`:
 
 - Ohne Kennzeichnung: Stufe 3, in einer Primärquelle im Volltext belegt.
-- **[Indiz]**: Stufe 2, Sekundärquelle, Rückschluss aus einer Primärquelle oder Fehlanzeige nach gezielter Suche.
+- **[Indiz]**: Stufe 2, Sekundärquelle, nur plausibler Rückschluss aus einer Primärquelle (logisch zwingend: Stufe 3) oder Fehlanzeige nach gezielter Suche.
 - **[Annahme]**: Stufe 1, kein Beleg.
 
 ## Kürzel für Quellen
@@ -29,6 +29,7 @@ Pfade relativ zu `quellen/`. Z. = Zeile der Markdown-Kopie, S. = PDF-Seite. Kür
 | VIRK | `betreiber/virk_hjaelp_digital-post.md` | Hilfe für Unternehmen |
 | FP | `betreiber/dansk-blindesamfund_fuldmagt-fritagelse-digital-post_2021-11.pdf` | Vollmachtsvordruck, Sekundärquelle |
 | TI | `anbindung-technik/digst_digital-post_technical-integration_v1.51_2026-05.pdf` | Kernspezifikation für Absender-, Empfangssysteme und Clients |
+| WP (neu) | `anbindung-technik/digst_whitepaper-sikkerhed-digital-post_2022-03.pdf` | Whitepaper zur Sicherheit, März 2022 |
 | MEMO (neu) | `anbindung-technik/digst_memo-modelbeskrivelse_v1.2_2025-10.pdf` | MeMo-Datenmodell |
 | AS / KS / RET | `anbindung-technik/digst_digital-post_afsender-og-modtagersystemer.md`, `…_kontaktstruktur.md`, `…_rettighedsstyring.md` | Behördenanbindung |
 | ADM / RETV (neu) | `anbindung-technik/digst_vejledning-administrativ-adgang_2026-09.pdf`, `…_vejledning-rettighedsportalen_v2.0_2026-08.pdf` | Leitfäden Administrativ Adgang und Rettighedsportal |
@@ -95,7 +96,7 @@ Pfade relativ zu `quellen/`. Z. = Zeile der Markdown-Kopie, S. = PDF-Seite. Kür
 | Zeile | Digital Post |
 |---|---|
 | Ü1 Modus | asynchron (LBK § 7; TI). |
-| Ü2 Vertraulichkeit | Transport über mTLS (TI S. 21); Verschlüsselung als Sicherheitsmaßnahme genannt (BEK19 § 6, S. 3); borger.dk: Post „kann nie von anderen gelesen werden als dir und der Behörde“ (BD Z. 219). Gleichzeitig validiert die Plattform HTML, prüft Anhänge auf Viren (TI S. 193, 201) und stellt Inhalte über eine API allen Clients bereit (PF Z. 12); also keine Ende-zu-Ende-Verschlüsselung **[Indiz]**. |
+| Ü2 Vertraulichkeit | Transport über mTLS (TI S. 21); Verschlüsselung als Sicherheitsmaßnahme genannt (BEK19 § 6, S. 3); borger.dk: Post „kann nie von anderen gelesen werden als dir und der Behörde“ (BD Z. 219). Gleichzeitig validiert die Plattform Inhalte und scannt Nachrichten auf Viren (WP S. 6; TI S. 203, 256) und stellt Inhalte über eine API allen Clients bereit (PF Z. 12); also keine Ende-zu-Ende-Verschlüsselung (zwingender Rückschluss, `Nachweis-keine-E2EE.md`). |
 | Ü3 Echtheit | gesetzliche Absendervermutung (LBK § 10). |
 | Ü4 Ereignisse und Bestätigungen | Business Receipt je MeMo, sobald validiert und bereit zur Zustellung in Postfach oder Empfangssystem (TI S. 189); Ereignisprotokoll, u. a. erstes Öffnen einer forkyndelse (TI S. 136). |
 | Ü5 Interoperabilität mit Systemen außerhalb | keine **[Indiz]**: Fehlanzeige zu eDelivery, Peppol, SDG in allen lokalen Quellen. |
@@ -108,7 +109,7 @@ Pfade relativ zu `quellen/`. Z. = Zeile der Markdown-Kopie, S. = PDF-Seite. Kür
 | I1 Betrieb und Governance | Digitaliseringsstyrelsen mit Lieferanten (LBK § 2; LEV). |
 | I2 Datenhaltung und Versand | zentral, zentrales Archiv (PF Z. 12; `anbindung-technik/digst_tilslutningsaftale-bilag-04-…pdf` S. 6). |
 | I3 Betriebsmodell für Organisationen | eigene Absender- und Empfangssysteme, kein eigenes Postfach-Backend (AS). |
-| I4 Funktionspostfächer und interne Bearbeitung | Kontaktpunkte, Empfangssystem, Rettighedsportal (KS; RET; RETV); keine E2EE **[Indiz]** wie Ü2. |
+| I4 Funktionspostfächer und interne Bearbeitung | Kontaktpunkte, Empfangssystem, Rettighedsportal (KS; RET; RETV); keine E2EE, wie Ü2. |
 | I5 Aufnahme in den Verbund | private Clients nur nach Zulassung (LBK § 10 b; BEK331; TA). |
 
 ### Recht
@@ -122,13 +123,13 @@ Pfade relativ zu `quellen/`. Z. = Zeile der Markdown-Kopie, S. = PDF-Seite. Kür
 
 ## 6. Widersprüche und offene Punkte
 
-- **Verschlüsselung:** borger.dk verspricht, dass nur Person und Behörde die Post lesen können (BD Z. 219–223). Die TI beschreibt aber serverseitige Validierung und Virenprüfung der Inhalte und Bereitstellung über APIs an mehrere Clients. Das spricht gegen Ende-zu-Ende-Verschlüsselung; ein ausdrücklicher Beleg fehlt.
+- **Verschlüsselung:** borger.dk verspricht, dass nur Person und Behörde die Post lesen können (BD Z. 219–223). Die TI beschreibt aber serverseitige Validierung und Virenprüfung der Inhalte und Bereitstellung über APIs an mehrere Clients. Das Whitepaper zur Sicherheit bestätigt Inhaltsprüfung und Virenscan aller Nachrichten auf der Plattform (WP S. 6). Damit liegt dort Klartext vor, was Ende-zu-Ende-Verschlüsselung ausschließt. Ausdrücklich sagt der Betreiber das nicht. Wortlaut: `Nachweis-keine-E2EE.md`.
 - **Fjernprint:** FP und die frühere Tabelle beschreiben Papier aus demselben Versand. Nach BEK17 § 13 und BEK985 § 9 muss der Absender selbst für Papier sorgen, und Digital Post weist nicht obligatorische Post an Befreite ab (TI S. 256). Fjernprint ist primär nur für die Weiterleitung ungeöffneter Post an Unternehmen belegt (BEK985 § 8).
 - **Rechtsstand:** LBK 686/2021 ist laut retsinformation.dk gültig; die Vorbemerkung nennt Teile mit Inkrafttreten auf Anordnung des Finanzministers (LBK S. 1). Die Inkraftsetzung ist nicht separat nachgewiesen.
 
 ## 7. Lücken
 
-- Nicht gefunden: öffentliche Sicherheitsdokumentation zur Speicherung der Inhalte (at rest), Aussage zur grenzüberschreitenden Zustellung, Sagsbehandlingsvejledning zu Fjernprint.
+- Nicht gefunden: Angaben zu den Schlüsseln der Speicherverschlüsselung (WP S. 8 nennt nur „stærk kryptering“), Aussage zur grenzüberschreitenden Zustellung, Sagsbehandlingsvejledning zu Fjernprint.
 - Nicht abgerufen: weitere Anlagen der Tilslutningsaftale, MeMo-Nebendokumente, „Events In Event-log.xlsx“, Videos (media.videotool.dk gesperrt), Gesetzesmaterialien.
 - Alle Hauptquellen der Referenzen-Datei waren abrufbar.
 

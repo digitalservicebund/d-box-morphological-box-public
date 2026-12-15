@@ -42,7 +42,7 @@ Wir schließen sieben der neun Varianten aus:
 4. **Härtung.** Ein Server mit Klartext der gesamten Kommunikation wird zum sicherheitskritischen System und müsste entsprechend aufwendig gehärtet werden ([ZaPuK ADR-1100](../../sources/ZaPuK/quellen/zapuk-v1.1.1/Zielarchitektur/Architekturentscheidungen/ADR-1100-Bilaterale-Kommunikation-Festlegung-E2EE-Endpunkte.md)).
 5. **Nachrüsten nicht vorgesehen.** Die Pflichten sehen Ende-zu-Ende-Verschlüsselung von Beginn an vor, weil sie sich nicht nachrüsten lässt ([Pflichten](../pflichten.md), Abschnitt „Qualität und Architektur“). V1 würde diese Vorgabe verfehlen.
 6. **Erwartung der Nutzenden.** Privatpersonen erwarten, dass ihre Daten nur von der zuständigen Person gelesen werden können ([ZaPuK ADR-1100](../../sources/ZaPuK/quellen/zapuk-v1.1.1/Zielarchitektur/Architekturentscheidungen/ADR-1100-Bilaterale-Kommunikation-Festlegung-E2EE-Endpunkte.md)).
-7. **Vorbilder sind keine Begründung.** BundID, Unternehmenskonto im Postfach 2.0, ELSTER und GOV.UK Notify arbeiten mit V1, Dänemark und Norwegen vermutlich auch (jeweils nur Indiz). Das zeigt, dass V1 technisch einfach ist (Aufwand „gering“), nicht dass es für den Schutzbedarf der d-box genügt.
+7. **Vorbilder sind keine Begründung.** BundID, Unternehmenskonto im Postfach 2.0, ELSTER, GOV.UK Notify und Dänemark arbeiten mit V1, Norwegen vermutlich auch (nur Indiz). Das zeigt, dass V1 technisch einfach ist (Aufwand „gering“), nicht dass es für den Schutzbedarf der d-box genügt.
 
 **Der Ausschluss von V1 folgt diesen Empfehlungen und Vorgaben:**
 

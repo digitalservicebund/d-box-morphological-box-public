@@ -85,7 +85,7 @@ Pfade relativ zu `quellen/`. Z. = Zeile der Markdown-Kopie, S. = gedruckte Seite
 | Zeile | Norwegen |
 |---|---|
 | Ü1 Modus | Asynchroner digitaler Brief (DPK). |
-| Ü2 Vertraulichkeit | CMS-Verschlüsselung an das Zertifikat aus dem KRR, „kryptert frem til postkassen“ (SIK Z. 84; DPK Z. 65). Keine Ende-zu-Ende-Verschlüsselung bis zur Person **[Indiz]**: SA PDF-S. 30 (2015) erlaubt Zertifikate je Person, nennt aber, dass „begge postkasseleverandørene valgt å beskytte posten med eget virksomhetssertifikat“; aktueller Stand nicht belegt. Digipost: verschlüsselt „når de sendes og der de lagres“ (DP Sikkerhet Z. 32). |
+| Ü2 Vertraulichkeit | CMS-Verschlüsselung an das Zertifikat aus dem KRR, „kryptert frem til postkassen“ (SIK Z. 84; DPK Z. 65). Keine Ende-zu-Ende-Verschlüsselung bis zur Person **[Indiz]**: SA PDF-S. 30 (2015) erlaubt Zertifikate je Person, nennt aber, dass „begge postkasseleverandørene valgt å beskytte posten med eget virksomhetssertifikat“; aktueller Stand nicht belegt, daher kein zwingender Rückschluss (geprüft 2026-12-15, siehe `../Referenzen-Digital-Postkasse-Norwegen.md`, Evidenzstufen). Digipost: verschlüsselt „når de sendes og der de lagres“ (DP Sikkerhet Z. 32). |
 | Ü3 Echtheit | ASiC-E mit XAdES über das Unternehmenszertifikat der Behörde (SIK Z. 83). |
 | Ü4 Ereignisse | Lieferquittung, Benachrichtigungsfehler, Mottak, Rücksendung (NYI Z. 340); Öffnungsquittung nur auf Anforderung und mit Zustimmung (KV); Zugriffszeitpunkt (EFF § 8). |
 | Ü5 Interoperabilität | Peppol / CEF eDelivery, AS4 zwischen Zugangspunkten (NYI Z. 107, 175–179). |

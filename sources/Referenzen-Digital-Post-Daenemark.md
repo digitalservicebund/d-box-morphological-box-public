@@ -5,7 +5,7 @@ Nachweise für die Spalte `Dänemark` in `existing_solutions.csv` und die Dänem
 Evidenzstufen (Spalte `Stufe`):
 
 - **3 (Belegt / Primärquelle):** Gesetzestext oder Betreiberdokument, online im Volltext geprüft.
-- **2 (Sekundär / Indiz):** Herstelleraussage, Pressemitteilung, Sekundärquelle, veraltete Angabe oder Rückschluss aus einer Primärquelle; `Fehlanzeige` bei gezielter Suche zählt als Indiz für eine negative Aussage.
+- **2 (Sekundär / Indiz):** Herstelleraussage, Pressemitteilung, Sekundärquelle, veraltete Angabe oder nur plausibler Rückschluss aus einer Primärquelle (logisch zwingende Rückschlüsse mit Wortlaut und Herleitung: Stufe 3, siehe `AGENTS.md`); `Fehlanzeige` bei gezielter Suche zählt als Indiz für eine negative Aussage.
 - **1 (Annahme / Hypothese):** kein Beleg, nicht einmal ein Indiz; offen und zu prüfen.
 
 Bei gemischten Zeilen steht zuerst die Stufe des belegten Teils, danach die Stufe des Teils, der in der Aussage mit `[Indiz]` oder `[Annahme]` markiert ist.
@@ -30,6 +30,7 @@ Abgerufen am 2026-11-16 und 2026-11-17, ergänzt am 2026-11-23 (TI, VIRK, FP), n
 | HU | Digitaliseringsstyrelsen, Hjælpeunivers „Send bedre Digital Post“ (MeMo): <https://digst.dk/it-loesninger/digital-post/hjaelpeunivers-send-bedre-digital-post/>; lokal: `Digital-Post-Daenemark/quellen/anbindung-technik/digst_digital-post_hjaelpeunivers-send-bedre-digital-post.md` | 3 |
 | VT | frühere Version von `existing_solutions.csv` (Teamrecherche, keine Primärquelle) | 2 |
 | TI | Digitaliseringsstyrelsen, Digital Post – Technical Integration v1.51, exportiert am 04.05.2026 (Kap. 6.9.3, 10.2.3, 10.8, 12.4, 13.1, Fehlercodes): <https://www.digitaliser.dk/Media/639071721293694222/Digital%20Post%20-%20Technical%20Integration%20v1.51.pdf>; lokal: `Digital-Post-Daenemark/quellen/anbindung-technik/digst_digital-post_technical-integration_v1.51_2026-05.pdf` | 3 |
+| WP | Digitaliseringsstyrelsen, Whitepaper „Sikkerhed i Digital Post-løsningen“, März 2022 (Kap. 2, 3.1.1, 3.1.6), abgerufen am 2026-12-15: <https://digst.dk/media/26670/whitepaper-sikkerhed-i-digital-post-loesningen.pdf>; lokal: `Digital-Post-Daenemark/quellen/anbindung-technik/digst_whitepaper-sikkerhed-digital-post_2022-03.pdf` | 3 |
 | VIRK | Virk, Hjælp zu Digital Post für Unternehmen (MitID Erhverv, Rettighedsportal, Modtagersystem): <https://virk.dk/vejledning/virk-hjaelp/digital-post>; lokal: `Digital-Post-Daenemark/quellen/betreiber/virk_hjaelp_digital-post.md` | 3 |
 | FP | Dansk Blindesamfund, Vordruck Vollmacht zur Befreiung von Digital Post, erwähnt Fjernprint-Ordnungen (Sekundärquelle): <https://blind.dk/wp-content/uploads/2023/10/Fuldmagt-til-anmodning-om-fritagelse-fra-digital-post.pdf>; lokal: `Digital-Post-Daenemark/quellen/betreiber/dansk-blindesamfund_fuldmagt-fritagelse-digital-post_2021-11.pdf` | 2 |
 | BEK17 | Bekendtgørelse om forvaltning af Digital Post fra offentlige afsendere, BEK nr. 2017 af 29. oktober 2021 (§ 13): <https://www.retsinformation.dk/eli/lta/2021/2017>; lokal: `Digital-Post-Daenemark/quellen/recht-governance/BEK_2021-2017_forvaltning-digital-post.pdf` | 3 |
@@ -57,7 +58,7 @@ Abgerufen am 2026-11-16 und 2026-11-17, ergänzt am 2026-11-23 (TI, VIRK, FP), n
 | P8 | Freitext (HTML-Hauptdokument eines Entwurfs) und Dateianhänge über die Clients; je Anhang höchstens 10 MB, je Nachricht höchstens 70 MB | TI Kap. 6.9.3, 10.2.3 | 3 |
 | P9 | ein Postfach je CPR- oder CVR-Nummer, Zugang mit MitID über mehrere Clients; bei Tod gesperrt, Aufbewahrung 5 Jahre | OM; BD | 3 |
 | Ü1 | asynchroner digitaler Brief | OM; LBK § 7 | 3 |
-| Ü2 | verschlüsselte Übermittlung; Inhaltsdaten beim Lieferanten gespeichert und an private Clients vermittelt, daher keine Ende-zu-Ende-Verschlüsselung [Indiz] | BD; LBK §§ 10 b, 10 c | 3, keine E2EE: 2 |
+| Ü2 | verschlüsselte Übermittlung und Speicherung; Plattform prüft Inhalte und scannt sie auf Viren (Klartext auf der Plattform); Inhaltsdaten beim Lieferanten gespeichert und an private Clients vermittelt, daher keine Ende-zu-Ende-Verschlüsselung (Nachweis: `Digital-Post-Daenemark/Nachweis-keine-E2EE.md`) | WP S. 4, 6, 8; TI PDF-S. 203, 256; BD; LBK §§ 10 b, 10 c | 3 |
 | Ü3 | Nachricht gilt gesetzlich als vom angegebenen Absender stammend; Zugang mit MitID | LBK § 10 Nr. 2; BD | 3 |
 | Ü4 | Bereitstellung an Behörde; Digital Post sendet je MeMo eine Geschäftsquittung (Business Receipt) an das Absendersystem, sobald die Nachricht validiert und bereit zur Zustellung in Postfach oder Empfangssystem ist (`COMPLETED`); Ereignisse zur Nachricht im Ereignisprotokoll abrufbar, u. a. erstes Öffnen einer forkyndelse | TI Kap. 7.2, 10.8, 12.4.2 | 3 |
 | Ü4 | forenklet digital forkyndelse: Gericht wird beim Öffnen automatisch benachrichtigt; Aktivitätsprotokoll für Postfachinhaber:in | BD | 3 |
@@ -85,8 +86,8 @@ Einordnung der früheren `[unverifiziert]`-Stellen, Stand 2026-11-23. Stufe 1 un
 | `existing_solutions.csv`, P3 | Unternehmen über MitID Erhverv | 3 | VIRK, mit Rechteadministrator:in im Rettighedsportal | – |
 | `existing_solutions.csv`, P6 | Unternehmen empfangen Post in eigenen Systemen | 3 | Modtagersystem (VIRK; TI) | – |
 | `existing_solutions.csv`, P8 | Freitext und Dateianhänge | 3 | Entwurf mit HTML-Hauptdokument und Anhängen über die Clients (TI) | – |
-| `existing_solutions.csv`, Ü2 | keine Ende-zu-Ende-Verschlüsselung | 2 | früher als „abgeleitet“ vermerkt (Folgerung aus Speicherung beim Lieferanten und Vermittlung an private Clients); TI beschreibt Transport per mTLS sowie serverseitige HTML-Validierung und Virenprüfung, was Klartext auf der Plattform voraussetzt; borger.dk verspricht dagegen, dass nur Person und Behörde lesen können | Anfrage Digitaliseringsstyrelsen; Sicherheitsdokumentation prüfen |
-| `existing_solutions.csv`, I4 | keine Ende-zu-Ende-Verschlüsselung | 2 | wie Ü2 | wie Ü2 |
+| `existing_solutions.csv`, Ü2 | keine Ende-zu-Ende-Verschlüsselung | 3 (bis 2026-12-15: 2) | früher als „abgeleitet“ vermerkt (Folgerung aus Speicherung beim Lieferanten und Vermittlung an private Clients); WP (S. 6) und TI belegen Inhaltsprüfung und Virenscan auf der Plattform, was Klartext dort voraussetzt, also zwingender Rückschluss; ausdrückliche Aussage des Betreibers fehlt, Wortlaut in `Digital-Post-Daenemark/Nachweis-keine-E2EE.md`; borger.dk verspricht dagegen, dass nur Person und Behörde lesen können | – |
+| `existing_solutions.csv`, I4 | keine Ende-zu-Ende-Verschlüsselung | 3 | wie Ü2 | – |
 | `existing_solutions.csv`, Ü4 | Bereitstellung an Behörde | 3 | Geschäftsquittung wird erzeugt, wenn die Nachricht validiert und bereit zur Zustellung in Postfach oder Empfangssystem ist (TI Kap. 10.8, lokal PDF-S. 189); am 2026-11-23 im Volltext geprüft | – |
 | `existing_solutions.csv`, Ü6 | Virenprüfung und Format-Whitelist | 3 | Zelle war `?`, am 2026-11-23 aus TI (Kap. 10.8.5, 13.1, Fehlercodes) gefüllt | – |
 | `existing_solutions.csv`, Ü5 | keine Interoperabilität | 2 | Fehlanzeige in TI | Anfrage Digitaliseringsstyrelsen |
@@ -95,7 +96,7 @@ Einordnung der früheren `[unverifiziert]`-Stellen, Stand 2026-11-23. Stufe 1 un
 | `morph_box.csv`, P6 Ausprägung 3 | offene API (Dänemark für Unternehmen) | 3 | Modtagersystem für Unternehmen (VIRK; TI); Anschluss setzt Registrierung voraus | – |
 | `morph_box.csv`, P8 Ausprägung 1 | Freitext (Dänemark) | 3 | wie P8 oben | – |
 | `morph_box.csv`, P8 Ausprägung 2 | Dateien als Anhang (Dänemark) | 3 | wie P8 oben | – |
-| `morph_box.csv`, Ü2 Ausprägung 1 | keine Ende-zu-Ende-Verschlüsselung (Dänemark) | 2 | wie Ü2 oben | wie Ü2 oben |
+| `morph_box.csv`, Ü2 Ausprägung 1 | keine Ende-zu-Ende-Verschlüsselung (Dänemark) | 3 | wie Ü2 oben | – |
 | `morph_box.csv`, Ü4 Ausprägung 1 | Bereitstellung oder Zustellstatus an Behörde (Dänemark) | 3 | wie Ü4 oben | – |
 | `morph_box.csv`, Ü5 Ausprägung 1 | keine Interoperabilität (Dänemark) | 2 | wie Ü5 oben | wie Ü5 oben |
-| `morph_box.csv`, I4 Ausprägung 5 | keine Ende-zu-Ende-Verschlüsselung (Dänemark) | 2 | wie Ü2 oben | wie Ü2 oben |
+| `morph_box.csv`, I4 Ausprägung 5 | keine Ende-zu-Ende-Verschlüsselung (Dänemark) | 3 | wie Ü2 oben | – |

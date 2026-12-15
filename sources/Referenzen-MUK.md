@@ -5,7 +5,7 @@ Nachweise für die MUK-Einträge in `morph_box.csv` und die Spalte `Unternehmens
 Evidenzstufen (Spalte `Stufe`):
 
 - **3 (Belegt / Primärquelle):** Gesetzestext, Drucksache, Beschluss oder Betreiberdokument, in der lokalen Kopie im Volltext geprüft.
-- **2 (Sekundär / Indiz):** Herstelleraussage, Länderpräsentation, Pressemitteilung, veraltete Angabe oder Rückschluss aus einer Primärquelle; `Fehlanzeige` bei gezielter Suche zählt als Indiz für eine negative Aussage.
+- **2 (Sekundär / Indiz):** Herstelleraussage, Länderpräsentation, Pressemitteilung, veraltete Angabe oder nur plausibler Rückschluss aus einer Primärquelle (logisch zwingende Rückschlüsse mit Wortlaut und Herleitung: Stufe 3, siehe `AGENTS.md`); `Fehlanzeige` bei gezielter Suche zählt als Indiz für eine negative Aussage.
 - **1 (Annahme / Hypothese):** kein Beleg, nicht einmal ein Indiz; offen und zu prüfen.
 
 Bei gemischten Zeilen steht zuerst die Stufe des belegten Teils, danach die Stufe des Teils, der in der Aussage mit `[Indiz]` oder `[Annahme]` markiert ist. Ausführliche Einordnung: `MUK/MUK-Zusammenfassung.md`.
@@ -88,7 +88,7 @@ Belege für die Spalte `Unternehmenskonto heute (Deutschland)` in `existing_solu
 | P8 | Freitext, Antwort wird als PDF erzeugt, Anhänge PDF, CSV, TXT, PNG, JPG, XML; OZG-PLUS Upload bis 200 MB (FAQ: 600 MB je Anhang) | HL S. 5, 7; OZGPP-CFG; FAQ Z. 796 | 3 |
 | P9 | Postfach Bestandteil des Organisationskontos, Postfach 2.0 je Benutzerkonto; Löschung des Zertifikats löscht Postfach-Inhalte; Bescheide 4 Jahre, Mitteilungen 180 Tage; keine Inaktivitätslöschung [Indiz] | OZG § 2 Abs. 7; FAQ Z. 237; HL S. 10; Inaktivität: Fehlanzeige | 3, Inaktivität: 2 |
 | Ü1 | asynchron, Behörde liefert über ETR ein, Unternehmen holt ab; Statusabfrage bis 24 h, Durchlauf meist 5–10 min | IL S. 6, 9, 25, 40 | 3 |
-| Ü2 | Postfach 2.0: keine Ende-zu-Ende-Verschlüsselung, Inhalte beim Betreiber lesbar [Indiz]; ETR übernimmt die Transportverschlüsselung; Indiz: zentrale Virenprüfung aller Anhänge bei Annahme setzt Klartext beim Betreiber voraus | BPZ S. 4; HL S. 2; IL S. 9; E2EE: Fehlanzeige | 2 |
+| Ü2 | Postfach 2.0: keine Ende-zu-Ende-Verschlüsselung, Inhalte beim Betreiber lesbar; ETR übernimmt die Transportverschlüsselung; zentrale Virenprüfung aller Anhänge bei Annahme setzt Klartext beim Betreiber voraus (Nachweis: `MUK/Nachweis-keine-E2EE-Postfach-2.0.md`) | BPZ S. 4; HL S. 3; IL S. 9 | 3 |
 | Ü2 | OZG-PLUS: Ende-zu-Ende bis zum Mitglied des Funktionspostfachs, Proxy Re-Encryption, Schlüssel im Browser; Metadaten unverschlüsselt | OZGPP-IL PDF-S. 15, 39, 45; GOV-FPF; OZGPP-DS Z. 79 | 3 |
 | Ü2, I4 | Proxy Re-Encryption: kein etablierter Standard; IEEE 1363.3-2013 enthielt identitätsbasierte Verfahren mit Pairings, laut Wikipedia auch Proxy Re-Encryption, ist seit 2024-03-21 inaktiv; ETSI beschreibt das Verfahren nur in einem Technical Report; bei der IETF nur ein Individual Draft von 2016; BSI TR-02102-1 erwähnt es nicht; kein ISO/IEC- oder NIST-Standard gefunden. Governikus nennt es eine „Innovation“; Nutzdaten nach Standard (XML-Verschlüsselung mit ECIES), Umverschlüsselung in eigener Bibliothek `proxycrypt`, Verfahren nicht offengelegt | IEEE; ETSI Abschn. 5.2.7; CFRG; TR02102 Abschn. 2.3.4; PM23 Z. 31; OZGPP-IL PDF-S. 20, 39; ISO/IEC, NIST, Spezifikation von Governikus: Fehlanzeige | 3 |
 | Ü3 | Absender authentisiert sich mit Organisationszertifikat mit Postfachrechten; Absendername Freitext; Siegel oder Signatur [Indiz]; Indiz: Schriftformersatz durch die Behörde verlangt ein qualifiziertes Siegel, ob MUK es prüft oder anzeigt, ist offen | IL S. 10, 12, 19; OZG § 9a Abs. 5; Siegel im MUK: Fehlanzeige | 3, Siegel: 2 |
@@ -134,7 +134,7 @@ Einordnung der früheren `[unverifiziert]`-Stellen, Stand 2026-11-23. Stufe 1 un
 | `existing_solutions.csv`, P6 | Dokumentation für Unternehmen | 2 | Abholung über ERiC erwähnt (FAQ, AL25), Anleitung nicht gefunden | Anfrage BayLfSt; Interview Unternehmen |
 | `existing_solutions.csv`, P7 | kein Erstkontakt | 2 | Antwort nur nach Freischaltung dokumentiert, Erstkontakt nicht erwähnt | Testkonto |
 | `existing_solutions.csv`, P9 | keine Löschfrist bei Inaktivität | 2 | Fehlanzeige | Anfrage MUK-Team |
-| `existing_solutions.csv`, Ü2 | Inhalte im Postfach 2.0 beim Betreiber lesbar | 2 | keine E2EE dokumentiert; zentrale Virenprüfung setzt Klartext voraus | Anfrage BayLfSt |
+| `existing_solutions.csv`, Ü2 | Inhalte im Postfach 2.0 beim Betreiber lesbar | 3 (bis 2026-12-15: 2) | zwingender Rückschluss: zentrale Virenprüfung aller Anhänge setzt Klartext voraus, Wortlaut in `MUK/Nachweis-keine-E2EE-Postfach-2.0.md` | – |
 | `existing_solutions.csv`, Ü3 | Siegel oder Signatur der Behörde | 2 | Schriftformersatz verlangt qualifiziertes Siegel; Prüfung oder Anzeige im MUK offen | Anfrage MUK-Team; Interview Behörden |
 | `existing_solutions.csv`, I4 | interne Verteilung bei Behörden | 1 | Fehlanzeige; liegt außerhalb des MUK | Interview Behörden |
 | `existing_solutions.csv`, R4 | beide Postfächer sind anzubinden | 2 | nur Herstelleraussage (GOV-FPF), nicht im OZG oder in der VV | Anfrage StMD / Bremen |

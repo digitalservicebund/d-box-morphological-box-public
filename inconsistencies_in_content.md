@@ -50,7 +50,7 @@ Gesammelt bei der Einordnung der Evidenzstufen (Stand 2026-11-23). Nichts davon 
 - **Ü6 in `existing_solutions.csv`:** Die Zelle steht auf „?“, obwohl TI eine Virenprüfung der Anhänge (`memo.infected`, `scanState`) und Positivlisten für Dateiformate belegt. Vorschlag: „Virenprüfung der Anhänge; Dateiformate nach Positivliste je Dokumenttyp“.
 - **P5 / I2 („alle Clients zeigen dasselbe Postfach“):** Laut virk.dk ist Post, die ein Unternehmen über ein Modtagersystem abholt, danach nicht mehr in den Clients lesbar.
 - **Ü4:** Die Geschäftsquittung mit Status `COMPLETED` bestätigt nur die Validierung der Nachricht, nicht ausdrücklich die Bereitstellung im Postfach.
-- **Ü2 Ausprägung 1 in `morph_box.csv`** („alle Vergleichsländer, u. a. Dänemark“) beruht auf derselben Folgerung zur fehlenden Ende-zu-Ende-Verschlüsselung, ist aber unmarkiert.
+- **Ü2 Ausprägung 1 in `morph_box.csv`** („alle Vergleichsländer, u. a. Dänemark“): für Dänemark geklärt am 2026-12-15. Die fehlende Ende-zu-Ende-Verschlüsselung folgt zwingend aus einer Primärquelle (`sources/Digital-Post-Daenemark/Nachweis-keine-E2EE.md`), daher Stufe 3 ohne Marker.
 
 ## Norwegen
 

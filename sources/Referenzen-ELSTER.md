@@ -5,7 +5,7 @@ Nachweise für die Spalte `ELSTER-Postfach (Deutschland)` in `existing_solutions
 Evidenzstufen (Spalte `Stufe`):
 
 - **3 (Belegt / Primärquelle):** Gesetzestext, Drucksache, Verwaltungsvorschrift oder Betreiberdokument, in der lokalen Kopie oder (Webquellen ohne lokale Kopie) beim Abruf im Volltext geprüft.
-- **2 (Sekundär / Indiz):** Herstelleraussage, Länderpräsentation, Pressemitteilung, Beratungsblog, Abschrift eines Dritten, veraltete Angabe, nicht geöffnete Quelle oder Rückschluss aus einer Primärquelle; `Fehlanzeige` bei gezielter Suche zählt als Indiz für eine negative Aussage.
+- **2 (Sekundär / Indiz):** Herstelleraussage, Länderpräsentation, Pressemitteilung, Beratungsblog, Abschrift eines Dritten, veraltete Angabe, nicht geöffnete Quelle oder nur plausibler Rückschluss aus einer Primärquelle (logisch zwingende Rückschlüsse mit Wortlaut und Herleitung: Stufe 3, siehe `AGENTS.md`); `Fehlanzeige` bei gezielter Suche zählt als Indiz für eine negative Aussage.
 - **1 (Annahme / Hypothese):** kein Beleg, nicht einmal ein Indiz; offen und zu prüfen.
 
 Bei gemischten Zeilen steht zuerst die Stufe des belegten Teils, danach die Stufe des Teils, der in der Aussage mit `[Indiz]` oder `[Annahme]` markiert ist. Ausführliche Einordnung: `ELSTER/ELSTER-Zusammenfassung.md`.
@@ -81,7 +81,7 @@ Lokale Pfade relativ zu `sources/ELSTER/Dev Dokumentation/`.
 | P9 | Postfach Bestandteil des Mein-ELSTER-Kontos; Mein ELSTER kein Nutzerkonto im Sinne des OZG [Indiz]; Löschung nach 180 Tagen, Bescheide nach 4 Jahren | ZaPuK ADR-1110; EHB 9.2.5 (S. 286); SSb-B 5.5.6 | 3, kein OZG-Nutzerkonto: 2 |
 | Ü1 | asynchroner digitaler Brief: Bereitstellung, Abholung durch den Client, Bestätigung per `PostfachBestaetigung` | SSb-B 4.1; SSb-D 6.2.2, 6.3, 6.4.1 (S. 13–23) | 3 |
 | Ü2 | TLS und CMS-verschlüsselte Datenteile bis zur Clearingstelle | EDS 2.6, 2.7.1 (S. 11–12); EHB 5.3.13 (S. 134) | 3 |
-| Ü2 | Ablage in der BEST-DB standardmäßig mit WIESEL-Poolschlüssel des Betreibers, optional mit Zertifikat der Empfänger:in; Betreiber sieht Inhalte beim Eingang; keine Ende-zu-Ende-Verschlüsselung [Indiz] | SSb-B 5.3.2 (S. 14); EHB 5.4.11 (S. 148) | 3, keine E2EE: 2 |
+| Ü2 | Ablage in der BEST-DB standardmäßig mit WIESEL-Poolschlüssel des Betreibers, optional mit Zertifikat der Empfänger:in; Betreiber sieht Inhalte beim Eingang; keine Ende-zu-Ende-Verschlüsselung (Nachweis: `ELSTER/Nachweis-keine-E2EE.md`) | EDS 1.2 (S. 6); SSb-B Ablauf (S. 7), 5.3.2 (S. 14); EHB 5.4.11 (S. 148) | 3 |
 | Ü3 | Behörde über Organisationszertifikat und `send-Auth` authentifiziert; Siegel auf Bescheiden [Indiz] | EHB 9.15.6 (S. 427); Siegel: Fehlanzeige | 3, Siegel: 2 |
 | Ü3 | Rückkanal mit Signatur über das ELSTER-Zertifikat (`SigUser`) | EDS 2.4.1 (S. 10) | 3 |
 | Ü4 | Statusabfrage für Sender und Empfänger: Bereitstellung, E-Mail-Versand, Abruf, Löschung | SSb-D 6.6 (S. 25–26) | 3 |
@@ -94,7 +94,7 @@ Lokale Pfade relativ zu `sources/ELSTER/Dev Dokumentation/`.
 | I2 | zentral beim Betreiber in BEST-DB und Objektspeicher OTTER; Rechenzentren des BayLfSt [Indiz] (ELSTER dort nicht genannt) | SSb-B 4.1; EHB 9.3; RZ | 3, Rechenzentren: 2 |
 | I3 | Behörden binden Fachverfahren an die zentrale Schnittstelle an, kein eigenes Postfach-Backend | SSb-B 4.1; EHB 9.15.4 | 3 |
 | I4 | Adressierung an Finanzamt und Bearbeiter per Steuernummer; strukturierte Daten für vorgangsgesteuerte Weiterverarbeitung; interne Verteilung in den Finanzämtern [Indiz] | FA-CB; NDS-909; KONSENS-G § 12; interne Verteilung: Fehlanzeige | 3, interne Verteilung: 2 |
-| I4 | Unternehmen: mehrere Organisationszertifikate mit je eigenem Postfach, Funktionspostfächer; keine Ende-zu-Ende-Verschlüsselung [Indiz] | ZERT-LF; SSb-B 5.3.2; EHB 5.4.11 | 3, keine E2EE: 2 |
+| I4 | Unternehmen: mehrere Organisationszertifikate mit je eigenem Postfach, Funktionspostfächer; keine Ende-zu-Ende-Verschlüsselung | ZERT-LF; EDS 1.2; SSb-B 5.3.2; EHB 5.4.11 | 3 |
 | I5 | ein Betreiber; Behörden als Sender nur speziell berechtigt; Drittsoftware nur mit Lizenzvertrag und Hersteller-ID je Produkt, Sperrung bei Vertragsverstoß | LIZ § 1, § 9; EHB 6.5.3, 9.15.4 | 3 |
 | R1 | Behörde an Person: elektronischer Verwaltungsakt ersetzt die Schriftform bei Bereitstellung zum Abruf | AO-87a Abs. 4, 8; AO-122a Abs. 1 | 3 |
 | R1 | Person an Finanzamt: elektronisches Formular mit sicherem Identitätsnachweis ersetzt die Schriftform, ELSTER nicht namentlich genannt; Einspruch elektronisch zulässig | AO-87a Abs. 3, 6; AEAO Nr. 3.1, 3.2.1; AO-357 Abs. 1 | 3 |
@@ -132,7 +132,7 @@ Einordnung der früheren `[unverifiziert]`-, `[Web]`- und `?`-Stellen sowie der 
 | `existing_solutions.csv`, P4 | eigenes Postfach der Bevollmächtigten | 2 | nur eigene Kennung (`vnid`) als Verschlüsselungs- und Abholmerkmal und eigene Einwilligung belegt (SSb-B 7.7, EHB 9.16.1.3); eigenes Postfach ist Rückschluss | Anfrage BayLfSt; Interview Steuerberatung |
 | `existing_solutions.csv`, P6 | Einsatz in ERP-Software | 2 | ERiC-Doku und LIZ nennen allgemein Software von Herstellern, ERP nicht; MUK-FAQ nennt M2M-Abholung in Unternehmensinfrastrukturen | Anfrage BayLfSt; Interview Unternehmen / ERP-Hersteller |
 | `existing_solutions.csv`, P9 | Mein ELSTER ist kein Nutzerkonto im Sinne des OZG | 2 | nur ZaPuK ADR-1110 (Sekundärquelle für ELSTER), Fußnote verweist auf § 122a AO, nicht auf das OZG | Abgleich mit § 2 OZG; Anfrage BayLfSt |
-| `existing_solutions.csv`, Ü2 | keine Ende-zu-Ende-Verschlüsselung | 2 | Rückschluss: Ablage mit WIESEL-Poolschlüssel des Betreibers (SSb-B 5.3.2), Anhänge unverschlüsselt im Datensatz und auf den Servern der Finanzverwaltung geprüft (EHB 5.4.11) | Anfrage BayLfSt |
+| `existing_solutions.csv`, Ü2 | keine Ende-zu-Ende-Verschlüsselung | 3 (bis 2026-12-15: 2) | zwingender Rückschluss, Wortlaut in `ELSTER/Nachweis-keine-E2EE.md`: Clearingstelle entschlüsselt die Lieferung (EDS 1.2), Ablage mit WIESEL-Poolschlüssel des Betreibers (SSb-B 5.3.2), Anhänge unverschlüsselt im Datensatz und auf den Servern der Finanzverwaltung geprüft (EHB 5.4.11) | – |
 | `existing_solutions.csv`, Ü3 | kein Siegel auf Bescheiden dokumentiert | 2 | Fehlanzeige in ERiC-Doku und SSb-B | Bescheid-PDF prüfen; Anfrage BayLfSt |
 | `existing_solutions.csv`, Ü4 | keine Lesebestätigung | 2 | Fehlanzeige; Statusabfrage kennt nur Abruf durch den Client | Anfrage BayLfSt |
 | `existing_solutions.csv`, Ü5 | keine Interoperabilität | 2 | Fehlanzeige; nur Sonderweg `OZGPPNachricht` dokumentiert | Anfrage BayLfSt |
@@ -140,7 +140,7 @@ Einordnung der früheren `[unverifiziert]`-, `[Web]`- und `?`-Stellen sowie der 
 | `existing_solutions.csv`, I1 | Bayern als Auftrag nehmendes Land für ELSTER (früher `[Web]`) | 2 | Zuordnung nur aus PM-161 (Pressemitteilung) und NRW-2015 (Broschüre 2015), beide nicht geöffnet; KONSENS-G nennt ELSTER nicht | Quellen öffnen; KONSENS-Beschlüsse prüfen |
 | `existing_solutions.csv`, I2 | Rechenzentren des Bayerischen Landesamts für Steuern (früher `[Web]`) | 2 | RZ nennt ELSTER nicht; Rückschluss aus dem Betreiber | Anfrage BayLfSt |
 | `existing_solutions.csv`, I4 | Bearbeitung in den KONSENS-Fachverfahren der Finanzämter (früher `?`) | 2 | Rückschluss aus KONSENS-G § 12 und NDS-909 (strukturierte Daten für vorgangsgesteuerte Weiterverarbeitung); interne Verteilung Fehlanzeige | Interview Finanzverwaltung |
-| `existing_solutions.csv`, I4 | keine Ende-zu-Ende-Verschlüsselung | 2 | wie Ü2 | wie Ü2 |
+| `existing_solutions.csv`, I4 | keine Ende-zu-Ende-Verschlüsselung | 3 | wie Ü2 | – |
 | `existing_solutions.csv`, R3 | keine förmliche Zustellung dokumentiert | 2 | Fehlanzeige; Bekanntgabe nach § 122a AO belegt | Abgleich mit AO §§ 122, 122a; Anfrage BayLfSt |
 | `existing_solutions.csv`, R4 | keine Teilnahmepflicht und keine Anreize gefunden (früher `[Web]`) | 2 | Fehlanzeige; BAYVV Nr. 4.1.2 (lokal geprüft) beschreibt ein Angebot ohne Pflicht | Anfrage StMD / BayLfSt |
 | `existing_solutions.csv`, R4 | Wirtschaftsverbände fordern eine Anbindungsverpflichtung (früher `[Web]`) | 2 | nur aus HB-SV laut Zusammenfassung, Quelle nicht geöffnet | HB-SV öffnen |
