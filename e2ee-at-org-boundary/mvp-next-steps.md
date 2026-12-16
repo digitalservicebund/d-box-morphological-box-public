@@ -1,6 +1,6 @@
 # MVP für V2-B1: Was es braucht
 
-Diese Datei listet auf, was nötig wäre, um einen MVP der Empfehlung [V2-B1](rationale/empfehlung-v2-b1.md) (ein staatlicher Betreiber, E2EE bis Organisationsgrenze bzw. Endgerät) zu bauen. Der Schwerpunkt liegt auf dem Engineering-Team. Weitere Bedarfe stehen als Stichworte dahinter.
+Die d-box ist ein geplantes zentrales, bidirektionales Verwaltungspostfach für die deutsche öffentliche Verwaltung und Teil des Deutschland-Stacks. Diese Datei listet auf, was nötig wäre, um einen MVP der d-box nach der Empfehlung [V2-B1](rationale/empfehlung-v2-b1.md) (ein staatlicher Betreiber, E2EE bis Organisationsgrenze bzw. Endgerät) zu bauen. Der Schwerpunkt liegt auf dem Engineering-Team. Weitere Bedarfe stehen als Stichworte dahinter.
 
 > [!note]
 > Erster Entwurf, nicht abgestimmt.
@@ -35,7 +35,7 @@ Eine Abgrenzung der Komponenten für einen konkreten Fall steht beispielhaft in 
 
 - **Kryptografie:** knapp und für Schutzbedarf „sehr hoch“ nicht verhandelbar. Entscheidend ist, geprüfte Bibliotheken zu verwenden und sauber zu integrieren. Ein unabhängiges Krypto-Audit ist eingeplant.
 - **Fachverfahrenskenntnis:** selten. Muss das Team sich erarbeiten oder über eine feste Kooperation einbringen (Kooperationsaufwand).
-- **Betrieb mit 24/7-Anspruch:** Geo-Redundanz, gestufte Releases und SOC sind in der Empfehlung das Gegenmittel zum Blast Radius. Das Team leistet das nicht selbst, sondern vergibt es an einen externen, zertifizierten Betreiber. Skills werden dann für Übergabe, Abnahme und Steuerung des Betreibers gebraucht.
+- **Betrieb mit 24/7-Anspruch:** Geo-Redundanz, gestufte Releases und ein SOC (Security Operations Center) sind in der Empfehlung das Gegenmittel gegen den Ausfall einzelner Komponenten (reduziert den Blast Radius). Das Team leistet das nicht selbst, sondern vergibt es an einen externen, zertifizierten Betreiber. Skills werden dann für Übergabe, Abnahme und Steuerung des Betreibers gebraucht.
 
 ### Themenblöcke (Engineering)
 
@@ -64,6 +64,7 @@ Wir empfehlen, die Produktion einem **externen, zertifizierten Betreiber** zu ü
 - **Adressierung:** pseudonyme Adressen mit eigenem Verzeichnis oder externe Kennung.
 - **Metadaten:** welche bleiben im Klartext, welche Zugriffs- und Protokollierungsregeln gelten.
 - **Betreiber:** Auswahl des externen, zertifizierten Betreibers (Kriterien, z. B. ISO 27001 auf Basis IT-Grundschutz, Betrieb in der EU, Eignung für Schutzbedarf „sehr hoch“), Hosting und Cloud-Anteil, Verfahren der Vergabe.
+- **Echtheit des Absenders:** Woran erkennt die Organisation im MVP, dass eine Nachricht von der Behörde stammt? Mögliche Ansätze reichen von einer festen Liste bekannter Absender bis zu Identitätsnachweisen pro Nachricht über Nachweisstellen (siehe [Komponentenübersicht](components/Komponentenuebersicht.md)).
 - **Quittungen und Zeitstempel:** welche im MVP ausreichen. QERDS kann später folgen (siehe [Pflichten](pflichten.md), „Vertrauensdienste (eIDAS)“).
 - **Governance:** Rolle des BMDS als Auftraggeber und Verantwortlicher, Einbindung der Länder und Kommunen, Rolle von IT-Planungsrat und FITKO.
 - **Offene Schnittstellen und Standards:** Standardisierung selbst treiben oder an bestehende Standards (z. B. Deutschland-Stack, FIT-Connect) anschließen.
@@ -132,7 +133,7 @@ Jeder Schnitt geht quer durch mehrere [Themenblöcke](#themenblöcke-engineering
 - **S5 Mitarbeiterwechsel und Recovery:** neue Person liest ältere Nachrichten, Geräteverlust.
 - **S6 Pilot mit Echtdaten:** Betreiber, Audit, Pentest und Rechtsgrundlage stehen.
 
-Bewusste Abkürzungen, später zurückzubauen: feste Absender-Allowlist statt Nachweisstellen, minimale Quittung ohne qualifizierten Zeitstempel, keine Benachrichtigungen, einfache Anmeldung für Tests.
+Bewusste Abkürzungen, später zurückzubauen: minimale Quittung ohne qualifizierten Zeitstempel, keine Benachrichtigungen, einfache Anmeldung für Tests.
 
 ## Reihenfolge
 
