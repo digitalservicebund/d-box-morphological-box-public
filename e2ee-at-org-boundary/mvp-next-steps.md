@@ -3,7 +3,7 @@
 Diese Datei listet auf, was nötig wäre, um einen MVP der Empfehlung [V2-B1](rationale/empfehlung-v2-b1.md) (ein staatlicher Betreiber, E2EE bis Organisationsgrenze bzw. Endgerät) zu bauen. Der Schwerpunkt liegt auf dem Engineering-Team. Weitere Bedarfe stehen als Stichworte dahinter.
 
 > [!note]
-> Erster Entwurf, nicht abgestimmt. Alle Zahlen und Besetzungen sind Annahmen und zu bestätigen.
+> Erster Entwurf, nicht abgestimmt.
 
 ## Annahmen zum MVP-Scope
 
@@ -34,17 +34,17 @@ Eine Abgrenzung der Komponenten für einen konkreten Fall steht beispielhaft in 
 ### Engpässe bei den Skills
 
 - **Kryptografie:** knapp und für Schutzbedarf „sehr hoch“ nicht verhandelbar. Entscheidend ist, geprüfte Bibliotheken zu verwenden und sauber zu integrieren. Ein unabhängiges Krypto-Audit ist eingeplant.
-- **Fachverfahrenskenntnis:** selten. Muss das Team sich erarbeiten oder in eine feste Kooperation (Kooperations-Overhead).
+- **Fachverfahrenskenntnis:** selten. Muss das Team sich erarbeiten oder über eine feste Kooperation einbringen (Kooperationsaufwand).
 - **Betrieb mit 24/7-Anspruch:** Geo-Redundanz, gestufte Releases und SOC sind in der Empfehlung das Gegenmittel zum Blast Radius. Das Team leistet das nicht selbst, sondern vergibt es an einen externen, zertifizierten Betreiber. Skills werden dann für Übergabe, Abnahme und Steuerung des Betreibers gebraucht.
 
-### Arbeitspakete (Engineering), grob
+### Themenblöcke (Engineering)
 
-1. **Architektur und Grundlagen:** Entscheidungen zu Protokoll bzw. Basis für Nachrichtenaustausch und E2EE, Adressierung, Metadatenmodell und Schlüsselverwaltung. Föderation ist ausgeschlossen und wird auch nicht vorbereitet.
-2. **Postfach-Backend und Identität:** Postfächer, Nachrichten, Anhänge, minimale Quittungen, Löschfristen, Administrationsschnittstelle, Anmeldung der Organisation, technische Nutzer für Fachverfahren, Vertretungsberechtigung in Minimalform.
-3. **Client SDK und offene APIs:** SDK mit E2EE, das die Fachverfahren der Behörde und die Software-Produkte der Organisation direkt einbinden. Schlüsselverwaltung, Key Backup und Recovery, Mehrgeräte- und Mehrpersonen-Szenarien, Schlüsselverwaltung über mehrere Fachverfahren bzw. Produkte derselben Organisation hinweg. Versionierte Schnittstelle mit Dokumentation, Beispielcode, Sandbox und Konformitätstests für Dritte.
-4. **Web-App:** Lesen, Antworten, Einladen von Mitarbeitenden, Anzeige von Absender und Status, barrierefrei.
-5. **Auslieferung, Betreiberanbindung und Rückfall:** Umgebungen, CI/CD, signierte Builds, SBOM, Betriebs- und Notfallhandbuch, Übergabe und Abnahme mit dem Betreiber, Monitoring-Anbindung, Verhalten bei Ausfall, gelöschtem Postfach oder Rückfall auf Papier.
-6. **Sicherheitsnachweise:** Threat Model, Pentest, unabhängiges Krypto-Audit, Härtung, Schwachstellenmanagement.
+- **Architektur und Grundlagen:** Entscheidungen zu Protokoll bzw. technischer Basis für Nachrichtenaustausch und E2EE, Adressierung, Metadatenmodell und Schlüsselverwaltung. Föderation ist ausgeschlossen und wird auch nicht vorbereitet.
+- **Postfach-Backend und Identität:** Postfächer, Nachrichten, Anhänge, minimale Quittungen, Löschfristen, Administrationsschnittstelle, Anmeldung der Organisation, technische Nutzer für Fachverfahren, Vertretungsberechtigung in Minimalform.
+- **Client-SDK und offene APIs:** SDK mit E2EE, das die Fachverfahren der Behörde und die Software-Produkte der Organisation direkt einbinden. Umsetzung der Schlüsselverwaltung im SDK mit Key Backup und Recovery, Mehrgeräte- und Mehrpersonen-Szenarien sowie über mehrere Fachverfahren bzw. Produkte derselben Organisation hinweg. Versionierte Schnittstelle mit Dokumentation, Beispielcode, Sandbox und Konformitätstests für Dritte.
+- **Web-App:** Lesen, Antworten, Einladen von Mitarbeitenden, Anzeige von Absender und Status, barrierefrei.
+- **Auslieferung, Betreiberanbindung und Rückfall:** Umgebungen, CI/CD, signierte Builds, SBOM, Betriebs- und Notfallhandbuch, Übergabe und Abnahme mit dem Betreiber, Monitoring-Anbindung, Verhalten bei Ausfall, gelöschtem Postfach oder Rückfall auf Papier.
+- **Sicherheitsnachweise:** Threat Model, Pentest, unabhängiges Krypto-Audit, Härtung, Schwachstellenmanagement.
 
 ## Betrieb
 
@@ -115,13 +115,13 @@ Eigene Einschätzung, mit dem Team zu prüfen.
 - **Rechtsgrundlage und Datenschutz-Folgenabschätzung:** blockieren Echtdaten, nicht die Entwicklung. Früh klären.
 - **Technologiebasis und Verschlüsselungsverfahren:** blockiert SDK, Backend-Datenmodell, Audit und alle Integrationen. Zuerst entscheiden. SDK-Schnittstelle abstrakt halten.
 - **Schlüsselmodell der Organisation** (mehrere Produkte, Mehrpersonen-Zugriff, Key Backup): größtes technisches Risiko, blockiert SDK-API und Web-App-Abläufe. Früh im Spike klären.
-- **Sicherheitskonzept, Krypto-Audit, Pentest:** blockieren die Freigabe für Echtdaten. Audit-Termin früh buchen, der Audit braucht eingefrorenes Design.
+- **Sicherheitskonzept, Krypto-Audit, Pentest:** blockieren die Freigabe für Echtdaten. Audit-Termin früh buchen, das Audit braucht eingefrorenes Design.
 - **Anmeldung der Organisation (z. B. Org-Konto):** blockiert nur den Pilot. Bis dahin Testnutzer.
 - **Nicht blockierend:** Bürger:innen, QERDS, Benachrichtigungen, Föderation (Annahme).
 
 ## Vertikale Schnitte
 
-Jeder Schnitt geht durch SDK, Backend und Auslieferung und ist vorführbar. S0 bis S2 brauchen weder Pilotpartner noch Betreiber noch Rechtsklärung und sind in wenigen Wochen mit einem kleinen Kernteam machbar (Schätzung ohne Beleg).
+Jeder Schnitt geht quer durch mehrere [Themenblöcke](#themenblöcke-engineering) (insbesondere SDK, Backend und Auslieferung) und ist vorführbar. S0 bis S2 brauchen weder Pilotpartner noch Betreiber noch Rechtsklärung.
 
 - **S0 Walking Skeleton:** Referenz-Client sendet verschlüsselt an ein minimales Backend, ein zweiter Client entschlüsselt. Backend hält nur Chiffrat. Pipeline und Testumgebung stehen.
 - **S1 Zustellung:** Dokument von „Behörde“ an „Organisation“, Abruf, minimale Quittung, Anzeige in der Web-App.
