@@ -16,8 +16,8 @@ C4Context
         System_Ext(orgsw, "Organisationssoftware", "z. B. ERP, Flottenverwaltung<br><br>🔐 Nutzt das d-box Client SDK <br>zur Verschlüsselung.")
     }
 
-    Boundary(b_beh_a, " ", " ") {
-        Person(behoerde_a, "Sachbearbeiter:in, Behörde A", "auch Justiz")
+    Boundary(b_beh_a, "Behörde A", "Machtbereich") {
+        Person(behoerde_a, "Sachbearbeiter:in", "auch Justiz")
     }
 
     Boundary(b_beh_b, "Behörde B", "Machtbereich") {
@@ -32,7 +32,7 @@ C4Context
 
     System_Boundary(b_dbox, "d-box Service (Open Source, gehostet)") {
         System(webapp, "d-box Web-App", "vom Betreiber ausgeliefert, läuft im Browser<br><br>🔐 Nutzt das d-box Client SDK <br>zur Verschlüsselung.")
-        System(dbox, "d-box Backend", "API; vermittelt und speichert nur Chiffrat")
+        System(dbox, "d-box Backend", "API; vermittelt und speichert nur Chiffrat von strukturierten und unstrukturierten Daten")
     }
 
     Boundary(b_leer_1, " ", " ") {
@@ -44,7 +44,7 @@ C4Context
     }
 
     Boundary(b_ext_2, " ", " ") {
-        System_Ext(dienste, "Externe Dienste", "Zeitstempel, Push, E-Mail")
+        System_Ext(dienste, "Externe Dienste", "z. B. Push, E-Mail")
     }
 
     Boundary(b_ext_3, " ", " ") {
@@ -75,7 +75,6 @@ C4Context
 
     %% unsichtbare Rahmen nur für die Anordnung
     UpdateElementStyle(b_privat, $borderColor="transparent", $fontColor="transparent")
-    UpdateElementStyle(b_beh_a, $borderColor="transparent", $fontColor="transparent")
     UpdateElementStyle(b_ext_1, $borderColor="transparent", $fontColor="transparent")
     UpdateElementStyle(b_ext_2, $borderColor="transparent", $fontColor="transparent")
     UpdateElementStyle(b_ext_3, $borderColor="transparent", $fontColor="transparent")
@@ -135,8 +134,8 @@ C4Context
         System_Ext(orgsw, "Organisationssoftware", "z. B. ERP, Flottenverwaltung<br><br>🔐 Nutzt das d-box Client SDK <br>zur Verschlüsselung.")
     }
 
-    Boundary(b_beh_a, " ", " ") {
-        Person(behoerde_a, "Sachbearbeiter:in, Behörde A", "auch Justiz")
+    Boundary(b_beh_a, "Behörde A", "Machtbereich") {
+        Person(behoerde_a, "Sachbearbeiter:in", "auch Justiz")
     }
 
     Boundary(b_beh_b, "Behörde B", "Machtbereich") {
@@ -147,13 +146,13 @@ C4Context
     Boundary(b_beh_c, "Behörde C", "Machtbereich") {
         Person(behoerde_c, "Sachbearbeiter:in", "auch Justiz")
         System_Ext(fach_c, "Fachverfahren", "🔐 Nutzt das d-box Client SDK <br>zur Verschlüsselung.")
-        System(dbox_c, "d-box Backend", "eigener Betrieb; API; vermittelt und speichert nur Chiffrat")
+        System(dbox_c, "d-box Backend", "eigener Betrieb; API; vermittelt und speichert nur Chiffrat von strukturierten und unstrukturierten Daten")
     }
 
     Boundary(b_beh_d, "Behörde D", "Machtbereich") {
         Person(behoerde_d, "Sachbearbeiter:in", "auch Justiz")
         System_Ext(fach_d, "Fachverfahren", "🔐 Nutzt das d-box Client SDK <br>zur Verschlüsselung.")
-        System(dbox_d, "d-box Backend", "eigener Betrieb; API; vermittelt und speichert nur Chiffrat")
+        System(dbox_d, "d-box Backend", "eigener Betrieb; API; vermittelt und speichert nur Chiffrat von strukturierten und unstrukturierten Daten")
     }
 
     Boundary(b_privat, " ", " ") {
@@ -163,7 +162,7 @@ C4Context
 
     System_Boundary(b_dbox_std, "d-box Gemeinschaftsinstanz (Open Source, gehostet)") {
         System(webapp, "d-box Web-App", "vom Betreiber ausgeliefert, läuft im Browser<br><br>🔐 Nutzt das d-box Client SDK <br>zur Verschlüsselung.")
-        System(dbox_std, "d-box Backend", "API; vermittelt und speichert nur Chiffrat")
+        System(dbox_std, "d-box Backend", "API; vermittelt und speichert nur Chiffrat von strukturierten und unstrukturierten Daten")
     }
 
     Boundary(b_leer_1, " ", " ") {
@@ -187,7 +186,7 @@ C4Context
     }
 
     Boundary(b_ext_2, " ", " ") {
-        System_Ext(dienste, "Externe Dienste", "Zeitstempel, Push, E-Mail")
+        System_Ext(dienste, "Externe Dienste", "z. B. Push, E-Mail")
     }
 
     Boundary(b_ext_3, " ", " ") {
@@ -235,7 +234,6 @@ C4Context
 
     %% unsichtbare Rahmen nur für die Anordnung
     UpdateElementStyle(b_privat, $borderColor="transparent", $fontColor="transparent")
-    UpdateElementStyle(b_beh_a, $borderColor="transparent", $fontColor="transparent")
     UpdateElementStyle(b_leer_1, $borderColor="transparent", $fontColor="transparent")
     UpdateElementStyle(leer_1, $bgColor="transparent", $borderColor="transparent", $fontColor="transparent")
     UpdateElementStyle(b_leer_2, $borderColor="transparent", $fontColor="transparent")
@@ -278,3 +276,4 @@ Aus Gründen der Übersichtlichkeit – oder weil ihre Rolle noch nicht geklärt
 - Konverter und Ende-zu-Ende-Verschlüsselung: Die d-box-Backends haben nur Chiffrat. Ein Konverter zu Fremd- und Altsystemen (z. B. EGVP, ZBP) braucht aber Klartext, um Nachrichten in deren Format und Verschlüsselung zu übertragen. Offen ist, wo der Konverter läuft, wer ihn betreibt und ob er damit selbst zum Endpunkt der Ende-zu-Ende-Verschlüsselung wird (Umverschlüsselung).
 - Adressierung: noch nicht entschieden. Mit pseudonymer Adresse je Bereich und föderiertem Adressregister (ZaPuK ADR-1105, ADR-1111) liegen Adressregister und Zuordnungsdienst innerhalb der d-box. Mit einem zentralen Verzeichnis mit Kennung, z. B. dem Melderegister, käme ein externes System hinzu.
 - FIT-Connect: Online-Dienste können Anträge über FIT-Connect an Fachverfahren übermitteln, Bescheid und weitere Kommunikation laufen über die d-box (Rückkanal ins Postfach). Die d-box baut möglicherweise auf FIT-Connect-SDK und -SSP auf. Offen ist, wie ein über FIT-Connect eingegangener Antrag mit der Kommunikation in der d-box verknüpft wird, ob und wie sich ein Rückkanal von FIT-Connect davon abgrenzt und ob FIT-Connect als Nachbarsystem der Fachverfahren eingezeichnet werden soll. Offen ist auch, ob sich FIT-Connect und die d-box langfristig Transportinfrastruktur teilen.
+- Self-Service-Portal: Behörden und Organisationen brauchen ein Self-Service-Portal (SSP), z. B. für die Erzeugung und Verwaltung von Schlüsseln und die Verwaltung von Nutzer:innen und Berechtigungen. Offen ist, ob es Teil der d-box ist oder ein externes System, wie es mit den ID-Providern zusammenspielt (Anmeldung, Zuordnung von Nutzer:innen zu Organisationen) und wie es sich zum SSP von FIT-Connect verhält (Nachnutzung, Integration oder Abgrenzung).
