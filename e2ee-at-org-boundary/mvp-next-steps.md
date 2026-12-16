@@ -127,7 +127,7 @@ Jeder Schnitt geht quer durch mehrere [Themenblöcke](#themenblöcke-engineering
 - **S0 Walking Skeleton:** Referenz-Client sendet verschlüsselt an ein minimales Backend, ein zweiter Client entschlüsselt. Backend hält nur Chiffrat. Pipeline und Testumgebung stehen.
 - **S0b Schlüsselmodell-Spike:** Wegwerf-Prototyp, läuft parallel zu S0 bis S2. Zwei Produkte und mehrere Personen einer Organisation, Key Backup und Recovery. Klärt das Schlüsselmodell früh, der Code geht nicht in das Produkt.
 - **S1 Zustellung:** Dokument von „Behörde“ an „Organisation“, Abruf, minimale Quittung, Anzeige in der Web-App.
-- **S2 Antwort:** Organisation antwortet im selben Kanal.
+- **S2 Antwort:** Organisation antwortet im selben Raum/Kanal.
 - **S3 Fachverfahren per SDK:** Testverfahren bindet das SDK direkt ein. Sandbox und Beispielcode für Dritte.
 - **S4 Zwei Produkte, eine Organisation:** bestätigt das Schlüsselmodell aus S0b im echten SDK.
 - **S5 Mitarbeiterwechsel und Recovery:** neue Person liest ältere Nachrichten, Geräteverlust.
