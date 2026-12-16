@@ -12,7 +12,7 @@ Die Diagramme werden als [Mermaid](https://mermaid.js.org/syntax/c4.html) in Mar
 Weitere Dateien:
 
 - [Komponentenuebersicht.md](Komponentenuebersicht.md): Komponenten der Zielarchitektur mit ADRs und wiederverwendbaren Lösungen
-- [mvp-kfz-steuer.md](mvp-kfz-steuer.md): MVP-Scope für den Anwendungsfall Kfz-Steuerbescheid
+- [mvp-kfz-steuer.md](mvp-kfz-steuer.md): MVP-Scope für den Anwendungsfall Kfz-Steuerbescheid (verworfen)
 
 Mermaid ist textbasiert, versionierbar und wird von GitHub, GitLab, VS Code und Miro (Mermaid-Import) direkt dargestellt. Die C4-Syntax von Mermaid ist als experimentell gekennzeichnet; das Layout lässt sich nur begrenzt steuern (`UpdateLayoutConfig`, Reihenfolge der Elemente). Zum Ausprobieren eignet sich der Mermaid Live Editor <https://mermaid.live>.
 

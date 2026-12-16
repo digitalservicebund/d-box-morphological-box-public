@@ -14,8 +14,6 @@ Die d-box ist ein geplantes zentrales, bidirektionales Verwaltungspostfach für 
 - **Richtung:** Behörde an Organisation und Antworten im selben Raum/Kanal. Erstkontakt durch die Organisation und förmliche Zustellung (QERDS) können später folgen.
 - **Der Betreiber sieht nur Chiffrat.** Metadaten bleiben sichtbar und sind streng zu schützen (siehe [Empfehlung](rationale/empfehlung-v2-b1.md#anforderungen-v2-b1)).
 
-Eine Abgrenzung der Komponenten für einen konkreten Fall steht beispielhaft in [components/mvp-kfz-steuer.md](components/mvp-kfz-steuer.md). Sie ist hier nicht Maßstab.
-
 ## Engineering-Team
 
 ### Benötigte Skills
