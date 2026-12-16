@@ -7,11 +7,11 @@ Diese Datei listet auf, was nötig wäre, um einen MVP der Empfehlung [V2-B1](ra
 
 ## Annahmen zum MVP-Scope
 
-- **Ein Betreiber, ein Backend** für alle Beteiligten. Föderation ist ausgeschlossen (V2-B2 wird nicht verfolgt), ebenso dezentrale Backends. **Betrieb durch einen externen, zertifizierten Betreiber** (Empfehlung, siehe [Betrieb](#betrieb)). Das Entwicklungsteam betreibt die Produktion nicht selbst.
+- **Ein Betreiber, ein Backend** für alle Beteiligten. **Betrieb durch einen externen, zertifizierten Betreiber** (Empfehlung, siehe [Betrieb](#betrieb)). Das Entwicklungsteam betreibt die Produktion nicht selbst.
 - **Absenderseite:** eine Behörde einer Kommune mit **mehreren Fachverfahren**, die über das SDK an die d-box angebunden werden. Die Fachverfahren bleiben abstrakt, es gibt kein bestimmtes Verfahren als Vorbild.
 - **Empfängerseite:** eine Organisation, die **mehrere Software-Produkte** nutzt, um mit den Ämtern zu kommunizieren. Sie bindet diese direkt über das SDK an die d-box an. Die Organisationsgrenze liegt bei beiden Seiten am jeweiligen Software-Produkt, das das SDK einbindet. Intern verteilt die Organisation mit eigener Software.
 - **Bürger:innen** sind im MVP nicht im Scope (Annahme, abzustimmen). Damit entfallen zunächst Endgerät-E2EE für Privatpersonen, BundID-Anbindung und Zuordnung von Personen.
-- **Richtung:** Behörde an Organisation und Antworten im selben Raum/Kanal. Erstkontakt durch die Organisation und förmliche Zustellung (QERDS) folgen später.
+- **Richtung:** Behörde an Organisation und Antworten im selben Raum/Kanal. Erstkontakt durch die Organisation und förmliche Zustellung (QERDS) können später folgen.
 - **Der Betreiber sieht nur Chiffrat.** Metadaten bleiben sichtbar und sind streng zu schützen (siehe [Empfehlung](rationale/empfehlung-v2-b1.md#anforderungen-v2-b1)).
 
 Eine Abgrenzung der Komponenten für einen konkreten Fall steht beispielhaft in [components/mvp-kfz-steuer.md](components/mvp-kfz-steuer.md). Sie ist hier nicht Maßstab.
@@ -39,8 +39,7 @@ Eine Abgrenzung der Komponenten für einen konkreten Fall steht beispielhaft in 
 
 ### Themenblöcke (Engineering)
 
-- **Architektur und Grundlagen:** Entscheidungen zu Protokoll bzw. technischer Basis für Nachrichtenaustausch und E2EE, Adressierung, Metadatenmodell und Schlüsselverwaltung. Föderation ist ausgeschlossen und wird auch nicht vorbereitet.
-- **Postfach-Backend und Identität:** Postfächer, Nachrichten, Anhänge, minimale Quittungen, Löschfristen, Administrationsschnittstelle, Anmeldung der Organisation, technische Nutzer für Fachverfahren, Vertretungsberechtigung in Minimalform.
+- **Architektur und Grundlagen:** Entscheidungen zu Protokoll bzw. technischer Basis für Nachrichtenaustausch und E2EE, Adressierung, Metadatenmodell und Schlüsselverwaltung.- **Postfach-Backend und Identität:** Postfächer, Nachrichten, Anhänge, minimale Quittungen, Löschfristen, Administrationsschnittstelle, Anmeldung der Organisation, technische Nutzer für Fachverfahren, Vertretungsberechtigung in Minimalform.
 - **Client-SDK und offene APIs:** SDK mit E2EE, das die Fachverfahren der Behörde und die Software-Produkte der Organisation direkt einbinden. Umsetzung der Schlüsselverwaltung im SDK mit Key Backup und Recovery, Mehrgeräte- und Mehrpersonen-Szenarien sowie über mehrere Fachverfahren bzw. Produkte derselben Organisation hinweg. Versionierte Schnittstelle mit Dokumentation, Beispielcode, Sandbox und Konformitätstests für Dritte.
 - **Web-App:** Lesen, Antworten, Einladen von Mitarbeitenden, Anzeige von Absender und Status, barrierefrei.
 - **Auslieferung, Betreiberanbindung und Rückfall:** Umgebungen, CI/CD, signierte Builds, SBOM, Betriebs- und Notfallhandbuch, Übergabe und Abnahme mit dem Betreiber, Monitoring-Anbindung, Verhalten bei Ausfall, gelöschtem Postfach oder Rückfall auf Papier.
@@ -65,7 +64,7 @@ Wir empfehlen, die Produktion einem **externen, zertifizierten Betreiber** zu ü
 - **Adressierung:** pseudonyme Adressen mit eigenem Verzeichnis oder externe Kennung.
 - **Metadaten:** welche bleiben im Klartext, welche Zugriffs- und Protokollierungsregeln gelten.
 - **Betreiber:** Auswahl des externen, zertifizierten Betreibers (Kriterien, z. B. ISO 27001 auf Basis IT-Grundschutz, Betrieb in der EU, Eignung für Schutzbedarf „sehr hoch“), Hosting und Cloud-Anteil, Verfahren der Vergabe.
-- **QERDS ja oder nein** (siehe [Pflichten](pflichten.md), „Vertrauensdienste (eIDAS)“) und welche Quittungen und Zeitstempel im MVP ausreichen.
+- **Quittungen und Zeitstempel:** welche im MVP ausreichen. QERDS kann später folgen (siehe [Pflichten](pflichten.md), „Vertrauensdienste (eIDAS)“).
 - **Governance:** Rolle des BMDS als Auftraggeber und Verantwortlicher, Einbindung der Länder und Kommunen, Rolle von IT-Planungsrat und FITKO.
 - **Offene Schnittstellen und Standards:** Standardisierung selbst treiben oder an bestehende Standards (z. B. Deutschland-Stack, FIT-Connect) anschließen.
 - **Wie wird der Opt-in der Organisation abgebildet** (Einwilligung, Widerruf) und wer hält den Nachweis?
@@ -117,7 +116,7 @@ Eigene Einschätzung, mit dem Team zu prüfen.
 - **Schlüsselmodell der Organisation** (mehrere Produkte, Mehrpersonen-Zugriff, Key Backup): größtes technisches Risiko, blockiert SDK-API und Web-App-Abläufe. Früh im Spike (S0b) klären.
 - **Sicherheitskonzept, Krypto-Audit, Pentest:** blockieren die Freigabe für Echtdaten. Audit-Termin früh buchen, das Audit braucht eingefrorenes Design.
 - **Anmeldung der Organisation (z. B. Org-Konto):** blockiert nur den Pilot. Bis dahin Testnutzer.
-- **Nicht blockierend:** Bürger:innen, QERDS, Benachrichtigungen, Föderation (Annahme).
+- **Nicht blockierend:** QERDS (kann später folgen), Bürger:innen und Benachrichtigungen (Annahme).
 
 ## Vertikale Schnitte
 
