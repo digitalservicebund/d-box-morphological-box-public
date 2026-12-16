@@ -7,7 +7,7 @@ Die d-box ist ein geplantes zentrales, bidirektionales Verwaltungspostfach für 
 
 ## Annahmen zum MVP-Scope
 
-- **Ein Betreiber, ein Backend** für alle Beteiligten. **Betrieb durch einen externen, zertifizierten Betreiber** (Empfehlung, siehe [Betrieb](#betrieb)). Das Entwicklungsteam betreibt die Produktion nicht selbst.
+- **Ein Betreiber, ein Backend** für alle Beteiligten. **Betrieb durch einen externen, zertifizierten Betreiber** (Empfehlung, siehe [Betrieb](#betrieb)). Das Engineering-Team betreibt das Produkt nicht selbst.
 - **Absenderseite:** eine Behörde einer Kommune mit **mehreren Fachverfahren**, die über das SDK an die d-box angebunden werden. Die Fachverfahren bleiben abstrakt, es gibt kein bestimmtes Verfahren als Vorbild.
 - **Empfängerseite:** eine Organisation, die **mehrere Software-Produkte** nutzt, um mit den Ämtern zu kommunizieren. Sie bindet diese direkt über das SDK an die d-box an. Die Organisationsgrenze liegt bei beiden Seiten am jeweiligen Software-Produkt, das das SDK einbindet. Intern verteilt die Organisation mit eigener Software.
 - **Bürger:innen** sind im MVP nicht im Scope (Annahme, abzustimmen). Damit entfallen zunächst Endgerät-E2EE für Privatpersonen, BundID-Anbindung und Zuordnung von Personen.
@@ -34,8 +34,8 @@ Eine Abgrenzung der Komponenten für einen konkreten Fall steht beispielhaft in 
 ### Engpässe bei den Skills
 
 - **Kryptografie:** knapp und für Schutzbedarf „sehr hoch“ nicht verhandelbar. Entscheidend ist, geprüfte Bibliotheken zu verwenden und sauber zu integrieren. Ein unabhängiges Krypto-Audit ist eingeplant.
-- **Fachverfahrenskenntnis:** selten. Muss das Team sich erarbeiten oder über eine feste Kooperation einbringen (Kooperationsaufwand).
-- **Betrieb mit 24/7-Anspruch:** Geo-Redundanz, gestufte Releases und ein SOC (Security Operations Center) sind in der Empfehlung das Gegenmittel gegen den Ausfall einzelner Komponenten (reduziert den Blast Radius). Das Team leistet das nicht selbst, sondern vergibt es an einen externen, zertifizierten Betreiber. Skills werden dann für Übergabe, Abnahme und Steuerung des Betreibers gebraucht.
+- **Fachverfahrenskenntnis:** selten. Muss das Engineering-Team sich erarbeiten oder über eine feste Kooperation einbringen (Kooperationsaufwand).
+- **Betrieb mit 24/7-Anspruch:** Geo-Redundanz, gestufte Releases und ein SOC (Security Operations Center) sind in der Empfehlung das Gegenmittel gegen den Ausfall einzelner Komponenten (reduziert den Blast Radius). Das Engineering-Team leistet das nicht selbst, sondern vergibt es an einen externen, zertifizierten Betreiber. Skills werden dann für Übergabe, Abnahme und Steuerung des Betreibers gebraucht.
 
 ### Themenblöcke (Engineering)
 
@@ -47,11 +47,11 @@ Eine Abgrenzung der Komponenten für einen konkreten Fall steht beispielhaft in 
 
 ## Betrieb
 
-Wir empfehlen, die Produktion einem **externen, zertifizierten Betreiber** zu übertragen und nicht im Entwicklungsteam aufzubauen. Das passt zu V2-B1 (ein Betreiber) und zu den Betriebsanforderungen der Empfehlung (Geo-Redundanz, gestufte Releases, 24/7-SOC).
+Wir empfehlen, den Produktivbetrieb einem **externen, zertifizierten Betreiber** zu übertragen und nicht im Engineering-Team aufzubauen. Das passt zu V2-B1 (ein Betreiber) und zu den Betriebsanforderungen der Empfehlung (Geo-Redundanz, gestufte Releases, 24/7-SOC).
 
 - **Anforderungen an den Betreiber (Entwurf):** Zertifizierung (z. B. ISO 27001 auf Basis IT-Grundschutz), Betrieb in der EU, Eignung für Schutzbedarf „sehr hoch“, SOC, Vorfallmeldung (NIS2/BSIG), Mitwirkung beim Sicherheitskonzept, Verpflichtung auf Steuer-, Sozial- und Privatgeheimnis, Exit- und Übergabeklauseln.
-- **Aufgabenteilung:** Das Team liefert betreibbare Software, Betriebs- und Notfallhandbuch. Der Betreiber betreibt, überwacht und härtet die Plattform und liefert Betriebsnachweise. Wer den Support leistet, ist zu klären (siehe unten).
-- **Zu klären:** Vergabeweg, Verträge und Service-Level, Aufteilung von Support (Stufe 1 und 2) und Service-Desk für Behörden und Organisationen (z. B. bei Schlüsselverlust) zwischen Betreiber, Auftraggeber und Team, Lock-in-Risiko (offene Protokolle, Open Source, dokumentierte Auslieferung), Umgang mit Metadaten beim Betreiber (Zugriff und Protokollierung).
+- **Aufgabenteilung:** Das Engineering-Team liefert betreibbare Software, Betriebs- und Notfallhandbuch. Der Betreiber betreibt, überwacht und härtet die Plattform und liefert Betriebsnachweise. Wer den Support leistet, ist zu klären (siehe unten).
+- **Zu klären:** Vergabeweg, Verträge und Service-Level, Aufteilung von Support (Stufe 1 und 2) und Service-Desk für Behörden und Organisationen (z. B. bei Schlüsselverlust) zwischen Betreiber, Auftraggeber und Engineering-Team, Lock-in-Risiko (offene Protokolle, Open Source, dokumentierte Auslieferung), Umgang mit Metadaten beim Betreiber (Zugriff und Protokollierung).
 
 ## Weitere Bedarfe
 
@@ -85,7 +85,7 @@ Wir empfehlen, die Produktion einem **externen, zertifizierten Betreiber** zu ü
 ### Fachverfahren, Software-Anbieter und Pilotpartner
 
 - **Fachverfahrenshersteller der Behörde:** Bereitschaft und Kapazität, das SDK direkt einzubinden. Release-Zyklen, Vertragslage, Kosten für Anpassung.
-- **Schlüssel und Identität bei mehreren Fachverfahren:** Jedes Fachverfahren bzw. Software-Produkt bindet das SDK selbst ein. Wie werden Schlüssel und Identität der Organisation über mehrere Produkte hinweg verwaltet und getrennt, z. B. nach Berechtigung und Aktenzeichen? Wer pflegt die Konfiguration bei der Behörde (Behörde, kommunaler IT-Dienstleister, d-box-Team)?
+- **Schlüssel und Identität bei mehreren Fachverfahren:** Jedes Fachverfahren bzw. Software-Produkt bindet das SDK selbst ein. Wie werden Schlüssel und Identität der Organisation über mehrere Produkte hinweg verwaltet und getrennt, z. B. nach Berechtigung und Aktenzeichen? Wer pflegt die Konfiguration bei der Behörde (Behörde, kommunaler IT-Dienstleister, d-box-Projektteam)?
 - **Software-Anbieter der Organisation:** ERP, Buchhaltung, Dokumentenmanagement, Steuer- und Flottensoftware usw. Welche Produkte, welche Schnittstellen, welche Rolle haben die Hersteller bei der Anbindung?
 - **Eintrittsbarriere für Dritte:** offene Dokumentation, Sandbox, Test- und Konformitätsverfahren, Support, Entwickler-Community.
 - **Pilotbehörde und Pilotorganisation:** Ansprechpartner, Zielbild, Erfolgskriterien, Einverständnis zur Auswertung.
@@ -109,13 +109,13 @@ Wir empfehlen, die Produktion einem **externen, zertifizierten Betreiber** zu ü
 
 ## Harte Abhängigkeiten
 
-Eigene Einschätzung, mit dem Team zu prüfen.
+Eigene Einschätzung, mit dem d-box-Projektteam zu prüfen.
 
 - **Pilotpartner und Fachverfahrenshersteller:** blockieren echte Integration und Pilot, langer Vorlauf. Sofort starten, bis dahin Testadapter und Referenz-Client.
-- **Externer Betreiber (Vergabe):** blockiert Produktion mit Echtdaten, langer Vorlauf. Sofort starten, Entwicklung läuft auf eigener Testumgebung.
+- **Externer Betreiber (Vergabe):** blockiert Produktivbetrieb mit Echtdaten, langer Vorlauf. Sofort starten, Entwicklung läuft auf eigener Testumgebung.
 - **Rechtsgrundlage und Datenschutz-Folgenabschätzung:** blockieren Echtdaten, nicht die Entwicklung. Früh klären.
 - **Technologiebasis und Verschlüsselungsverfahren:** blockiert SDK, Backend-Datenmodell, Audit und alle Integrationen. Zuerst entscheiden. SDK-Schnittstelle abstrakt halten.
-- **Schlüsselmodell der Organisation** (mehrere Produkte, Mehrpersonen-Zugriff, Key Backup): größtes technisches Risiko, blockiert SDK-API und Web-App-Abläufe. Früh im Spike (S0b) klären.
+- **Schlüsselmodell der Organisation** (mehrere Produkte, Mehrpersonen-Zugriff, Key Backup): größtes technisches Risiko, blockiert SDK-API und Web-App-Abläufe. Früh im Schlüsselmodell-Spike klären.
 - **Sicherheitskonzept, Krypto-Audit, Pentest:** blockieren die Freigabe für Echtdaten. Audit-Termin früh buchen, das Audit braucht eingefrorenes Design.
 - **Anmeldung der Organisation (z. B. Org-Konto):** blockiert nur den Pilot. Bis dahin Testnutzer.
 - **Nicht blockierend:** QERDS (kann später folgen), Bürger:innen und Benachrichtigungen (Annahme).
@@ -125,13 +125,14 @@ Eigene Einschätzung, mit dem Team zu prüfen.
 Jeder Schnitt geht quer durch mehrere [Themenblöcke](#themenblöcke-engineering) (insbesondere SDK, Backend und Auslieferung) und ist vorführbar. S0 bis S2 brauchen weder Pilotpartner noch Betreiber noch Rechtsklärung.
 
 - **S0 Walking Skeleton:** Referenz-Client sendet verschlüsselt an ein minimales Backend, ein zweiter Client entschlüsselt. Backend hält nur Chiffrat. Pipeline und Testumgebung stehen.
-- **S0b Schlüsselmodell-Spike:** Wegwerf-Prototyp, läuft parallel zu S0 bis S2. Zwei Produkte und mehrere Personen einer Organisation, Key Backup und Recovery. Klärt das Schlüsselmodell früh, der Code geht nicht in das Produkt.
 - **S1 Zustellung:** Dokument von „Behörde“ an „Organisation“, Abruf, minimale Quittung, Anzeige in der Web-App.
 - **S2 Antwort:** Organisation antwortet im selben Raum/Kanal.
 - **S3 Fachverfahren per SDK:** Testverfahren bindet das SDK direkt ein. Sandbox und Beispielcode für Dritte.
-- **S4 Zwei Produkte, eine Organisation:** bestätigt das Schlüsselmodell aus S0b im echten SDK.
+- **S4 Zwei Produkte, eine Organisation:** bestätigt das Schlüsselmodell aus dem Schlüsselmodell-Spike im echten SDK.
 - **S5 Mitarbeiterwechsel und Recovery:** neue Person liest ältere Nachrichten, Geräteverlust.
 - **S6 Pilot mit Echtdaten:** Betreiber, Audit, Pentest und Rechtsgrundlage stehen.
+
+Zusätzlich, **kein Schnitt:** Der **Schlüsselmodell-Spike** ist ein Wegwerf-Prototyp und läuft parallel zu S0 bis S2. Zwei Produkte und mehrere Personen einer Organisation, Key Backup und Recovery. Er klärt das Schlüsselmodell früh, der Code geht nicht in das Produkt.
 
 Bewusste Abkürzungen, später zurückzubauen: minimale Quittung ohne qualifizierten Zeitstempel, keine Benachrichtigungen, einfache Anmeldung für Tests.
 
@@ -139,4 +140,4 @@ Bewusste Abkürzungen, später zurückzubauen: minimale Quittung ohne qualifizie
 
 - **Sofort parallel:** Pilotpartner und Hersteller gewinnen, Betreiber-Vergabe, Rechtsklärung, Audit-Termin.
 - **Kurz entscheiden:** Technologiebasis, Verschlüsselungsverfahren, Scope.
-- **Dann bauen:** S0 bis S2, parallel S0b (Schlüsselmodell-Spike), danach S3 bis S5, dann Audit und S6.
+- **Dann bauen:** S0 bis S2, parallel der Schlüsselmodell-Spike, danach S3 bis S5, dann Audit und S6.
