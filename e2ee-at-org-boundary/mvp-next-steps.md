@@ -51,7 +51,7 @@ Eine Abgrenzung der Komponenten für einen konkreten Fall steht beispielhaft in 
 Wir empfehlen, die Produktion einem **externen, zertifizierten Betreiber** zu übertragen und nicht im Entwicklungsteam aufzubauen. Das passt zu V2-B1 (ein Betreiber) und zu den Betriebsanforderungen der Empfehlung (Geo-Redundanz, gestufte Releases, 24/7-SOC).
 
 - **Anforderungen an den Betreiber (Entwurf):** Zertifizierung (z. B. ISO 27001 auf Basis IT-Grundschutz), Betrieb in der EU, Eignung für Schutzbedarf „sehr hoch“, SOC, Vorfallmeldung (NIS2/BSIG), Mitwirkung beim Sicherheitskonzept, Verpflichtung auf Steuer-, Sozial- und Privatgeheimnis, Exit- und Übergabeklauseln.
-- **Aufgabenteilung:** Das Team liefert betreibbare Software, Betriebshandbuch und Notfallkonzept. Der Betreiber betreibt, überwacht und härtet die Plattform, leistet Support der Stufe 1 und 2 und liefert Betriebsnachweise.
+- **Aufgabenteilung:** Das Team liefert betreibbare Software, Betriebs- und Notfallhandbuch. Der Betreiber betreibt, überwacht und härtet die Plattform, leistet Support der Stufe 1 und 2 und liefert Betriebsnachweise.
 - **Zu klären:** Vergabeweg, Verträge und Service-Level, Abgrenzung zu Support und Service-Desk (z. B. bei Schlüsselverlust), Lock-in-Risiko (offene Protokolle, Open Source, dokumentierte Auslieferung), Umgang mit Metadaten beim Betreiber (Zugriff und Protokollierung).
 
 ## Weitere Bedarfe
@@ -95,7 +95,7 @@ Wir empfehlen, die Produktion einem **externen, zertifizierten Betreiber** zu ü
 - Schutzbedarfsfeststellung nach BSI-Standard 200-2 und Sicherheitskonzept vor dem Produktivbetrieb.
 - Unabhängiges Krypto-Audit und Pentest, Dokumentation der Ergebnisse.
 - Post-Quanten-Krypto-Agilität von Beginn an (hybride Verfahren, Krypto-Kataster).
-- Betriebs- und Notfallkonzept (BSI-Standard 200-4), Meldeprozess für Vorfälle.
+- Betriebs- und Notfallhandbuch (nach BSI-Standard 200-4), Meldeprozess für Vorfälle.
 - Verfahren für Schlüsselverlust im Service-Desk.
 
 ### Organisation und Finanzierung
@@ -114,7 +114,7 @@ Eigene Einschätzung, mit dem Team zu prüfen.
 - **Externer Betreiber (Vergabe):** blockiert Produktion mit Echtdaten, langer Vorlauf. Sofort starten, Entwicklung läuft auf eigener Testumgebung.
 - **Rechtsgrundlage und Datenschutz-Folgenabschätzung:** blockieren Echtdaten, nicht die Entwicklung. Früh klären.
 - **Technologiebasis und Verschlüsselungsverfahren:** blockiert SDK, Backend-Datenmodell, Audit und alle Integrationen. Zuerst entscheiden. SDK-Schnittstelle abstrakt halten.
-- **Schlüsselmodell der Organisation** (mehrere Produkte, Mehrpersonen-Zugriff, Key Backup): größtes technisches Risiko, blockiert SDK-API und Web-App-Abläufe. Früh im Spike klären.
+- **Schlüsselmodell der Organisation** (mehrere Produkte, Mehrpersonen-Zugriff, Key Backup): größtes technisches Risiko, blockiert SDK-API und Web-App-Abläufe. Früh im Spike (S0b) klären.
 - **Sicherheitskonzept, Krypto-Audit, Pentest:** blockieren die Freigabe für Echtdaten. Audit-Termin früh buchen, das Audit braucht eingefrorenes Design.
 - **Anmeldung der Organisation (z. B. Org-Konto):** blockiert nur den Pilot. Bis dahin Testnutzer.
 - **Nicht blockierend:** Bürger:innen, QERDS, Benachrichtigungen, Föderation (Annahme).
@@ -124,10 +124,11 @@ Eigene Einschätzung, mit dem Team zu prüfen.
 Jeder Schnitt geht quer durch mehrere [Themenblöcke](#themenblöcke-engineering) (insbesondere SDK, Backend und Auslieferung) und ist vorführbar. S0 bis S2 brauchen weder Pilotpartner noch Betreiber noch Rechtsklärung.
 
 - **S0 Walking Skeleton:** Referenz-Client sendet verschlüsselt an ein minimales Backend, ein zweiter Client entschlüsselt. Backend hält nur Chiffrat. Pipeline und Testumgebung stehen.
+- **S0b Schlüsselmodell-Spike:** Wegwerf-Prototyp, läuft parallel zu S0 bis S2. Zwei Produkte und mehrere Personen einer Organisation, Key Backup und Recovery. Klärt das Schlüsselmodell früh, der Code geht nicht in das Produkt.
 - **S1 Zustellung:** Dokument von „Behörde“ an „Organisation“, Abruf, minimale Quittung, Anzeige in der Web-App.
 - **S2 Antwort:** Organisation antwortet im selben Kanal.
 - **S3 Fachverfahren per SDK:** Testverfahren bindet das SDK direkt ein. Sandbox und Beispielcode für Dritte.
-- **S4 Zwei Produkte, eine Organisation:** beantwortet die Schlüsselfrage.
+- **S4 Zwei Produkte, eine Organisation:** bestätigt das Schlüsselmodell aus S0b im echten SDK.
 - **S5 Mitarbeiterwechsel und Recovery:** neue Person liest ältere Nachrichten, Geräteverlust.
 - **S6 Pilot mit Echtdaten:** Betreiber, Audit, Pentest und Rechtsgrundlage stehen.
 
@@ -137,4 +138,4 @@ Bewusste Abkürzungen, später zurückzubauen: feste Absender-Allowlist statt Na
 
 - **Sofort parallel:** Pilotpartner und Hersteller gewinnen, Betreiber-Vergabe, Rechtsklärung, Audit-Termin.
 - **Kurz entscheiden:** Technologiebasis, Verschlüsselungsverfahren, Scope.
-- **Dann bauen:** S0 bis S2, parallel Schlüsselmodell klären, danach S3 bis S5, dann Audit und S6.
+- **Dann bauen:** S0 bis S2, parallel S0b (Schlüsselmodell-Spike), danach S3 bis S5, dann Audit und S6.
