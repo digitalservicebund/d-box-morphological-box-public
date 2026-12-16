@@ -50,8 +50,8 @@ Eine Abgrenzung der Komponenten für einen konkreten Fall steht beispielhaft in 
 Wir empfehlen, die Produktion einem **externen, zertifizierten Betreiber** zu übertragen und nicht im Entwicklungsteam aufzubauen. Das passt zu V2-B1 (ein Betreiber) und zu den Betriebsanforderungen der Empfehlung (Geo-Redundanz, gestufte Releases, 24/7-SOC).
 
 - **Anforderungen an den Betreiber (Entwurf):** Zertifizierung (z. B. ISO 27001 auf Basis IT-Grundschutz), Betrieb in der EU, Eignung für Schutzbedarf „sehr hoch“, SOC, Vorfallmeldung (NIS2/BSIG), Mitwirkung beim Sicherheitskonzept, Verpflichtung auf Steuer-, Sozial- und Privatgeheimnis, Exit- und Übergabeklauseln.
-- **Aufgabenteilung:** Das Team liefert betreibbare Software, Betriebs- und Notfallhandbuch. Der Betreiber betreibt, überwacht und härtet die Plattform, leistet Support der Stufe 1 und 2 und liefert Betriebsnachweise.
-- **Zu klären:** Vergabeweg, Verträge und Service-Level, Abgrenzung zu Support und Service-Desk (z. B. bei Schlüsselverlust), Lock-in-Risiko (offene Protokolle, Open Source, dokumentierte Auslieferung), Umgang mit Metadaten beim Betreiber (Zugriff und Protokollierung).
+- **Aufgabenteilung:** Das Team liefert betreibbare Software, Betriebs- und Notfallhandbuch. Der Betreiber betreibt, überwacht und härtet die Plattform und liefert Betriebsnachweise. Wer den Support leistet, ist zu klären (siehe unten).
+- **Zu klären:** Vergabeweg, Verträge und Service-Level, Aufteilung von Support (Stufe 1 und 2) und Service-Desk für Behörden und Organisationen (z. B. bei Schlüsselverlust) zwischen Betreiber, Auftraggeber und Team, Lock-in-Risiko (offene Protokolle, Open Source, dokumentierte Auslieferung), Umgang mit Metadaten beim Betreiber (Zugriff und Protokollierung).
 
 ## Weitere Bedarfe
 
@@ -68,6 +68,7 @@ Wir empfehlen, die Produktion einem **externen, zertifizierten Betreiber** zu ü
 - **Governance:** Rolle des BMDS als Auftraggeber und Verantwortlicher, Einbindung der Länder und Kommunen, Rolle von IT-Planungsrat und FITKO.
 - **Offene Schnittstellen und Standards:** Standardisierung selbst treiben oder an bestehende Standards (z. B. Deutschland-Stack, FIT-Connect) anschließen.
 - **Wie wird der Opt-in der Organisation abgebildet** (Einwilligung, Widerruf) und wer hält den Nachweis?
+- **Qualitätssicherung:** eigener Themenblock oder Teil der übrigen Blöcke (Testautomatisierung, Interoperabilität zwischen SDK-Versionen, Last- und Ausfalltests)?
 
 ### Rechtsfragen
 
