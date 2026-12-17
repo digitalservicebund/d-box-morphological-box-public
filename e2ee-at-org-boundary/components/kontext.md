@@ -19,7 +19,6 @@ C4Context
     Boundary(b_beh_a, "Behörde A", "Machtbereich") {
         Person(behoerde_a, "Sachbearbeiter:in", "auch Justiz")
     }
-
     Boundary(b_beh_b, "Behörde B", "Machtbereich") {
         Person(behoerde_b, "Sachbearbeiter:in", "auch Justiz")
         System_Ext(fach_b, "Fachverfahren", "🔐 Nutzt das d-box Client SDK <br>zur Verschlüsselung.")
@@ -30,7 +29,7 @@ C4Context
         System_Ext(dapp, "Weitere Clients", "z. B. D-App, Bundesportal, Kommunalportal<br><br>🔐 Nutzt das d-box Client SDK <br>zur Verschlüsselung.")
     }
 
-    System_Boundary(b_dbox, "d-box Service (Open Source, gehostet)") {
+    System_Boundary(b_dbox, "d-box Service") {
         System(webapp, "d-box Web-App", "vom Betreiber ausgeliefert, läuft im Browser<br><br>🔐 Nutzt das d-box Client SDK <br>zur Verschlüsselung.")
         System(dbox, "d-box Backend", "API; vermittelt und speichert nur Chiffrat von strukturierten und unstrukturierten Daten")
     }
@@ -88,14 +87,21 @@ C4Context
 * Gut, weil ein zentraler Ansatz die Komplexität für Clients erheblich reduziert (Clients müssen mit nur einem einzigen Backend-System interagieren)
 * Gut, weil keine Interoperabilität und damit eine geringere Komplexität auf der Ebene der Backend-Systeme erforderlich ist
 * Gut, weil die Wartbarkeit in einer zentralisierten Umgebung vergleichsweise hoch ist
+- Gut, denn die Komplexität im Betrieb und der Governance sinkt, zum Beispiel ist weniger Abstimmungsbedarf beim Rollout neuer Versionen notwendig.
+- Gut, da Zentralisierung Redundanzen im Einsatz von Ressourcen (Geld, Personal, Aufmerksamkeit) und Strukturen (Prozesse, Wissen, Methoden) vermeidet
+- Gut, denn es werden Redundanzen bei der Entwicklung vermieden. Die Effizienz ist hoch und Ressourcen wie Geld und Personal werden eingespart.
+- Gut, da die Bündelung der Postfach- und Kommunikationsfunktionalitäten in einem Backend-System natürlicherweise natürlicherweise eine Trennung zwischen Basiskomponenten für Kommunikation und Identifizierung herbeiführ
+- Gut, denn durch die hohe Kompetenzbündelung wird eine hohe Qualität des angebotenen Dienstes einfacher gewährleistet. 
 
 ### Neutral
 * Neutral, da eine große Zahl bestehender Lösungen konsolidiert und schließlich abgeschaltet werden muss (enorme einmalige Transformationskosten, aber auch große Kosteneinsparungen in der Zukunft)
 * Neutral, weil dadurch ein Single Point of Failure hinsichtlich der Verfügbarkeit entsteht (dieses Risiko kann jedoch durch den Einsatz von Cloud-Technologien erheblich reduziert werden)
+- Neutral, da durch die grobe Trennung der Nutzendengruppen ggf. nicht allen Souveränitätsansprüchen genüge getan werden kann, insb. zwischen Staatsgewalten (Justiz, Exekutive) und von fachspezifischen Sonderrollen (z.B. Steuerberater:innen, Notar:innen, Ärzt:innen, …).
 
 ### Con
 * Schlecht, weil sich Teilnehmende in diesem Ansatz vollständig auf das zentral bereitgestellte Backend-System verlassen müssen und damit ein gewisses Maß an Souveränität über ihre eigene Infrastruktur aufgeben. Damit geht u.a. auch Möglichkeit verloren, die Umsetzung der Gewaltenteilung zwischen Exekutive und Legislative vollständig mit technischen Mitteln zu gewährleisten (mindestens kann beispielsweise immer die Verfügbarkeit beeinträchtigt werden).
-* Schlecht, weil viele technische Kommunikations-Metadaten (wer kommuniziert mit wem usw.) an einer zentralen Stelle anfallen. Dies steht im Widerspruch zum Privacy-by-Design-Ansatz.
+- Schlecht, denn es ist ein zentraler Zugriff auf die Verbindungsdaten aller Nutzenden bei einem Betreiber möglich, was die Vertraulichkeit der Kommunikationsbeziehungen insgesamt schwächt.
+- Schlecht, denn durch die Möglichkeit der zeitlichen Korrelation der Verbindungsdaten in Verbindung mit dem Wissen über verwendete Konten ist eine effektive Umsetzung von Pseudonymisierung bzw. anonymer Nutzung unmöglich.
 * Schlecht, weil dieser Ansatz aufgrund der in den jeweiligen Rechtsgrundlagen der Bestandssysteme definierten heterogenen Betriebsverantwortung (Postfach eines Nutzerkontos gemäß § 2 Abs. 7 S. 2 OZG, besonderes elektronisches Anwaltspostfach gemäß § 31a BRAO, ELSTER-Verfahren nach § 87a AO, etc.) eine Anpassung des bestehenden rechtlichen Rahmen erforderlich macht
 
 
@@ -113,16 +119,31 @@ Statt eines einzelnen Systems besteht die d-box hier aus mehreren föderierten d
 - Gut, weil Dezentralisierung mit einem hohen Maß an Privatsphäre einhergeht (Privacy-by-Design-Ansatz)
 - Gut, da dieser Ansatz aufgrund der inhärent erweiterbaren Architektur eine Integration weiterer Stakeholdergruppen und potenziell die Interoperabilität mit EU-Systemen erleichtert.
 - Gut, weil Zero-Trust-Eigenschaften in dezentralen Systemen aufgrund der geringeren Kumulation von notwendigem Vertrauen an zentraler Stelle besser umgesetzt werden können als in zentralen Systemen (Security-by-Design-Ansatz)
+- Gut, da sich aus der Aufteilung in verschiedene Backend-Systeme eine klare organisatorische Rollentrennung ergibt (klare Zuständigkeiten, zielgruppenspezifische Systeme und Anbindungsprozesse pro Zielgruppe)
+- Gut, da die Aufteilung eine vereinfachte einheitliche Realisierung spezifischer Datenschutzvorgaben (z.B. Löschfristen) für bestimmte Nutzendengruppen und eine klare Umsetzung von IT-Sicherheitsmechanismen (z.B. rollenspezifische Zugriffsberechtigungen auf einzelne IT-Systeme) ermöglicht.
+- Gut, denn somit ergibt sich eine organisatorische Trennung mit klaren Zuständigkeiten, zielgruppenspezifischen Systemen und Anbindungsprozessen pro Zielgruppe.
+- Gut, denn getrennte Homeserver ermöglichen eine technische Trennung der Accounts für private Organisationen, öffentliche Stellen und Organisationen der Justiz, wodurch eine Umsetzung gruppenspezifischer Besonderheiten erleichtert wird.
 
 ### Neutral
 - Neutral, weil dieser Ansatz durch die Möglichkeit, bestehende Infrastrukturen beizubehalten und deren Backend-Systeme interoperabel in den Kommunikationsverbund zu integrieren, vergleichsweise gut mit dem bestehenden rechtlichen Rahmen vereinbar ist.
 - Neutral, weil bestehende Infrastrukturen zwar weiterbestehen können, aber (teilweise stark) angepasst werden müssen, um eine übergreifende Interoperabilität zu ermöglichen (mittlere/hohe Transformationskosten, große Kosteneinsparungen in der Zukunft).
+- Neutral, denn der einheitliche Zugang bleibt durch die Föderation der Backends und den zentralen Postfach-Zugang erhalten
+
 ### Con
 - Verteilte Systeme erhöhen im Allgemeinen die Komplexität und damit die Entwicklungs- und Bereitstellungskosten.
 - Schlecht, weil dieser Ansatz eine Interoperabilität der Backend-Systeme erfordert und daher eine inhärent höhere technische Komplexität mit sich bringt als Option 1.
 - Verfügbarkeitsanforderungen müssen in verteilten Systemen dezentral umgesetzt werden. Weil mehr Akteure involviert sind, kann deren dezentrale Realisierung in Summe einen höheren Aufwand bedeuten.
 - Sicherheitsgarantien (insb. hinsichtlich der Betriebssicherheit) sind in verteilten Systemen tendenziell schwieriger durchzusetzen, u.a. auch deshalb, weil mehr Akteure und technische Systeme involviert sind. Der Einsatz von Technologien wie einer Ende-zu-Ende-Verschlüsselung kann dem entgegenwirken, Risiken im Betrieb jedoch nicht vollständig abschwächen.
+- Schlecht, da alle bereitgestellten Backend-Systeme eine ähnliche Funktionalität bereitstellen müssen (insb. Implementierung Matrix- und MLS-Standard)
+- Schlecht, da durch die Aufteilung redundante und abweichende Governance-Strukturen entstehen können, welche zu Mehraufwänden und erhöhtem Ressourceneinsatz (insb. Abstimmungsaufwände, Betriebskosten und Weiterentwicklungsaufwände) führen.
+- Schlecht, denn die Komplexität und die Aufwände in Entwicklung und Betrieb steigen.
+- Schlecht, denn die Kompetenz für das System muss bei mehreren Betreibern aufgebaut werden.
 
+### Wenn man nach Teilnehmenden-Gruppen aufteilt
+Statt eines zentralen Postfach-Backends gibt es mehrere Backends für die verschiedenen Teilnehmendengruppen. Das Postfach-Backend für Privatpersonen wird separat betrieben, während die Backends für Organisationen (private Organisationen, öffentliche Stellen, Organisationen der Justiz) einen anderen Betreiber besitzen.
+
+#### Pro
+- Gut, denn die Verbindungsdaten der Kommunikation von Privatpersonen mit öffentlichen Stellen liegen nicht bei einem einzelnen Betreiber vor, was einen besseren Schutz ermöglicht. Eine Kompromittierung eines Betreibers betrifft nur seine Teilnehmendengruppen.
 
 
 ```mermaid
@@ -160,7 +181,7 @@ C4Context
         System_Ext(dapp, "Weitere Clients", "z. B. D-App, Bundesportal, Kommunalportal<br><br>🔐 Nutzt das d-box Client SDK <br>zur Verschlüsselung.")
     }
 
-    System_Boundary(b_dbox_std, "d-box Gemeinschaftsinstanz (Open Source, gehostet)") {
+    System_Boundary(b_dbox_std, "d-box Gemeinschaftsinstanz") {
         System(webapp, "d-box Web-App", "vom Betreiber ausgeliefert, läuft im Browser<br><br>🔐 Nutzt das d-box Client SDK <br>zur Verschlüsselung.")
         System(dbox_std, "d-box Backend", "API; vermittelt und speichert nur Chiffrat von strukturierten und unstrukturierten Daten")
     }
@@ -245,6 +266,20 @@ C4Context
     UpdateElementStyle(b_ext_1, $borderColor="transparent", $fontColor="transparent")
     UpdateElementStyle(b_ext_2, $borderColor="transparent", $fontColor="transparent")
     UpdateElementStyle(b_ext_3, $borderColor="transparent", $fontColor="transparent")
+
+    %% Beschriftungen der Pfeile versetzen, damit sie sich nicht überlappen
+    UpdateRelStyle(dbox_std, dbox_c, $offsetX="-91", $offsetY="-18")
+    UpdateRelStyle(dbox_std, dbox_d, $offsetX="-141", $offsetY="-8")
+    UpdateRelStyle(dbox_c, dbox_d, $offsetX="-49", $offsetY="-8")
+    UpdateRelStyle(dbox_std, idp, $offsetX="-45", $offsetY="0")
+    UpdateRelStyle(dbox_std, dienste, $offsetX="-2", $offsetY="91")
+    UpdateRelStyle(dbox_std, fremd, $offsetX="-70", $offsetY="24")
+    UpdateRelStyle(dbox_c, idp, $offsetX="35", $offsetY="0")
+    UpdateRelStyle(dbox_c, dienste, $offsetX="-8", $offsetY="-76")
+    UpdateRelStyle(dbox_c, fremd, $offsetX="-54", $offsetY="219")
+    UpdateRelStyle(dbox_d, idp, $offsetX="-183", $offsetY="202")
+    UpdateRelStyle(dbox_d, dienste, $offsetX="36", $offsetY="-42")
+    UpdateRelStyle(dbox_d, fremd, $offsetX="-20", $offsetY="17")
     UpdateLayoutConfig($c4ShapeInRow="1", $c4BoundaryInRow="5")
 ```
 ## Beide Varianten im Vergleich zu dezentralem Betrieb / eigenen Backends
