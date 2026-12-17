@@ -50,7 +50,6 @@ expect_error vergleich_markdown "$fixtures/comparison/bad/markdown/vergleich_bet
 expect_ok vertraulichkeit_stufen "$tests_dir/../../../vertraulichkeit/vertraulichkeit_stufen.csv"
 expect_ok vertraulichkeit_kurzfassung "$tests_dir/../../../vertraulichkeit/vertraulichkeit_kurzfassung.csv"
 expect_ok vertraulichkeit_querschnittsthemen "$tests_dir/../../../vertraulichkeit/vertraulichkeit_querschnittsthemen.csv"
-expect_ok matrix_detailliert "$tests_dir/../../../matrix_betrieb_vertraulichkeit/detailliert.csv"
 expect_ok matrix_kompakt "$tests_dir/../../../matrix_betrieb_vertraulichkeit/kompakt.csv"
 expect_error datei_fehlt "$fixtures/gibt_es_nicht.csv" "Datei nicht gefunden"
 if out=$("$checker" 2>&1); then ok standard_morph_box

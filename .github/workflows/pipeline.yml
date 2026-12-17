@@ -34,7 +34,6 @@ jobs:
           vertraulichkeit/vertraulichkeit_querschnittsthemen.csv
           vergleich_betrieb/detailliert.csv
           vergleich_betrieb/kompakt.csv
-          matrix_betrieb_vertraulichkeit/detailliert.csv
           matrix_betrieb_vertraulichkeit/kompakt.csv
 
       - name: Send failure to Slack
