@@ -2,6 +2,8 @@
 
 Verallgemeinerte Sicht auf Grundlage der [Komponentenübersicht](Komponentenuebersicht.md): die d-box als System, darum die Nutzergruppen, die infrastrukturnutzenden Systeme und die unterstützenden externen Systeme. Eingezeichnet ist, dass Sachbearbeiter:innen der Behörden Fachverfahren oder die d-box Web-App und Mitarbeiter:innen der Organisationen Organisationssoftware oder die d-box Web-App nutzen. Privatpersonen nutzen die d-box über die Web-App oder über weitere Clients wie die D-App oder Portale, in die der Postfach-Zugang eingebunden wird.
 
+Betriebsvariante 1 entspricht ZaPuK ADR-0002, Option 1. Betriebsvariante 2 entspricht ADR-0002, Option 3 mit einer gemeinsamen zentralen Instanz (ADR-0006, Option 3). Die Trennung der Betreiber nach Teilnehmendengruppen (ADR-1114) ist eine Erweiterung von Betriebsvariante 2.
+
 ## Betriebsvariante 1: Zentraler Betrieb
 Es gibt nur ein zentrales Backend. Alle Clients interagieren mit diesem zentralen Backend und alle angeschlossenen Parteien, inklusive aller angeschlossenen öffentlichen Stellen, sind mit diesem zentralen Backend-System verbunden.
 Hinweis: Das Vorhandensein eines einzigen zentralen Backend-Systems sagt nichts über die Anzahl der tatsächlichen IT-Systeme aus, aus denen das zentrale Backend besteht (z.B. kann das Backend immer noch aus 12 einzelnen Servern bestehen, die in 3 verschiedenen Rechenzentren betrieben werden).
@@ -95,7 +97,6 @@ C4Context
 - **Konsolidierung:** Es muss eine große Zahl bestehender Lösungen konsolidiert und schließlich abgeschaltet werden (enorme einmalige Transformationskosten, aber auch große Kosteneinsparungen in der Zukunft).
 - **Single Point of Failure:** Es entsteht ein Single Point of Failure hinsichtlich der Verfügbarkeit (dieses Risiko kann jedoch durch den Einsatz von Cloud-Technologien erheblich reduziert werden).
 - **Nötige Rechtsänderung:** Dieser Ansatz macht aufgrund der in den jeweiligen Rechtsgrundlagen der Bestandssysteme definierten heterogenen Betriebsverantwortung (Postfach eines Nutzerkontos gemäß § 2 Abs. 7 S. 2 OZG, besonderes elektronisches Anwaltspostfach gemäß § 31a BRAO, ELSTER-Verfahren nach § 87a AO, etc.) eine Anpassung des bestehenden rechtlichen Rahmen erforderlich.
-- **Trennung der Basiskomponenten:** Bündelung der Postfach- und Kommunikationsfunktionalitäten in einem Backend-System führt natürlicherweise eine Trennung zwischen Basiskomponenten für Kommunikation und Identifizierung herbei.
 
 ### Nachteile
 - **Souveränitätsansprüche:** Teilnehmende müssen sich in diesem Ansatz vollständig auf das zentral bereitgestellte Backend-System verlassen und damit ein gewisses Maß an Souveränität über ihre eigene Infrastruktur aufgeben. Damit geht u.a. auch Möglichkeit verloren, die Umsetzung der Gewaltenteilung zwischen Exekutive und Legislative vollständig mit technischen Mitteln zu gewährleisten (mindestens kann beispielsweise immer die Verfügbarkeit beeinträchtigt werden).
@@ -247,21 +248,14 @@ C4Context
 
 ### Vorteile
 - **Datenschutz und Privatsphäre:**
-    - Verteilte Systeme ermöglichen eine Reduktion von zentral anfallenden Metadaten (Privacy-by-Design-Ansatz).
+    - Behörden mit eigenem Backend halten die Verbindungsdaten ihrer Kommunikation im eigenen Machtbereich.
     - Zero-Trust-Eigenschaften können in dezentralen Systemen aufgrund der geringeren Kumulation von notwendigem Vertrauen an zentraler Stelle besser umgesetzt werden (Security-by-Design-Ansatz).
-    - Ermöglicht eine vereinfachte einheitliche Realisierung spezifischer Datenschutzvorgaben (z.B. Löschfristen) für bestimmte Nutzendengruppen und eine klare Umsetzung von IT-Sicherheitsmechanismen (z.B. rollenspezifische Zugriffsberechtigungen auf einzelne IT-Systeme).
-- **Souveränität, Unabhängigkeit und Zuständigkeit:**
-    - Ermöglicht einen hohen Grad an Unabhängigkeit/Souveränität beteiligter Akteure einschließlich einer einfachen Umsetzung der Gewaltenteilung.
-    - Ergibt eine klare organisatorische Trennung mit klaren Zuständigkeiten, zielgruppenspezifischen Systemen und Anbindungsprozessen pro Zielgruppe.
+- **Souveränität und Unabhängigkeit:** Ermöglicht einen hohen Grad an Unabhängigkeit/Souveränität beteiligter Akteure einschließlich einer einfachen Umsetzung der Gewaltenteilung.
 - **Flexibilität und Spezialanforderungen:**
     - Zentrales Backend-System verringert die Komplexität für Stakeholder ohne Wunsch nach eigenem Backend, während die Flexibilität für diejenigen erhalten bleibt, die stattdessen eigene Backend-Systeme betreiben möchten.
     - Behörden mit eigenem Backend können Spezialanforderungen selbst umsetzen, statt auf die zentrale Weiterentwicklung angewiesen zu sein.
-    - Getrennte Backends erleichtern die Umsetzung gruppenspezifischer Besonderheiten für bspw. private Organisationen, öffentliche Stellen und Organisationen der Justiz.
 - **Inheränte Verfügbarkeit:** In verteilten Systemen entfällt der Single Point of Failure eines zentralen Systems.
 - **Interoperabilität:** Die inhärent erweiterbare Architektur erleichtert eine Integration weiterer Stakeholdergruppen und potenziell die Interoperabilität mit EU-Systemen.
-
-#### Aufteilung nach Teilnehmenden-Gruppen
-Wenn man – statt eines zentralen Postfach-Backends – das Backend für Privatpersonen separat von Backends für Organisationen (private Organisationen, öffentliche Stellen, Organisationen der Justiz) betreibt, liegen die Verbindungsdaten der Kommunikation von Privatpersonen mit öffentlichen Stellen nicht bei einem einzelnen Betreiber vor. Eine Kompromittierung eines Betreibers betrifft nur seine Teilnehmendengruppen, was einen besseren Schutz ermöglicht.
 
 ### Neutral
 - **Rechtskonformität:** Vergleichsweise gut mit dem bestehenden rechtlichen Rahmen vereinbar ist, da bestehende Infrastrukturen beibehalten und deren Backend-Systeme interoperabel in den Kommunikationsverbund integriert werden können.
@@ -271,17 +265,28 @@ Wenn man – statt eines zentralen Postfach-Backends – das Backend für Privat
 ### Nachteile
 - **Mehr Aufwand:**
     - Verteilte Systeme erhöhen im Allgemeinen die Komplexität und damit die Entwicklungs- und Bereitstellungs- und Betriebskosten.
-    - Durch die Aufteilung können redundante und abweichende Governance-Strukturen entstehen, welche zu Mehraufwänden und erhöhtem Ressourceneinsatz (insb. Abstimmungsaufwände, Betriebskosten und Weiterentwicklungsaufwände) führen.
+    - Durch mehrere Betreiber können redundante und abweichende Governance-Strukturen entstehen, welche zu Mehraufwänden und erhöhtem Ressourceneinsatz (insb. Abstimmungsaufwände, Betriebskosten und Weiterentwicklungsaufwände) führen.
     - Die Kompetenz für das System muss bei mehreren Betreibern aufgebaut werden.
     - Verfügbarkeitsanforderungen müssen in verteilten Systemen dezentral umgesetzt werden. Weil mehr Akteure involviert sind, kann deren dezentrale Realisierung in Summe einen höheren Aufwand bedeuten.
 - **Höhere technische Komplexität:**
     - Erfodert Interoperabilität der Backend-Systeme und bringt daher eine inhärent höhere technische Komplexität mit sich.
     - Je nach Umsetzung müssen sich auch Clients oder Fachverfahren mit mehreren Backends verbinden.
 - **Höheres Sicherheitsrisiko**: Sicherheitsgarantien (insb. hinsichtlich der Betriebssicherheit) sind in verteilten Systemen tendenziell schwieriger durchzusetzen, u.a. auch deshalb, weil mehr Akteure und technische Systeme involviert sind. Der Einsatz von Technologien wie einer Ende-zu-Ende-Verschlüsselung kann dem entgegenwirken, Risiken im Betrieb jedoch nicht vollständig abschwächen.
+- **Zentrale Metadaten bei der Gemeinschaftsinstanz:** Die Nachteile „Zentrale Metadaten“ und „Deanonymisierung“ aus [Betriebsvariante 1](#betriebsvariante-1-zentraler-betrieb) gelten für die Gemeinschaftsinstanz ebenso, da alle Privatpersonen sie nutzen (siehe [Trennung der Betreiber](#erweiterung-von-betriebsvariante-2-trennung-der-betreiber-nach-teilnehmendengruppen)).
 
+
+## Erweiterung von Betriebsvariante 2: Trennung der Betreiber nach Teilnehmendengruppen
+In Betriebsvariante 2 kann die Gemeinschaftsinstanz nach Teilnehmendengruppen getrennt und auf verschiedene Betreiber verteilt werden. ZaPuK sieht je ein Backend für Privatpersonen, private Organisationen, öffentliche Stellen und Organisationen der Justiz vor. Das Backend für Privatpersonen betreibt eine andere Stelle als die gebündelt betriebenen Backends für Organisationen (ADR-1114, Option B). Entscheidend ist die Trennung der Betreiber, nicht die Anzahl der Systeme: Mehrere Backends bei einem Betreiber schützen die Metadaten nicht.
+
+### Vorteile
+- **Schutz der Verbindungsdaten:** Die Verbindungsdaten zwischen Privatpersonen und öffentlichen Stellen liegen nicht bei einem einzelnen Betreiber. Pseudonyme Adressen werden dadurch erst wirksam. Eine Kompromittierung betrifft nur die eigene Teilnehmendengruppe.
+- **Gruppenspezifische Vorgaben:** Löschfristen, Berechtigungen und Besonderheiten (z. B. der Justiz) lassen sich je Gruppe einheitlich umsetzen. Zuständigkeiten und Anbindungsprozesse sind klar getrennt.
+
+### Nachteile
+- **Mehr Aufwand:** Ein weiterer zentraler Betreiber erhöht Aufwand und Koordinationsbedarf. ZaPuK begrenzt das durch technisch weitgehend identische Backends aus einer Hand.
 
 ## Abwägungen zu hybridem, dezentralem Betrieb (mit Dritt-Backends)
-Gemeint ist hier das hybride Modell aus ZaPuK (ADR-0002, Option 3; Dritt-Backends nach ADR-0004, inzwischen eingeschränkt auf Organisationen mit Anschlussvertrag, ADR-1103 und ADR-1145): Betriebsvariante 1 oder 2, wobei zusätzlich auch nicht-staatliche Dritte (z. B. private Organisationen) nach Registrierung eigene Backends betreiben dürfen. Über die Vor- und Nachteile von Betriebsvariante 2 hinaus sind die folgenden Aspekte relevant.
+Gemeint ist hier das hybride Modell aus ZaPuK (ADR-0002, Option 3; Dritt-Backends nach ADR-0004, inzwischen eingeschränkt auf Organisationen mit Anschlussvertrag, ADR-1103 und ADR-1145): Betriebsvariante 2, wobei zusätzlich auch nicht-staatliche Dritte (z. B. private Organisationen) nach Registrierung eigene Backends betreiben dürfen. Über die Vor- und Nachteile von Betriebsvariante 2 hinaus sind die folgenden Aspekte relevant.
 
 ### Vorteile
 - **Metadaten privater Organisationen:** Die Verbindungsdaten privater Organisationen mit eigenem Backend liegen nicht gebündelt bei einem staatlichen Betreiber, sondern im eigenen Machtbereich und jeweils nur bei der beteiligten Behörde.
