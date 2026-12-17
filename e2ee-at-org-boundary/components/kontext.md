@@ -89,19 +89,20 @@ C4Context
     - Zentralisierung vermeidet Redundanzen im Einsatz von Ressourcen (Geld, Personal, Aufmerksamkeit) und Strukturen (Prozesse, Wissen, Methoden) in Entwicklung, Bereitstellung und Betrieb.
     - Komplexität im Betrieb und der Governance sinkt, zum Beispiel ist weniger Abstimmungsbedarf beim Rollout neuer Versionen notwendig. Wartbarkeit ist in einer zentralisierten Umgebung vergleichsweise hoch.
 - **Geringere technische Komplexität:**
-    - Erfodert keine Interoperabilität und sorgt damit für geringere technische Komplexität auf der Ebene der Backend-Systeme.
+    - Erfordert keine Interoperabilität zwischen Backend-Systemen und sorgt damit für geringere technische Komplexität auf dieser Ebene. Konverter zu Fremd- und Altsystemen bleiben nötig.
     - Reduktion der Anbindungskomplexität, d. h. die Reduzierung der Anzahl verschiedener APIs, mit denen Clients und Fachverfahren interagieren müssen.
 - **Höhere Qualität:** Gewährleistet durch die hohe Kompetenzbündelung einfacher eine hohe Qualität des angebotenen Dienstes.
 
 ### Neutral
 - **Konsolidierung:** Es muss eine große Zahl bestehender Lösungen konsolidiert und schließlich abgeschaltet werden (enorme einmalige Transformationskosten, aber auch große Kosteneinsparungen in der Zukunft).
 - **Single Point of Failure:** Es entsteht ein Single Point of Failure hinsichtlich der Verfügbarkeit (dieses Risiko kann jedoch durch den Einsatz von Cloud-Technologien erheblich reduziert werden).
-- **Nötige Rechtsänderung:** Dieser Ansatz macht aufgrund der in den jeweiligen Rechtsgrundlagen der Bestandssysteme definierten heterogenen Betriebsverantwortung (Postfach eines Nutzerkontos gemäß § 2 Abs. 7 S. 2 OZG, besonderes elektronisches Anwaltspostfach gemäß § 31a BRAO, ELSTER-Verfahren nach § 87a AO, etc.) eine Anpassung des bestehenden rechtlichen Rahmen erforderlich.
 
 ### Nachteile
-- **Souveränitätsansprüche:** Teilnehmende müssen sich in diesem Ansatz vollständig auf das zentral bereitgestellte Backend-System verlassen und damit ein gewisses Maß an Souveränität über ihre eigene Infrastruktur aufgeben. Damit geht u.a. auch Möglichkeit verloren, die Umsetzung der Gewaltenteilung zwischen Exekutive und Legislative vollständig mit technischen Mitteln zu gewährleisten (mindestens kann beispielsweise immer die Verfügbarkeit beeinträchtigt werden).
+- **Nötige Rechtsänderung:** Dieser Ansatz macht aufgrund der in den jeweiligen Rechtsgrundlagen der Bestandssysteme definierten heterogenen Betriebsverantwortung (Postfach eines Nutzerkontos gemäß § 2 Abs. 7 S. 2 OZG, besonderes elektronisches Anwaltspostfach gemäß § 31a BRAO, ELSTER-Verfahren nach § 87a AO, etc.) eine Anpassung des bestehenden rechtlichen Rahmen erforderlich. Ein verpflichtender zentraler Betrieb für Länder, Kommunen und Justiz stößt zudem an das Trennungsprinzip (Verbot der Mischverwaltung) und braucht ein zustimmungspflichtiges Bundesgesetz oder einen Staatsvertrag (siehe [Art. 91c GG und die Betreiberfrage](../../vergleich_betrieb/erklaerung_GG91c.md)).
+- **Souveränitätsansprüche:** Teilnehmende müssen sich in diesem Ansatz vollständig auf das zentral bereitgestellte Backend-System verlassen und damit ein gewisses Maß an Souveränität über ihre eigene Infrastruktur aufgeben. Damit geht u.a. auch Möglichkeit verloren, die Umsetzung der Gewaltenteilung zwischen Exekutive und Judikative vollständig mit technischen Mitteln zu gewährleisten (mindestens kann beispielsweise immer die Verfügbarkeit beeinträchtigt werden).
 - **Zentrale Metadaten:** Ggf. ist zentraler Zugriff auf die Verbindungsdaten aller Nutzenden bei einem Betreiber möglich, was die Vertraulichkeit der Kommunikationsbeziehungen insgesamt schwächt.
-- **Deanonymisierung:** Durch die Möglichkeit der zeitlichen Korrelation der Verbindungsdaten in Verbindung mit dem Wissen über verwendete Konten ist eine effektive Umsetzung von Pseudonymisierung bzw. anonymer Nutzung unmöglich.
+- **Deanonymisierung:** Durch die Möglichkeit der zeitlichen Korrelation der Verbindungsdaten in Verbindung mit dem Wissen über verwendete Konten ist eine effektive Umsetzung von Pseudonymisierung bzw. anonymer Nutzung erheblich erschwert.
+- **Lohnendes Angriffsziel:** Eine Kompromittierung des zentralen Betreibers trifft alle Teilnehmenden zugleich. Ende-zu-Ende-Verschlüsselung schützt die Inhalte, nicht aber Verfügbarkeit und Verbindungsdaten.
 
 
 ## Betriebsvariante 2: Föderierte d-box
@@ -250,15 +251,14 @@ C4Context
 - **Datenschutz und Privatsphäre:**
     - Behörden mit eigenem Backend halten die Verbindungsdaten ihrer Kommunikation im eigenen Machtbereich.
     - Zero-Trust-Eigenschaften können in dezentralen Systemen aufgrund der geringeren Kumulation von notwendigem Vertrauen an zentraler Stelle besser umgesetzt werden (Security-by-Design-Ansatz).
-- **Souveränität und Unabhängigkeit:** Ermöglicht einen hohen Grad an Unabhängigkeit/Souveränität beteiligter Akteure einschließlich einer einfachen Umsetzung der Gewaltenteilung.
+- **Souveränität und Unabhängigkeit:** Ermöglicht einen hohen Grad an Unabhängigkeit/Souveränität beteiligter Akteure einschließlich einer einfachen Umsetzung der Gewaltenteilung. Der Ausfall eines Backends trifft nur dessen Nutzende. Für die Kommunikation mit Privatpersonen bleiben aber alle auf die Gemeinschaftsinstanz angewiesen.
 - **Flexibilität und Spezialanforderungen:**
     - Zentrales Backend-System verringert die Komplexität für Stakeholder ohne Wunsch nach eigenem Backend, während die Flexibilität für diejenigen erhalten bleibt, die stattdessen eigene Backend-Systeme betreiben möchten.
-    - Behörden mit eigenem Backend können Spezialanforderungen selbst umsetzen, statt auf die zentrale Weiterentwicklung angewiesen zu sein.
-- **Inheränte Verfügbarkeit:** In verteilten Systemen entfällt der Single Point of Failure eines zentralen Systems.
+    - Behörden mit eigenem Backend können Spezialanforderungen (z. B. Anbindung interner Systeme) im eigenen Backend umsetzen, soweit die d-box dafür Erweiterungspunkte bietet.
 - **Interoperabilität:** Die inhärent erweiterbare Architektur erleichtert eine Integration weiterer Stakeholdergruppen und potenziell die Interoperabilität mit EU-Systemen.
 
 ### Neutral
-- **Rechtskonformität:** Vergleichsweise gut mit dem bestehenden rechtlichen Rahmen vereinbar ist, da bestehende Infrastrukturen beibehalten und deren Backend-Systeme interoperabel in den Kommunikationsverbund integriert werden können.
+- **Rechtskonformität:** Vergleichsweise gut mit dem bestehenden rechtlichen Rahmen vereinbar und entspricht der Aufgabenteilung von Bund und Ländern, da Behörden mit eigenem Backend ihre Betriebsverantwortung behalten und Bestandssysteme (z. B. beA, ELSTER) über Konverter angebunden weiterbestehen können. Eine Anschlusspflicht braucht aber auch hier eine neue Rechtsgrundlage.
 - **Transformation:** Bestehende Infrastrukturen können zwar weiterbestehen, müssen aber (teilweise stark) angepasst werden, um eine übergreifende Interoperabilität zu ermöglichen (mittlere/hohe Transformationskosten, große Kosteneinsparungen in der Zukunft).
 - **Einheitlicher Zugang**: Der einheitliche Zugang bleibt durch die Föderation der Backends und den zentralen Postfach-Zugang erhalten.
 
@@ -269,8 +269,8 @@ C4Context
     - Die Kompetenz für das System muss bei mehreren Betreibern aufgebaut werden.
     - Verfügbarkeitsanforderungen müssen in verteilten Systemen dezentral umgesetzt werden. Weil mehr Akteure involviert sind, kann deren dezentrale Realisierung in Summe einen höheren Aufwand bedeuten.
 - **Höhere technische Komplexität:**
-    - Erfodert Interoperabilität der Backend-Systeme und bringt daher eine inhärent höhere technische Komplexität mit sich.
-    - Je nach Umsetzung müssen sich auch Clients oder Fachverfahren mit mehreren Backends verbinden.
+    - Erfordert Interoperabilität der Backend-Systeme und bringt daher eine inhärent höhere technische Komplexität mit sich.
+    - Neue Funktionen sind erst nutzbar, wenn alle beteiligten Backends sie unterstützen. Die Backends müssen daher abwärtskompatibel bleiben, und neue Versionen müssen koordiniert ausgerollt werden.
 - **Höheres Sicherheitsrisiko**: Sicherheitsgarantien (insb. hinsichtlich der Betriebssicherheit) sind in verteilten Systemen tendenziell schwieriger durchzusetzen, u.a. auch deshalb, weil mehr Akteure und technische Systeme involviert sind. Der Einsatz von Technologien wie einer Ende-zu-Ende-Verschlüsselung kann dem entgegenwirken, Risiken im Betrieb jedoch nicht vollständig abschwächen.
 - **Zentrale Metadaten bei der Gemeinschaftsinstanz:** Die Nachteile „Zentrale Metadaten“ und „Deanonymisierung“ aus [Betriebsvariante 1](#betriebsvariante-1-zentraler-betrieb) gelten für die Gemeinschaftsinstanz ebenso, da alle Privatpersonen sie nutzen (siehe [Trennung der Betreiber](#erweiterung-von-betriebsvariante-2-trennung-der-betreiber-nach-teilnehmendengruppen)).
 
@@ -286,14 +286,14 @@ In Betriebsvariante 2 kann die Gemeinschaftsinstanz nach Teilnehmendengruppen ge
 - **Mehr Aufwand:** Ein weiterer zentraler Betreiber erhöht Aufwand und Koordinationsbedarf. ZaPuK begrenzt das durch technisch weitgehend identische Backends aus einer Hand.
 
 ## Abwägungen zu hybridem, dezentralem Betrieb (mit Dritt-Backends)
-Gemeint ist hier das hybride Modell aus ZaPuK (ADR-0002, Option 3; Dritt-Backends nach ADR-0004, inzwischen eingeschränkt auf Organisationen mit Anschlussvertrag, ADR-1103 und ADR-1145): Betriebsvariante 2, wobei zusätzlich auch nicht-staatliche Dritte (z. B. private Organisationen) nach Registrierung eigene Backends betreiben dürfen. Über die Vor- und Nachteile von Betriebsvariante 2 hinaus sind die folgenden Aspekte relevant.
+Gemeint ist hier das hybride Modell aus ZaPuK (ADR-0002, Option 3; Dritt-Backends nach ADR-0004, inzwischen eingeschränkt auf Organisationen mit Anschlussvertrag, ADR-1103 und ADR-1145): Betriebsvariante 2, wobei zusätzlich auch nicht-staatliche Dritte (z. B. private Organisationen) nach Registrierung eigene Backends betreiben dürfen. Über die Vor- und Nachteile von Betriebsvariante 2 hinaus sind die folgenden Aspekte relevant. Anders als im Modell „Markt / Offener Betreiberverbund“ ([Betriebsvergleich kompakt](../../vergleich_betrieb/kompakt.csv)) bieten private Betreiber hier keine Postfächer für Privatpersonen an; diese nutzen weiterhin die Gemeinschaftsinstanz.
 
 ### Vorteile
-- **Metadaten privater Organisationen:** Die Verbindungsdaten privater Organisationen mit eigenem Backend liegen nicht gebündelt bei einem staatlichen Betreiber, sondern im eigenen Machtbereich und jeweils nur bei der beteiligten Behörde.
+- **Metadaten privater Organisationen:** Die Verbindungsdaten privater Organisationen mit eigenem Backend liegen nicht gebündelt bei einem staatlichen Betreiber, sondern im eigenen Machtbereich und jeweils nur bei den beteiligten Behörden.
 
 ### Nachteile
-- **Keine oder aufwändige Aufsicht über private Betreiber:** Entweder unterliegen private Backends keiner behördlichen Aufsicht, dann muss die Architektur von maximal bösartigen Backends ausgehen und die Sicherheit hängt am Engagement der Betreiber. Oder sie werden zugelassen und laufend geprüft, das bindet beträchtliche Ressourcen und verlangsamt den Anschluss.
-- **Unsichere Zustellnachweise:** Eine ordnungsgemäße Quittierung durch privat betriebene Backends kann nicht vorausgesetzt werden; und ihre Quittungen erreichen nicht die Beweiskraft öffentlicher Dokumente (§ 371a Abs. 3 ZPO).
+- **Keine oder aufwändige Aufsicht über private Betreiber:** Private Betreiber unterliegen keiner Rechts- und Fachaufsicht. Pflichten lassen sich nur vertraglich und zivilrechtlich durchsetzen. Eine engere Kontrolle durch Zulassung und laufende Prüfung bindet beträchtliche Ressourcen und verlangsamt den Anschluss.
+- **Unsichere Zustellnachweise:** Den Zustellnachweis erzeugt das Backend der Empfangsseite. Betreibt eine private Organisation ihr Backend selbst, stellt sie den Nachweis über ihren eigenen Empfang also selbst aus. Zudem erreichen solche Quittungen nicht die Beweiskraft öffentlicher Dokumente (§ 371a Abs. 3 ZPO).
 - **Aufwändige Steuerung:** Private Betreiber lassen sich nur über bspw. Anschlussvertrag, Kontrollen, Haftung und Ausschluss aus der Föderation steuern. Statt der Verwaltungs-PKI braucht der Verbund eine eigene Zertifizierungsstelle.
 
 ## Nicht eingezeichnet
