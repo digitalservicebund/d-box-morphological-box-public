@@ -82,69 +82,30 @@ C4Context
     UpdateLayoutConfig($c4ShapeInRow="1", $c4BoundaryInRow="3")
 ```
 
-### Pro
-- Reduktion der Anbindungskomplexität, d. h. die Reduzierung der Anzahl verschiedener APIs, mit denen insb. Fachverfahren interagieren müssen
-* Gut, weil ein zentraler Ansatz die Komplexität für Clients erheblich reduziert (Clients müssen mit nur einem einzigen Backend-System interagieren)
-* Gut, weil keine Interoperabilität und damit eine geringere Komplexität auf der Ebene der Backend-Systeme erforderlich ist
-* Gut, weil die Wartbarkeit in einer zentralisierten Umgebung vergleichsweise hoch ist
-- Gut, denn die Komplexität im Betrieb und der Governance sinkt, zum Beispiel ist weniger Abstimmungsbedarf beim Rollout neuer Versionen notwendig.
-- Gut, da Zentralisierung Redundanzen im Einsatz von Ressourcen (Geld, Personal, Aufmerksamkeit) und Strukturen (Prozesse, Wissen, Methoden) vermeidet
-- Gut, denn es werden Redundanzen bei der Entwicklung vermieden. Die Effizienz ist hoch und Ressourcen wie Geld und Personal werden eingespart.
-- Gut, da die Bündelung der Postfach- und Kommunikationsfunktionalitäten in einem Backend-System natürlicherweise natürlicherweise eine Trennung zwischen Basiskomponenten für Kommunikation und Identifizierung herbeiführ
-- Gut, denn durch die hohe Kompetenzbündelung wird eine hohe Qualität des angebotenen Dienstes einfacher gewährleistet. 
+### Vorteile
+- **Geringerer Aufwand:**
+    - Zentralisierung vermeidet Redundanzen im Einsatz von Ressourcen (Geld, Personal, Aufmerksamkeit) und Strukturen (Prozesse, Wissen, Methoden) in Entwicklung, Bereitstellung und Betrieb.
+    - Komplexität im Betrieb und der Governance sinkt, zum Beispiel ist weniger Abstimmungsbedarf beim Rollout neuer Versionen notwendig. Wartbarkeit ist in einer zentralisierten Umgebung vergleichsweise hoch.
+- **Geringere technische Komplexität:**
+    - Erfodert keine Interoperabilität und sorgt damit für geringere technische Komplexität auf der Ebene der Backend-Systeme.
+    - Reduktion der Anbindungskomplexität, d. h. die Reduzierung der Anzahl verschiedener APIs, mit denen Clients und Fachverfahren interagieren müssen.
+- **Höhere Qualität:** Gewährleistet durch die hohe Kompetenzbündelung einfacher eine hohe Qualität des angebotenen Dienstes.
 
 ### Neutral
-* Neutral, da eine große Zahl bestehender Lösungen konsolidiert und schließlich abgeschaltet werden muss (enorme einmalige Transformationskosten, aber auch große Kosteneinsparungen in der Zukunft)
-* Neutral, weil dadurch ein Single Point of Failure hinsichtlich der Verfügbarkeit entsteht (dieses Risiko kann jedoch durch den Einsatz von Cloud-Technologien erheblich reduziert werden)
-- Neutral, da durch die grobe Trennung der Nutzendengruppen ggf. nicht allen Souveränitätsansprüchen genüge getan werden kann, insb. zwischen Staatsgewalten (Justiz, Exekutive) und von fachspezifischen Sonderrollen (z.B. Steuerberater:innen, Notar:innen, Ärzt:innen, …).
+- **Konsolidierung:** Es muss eine große Zahl bestehender Lösungen konsolidiert und schließlich abgeschaltet werden (enorme einmalige Transformationskosten, aber auch große Kosteneinsparungen in der Zukunft).
+- **Single Point of Failure:** Es entsteht ein Single Point of Failure hinsichtlich der Verfügbarkeit (dieses Risiko kann jedoch durch den Einsatz von Cloud-Technologien erheblich reduziert werden).
+- **Nötige Rechtsänderung:** Dieser Ansatz macht aufgrund der in den jeweiligen Rechtsgrundlagen der Bestandssysteme definierten heterogenen Betriebsverantwortung (Postfach eines Nutzerkontos gemäß § 2 Abs. 7 S. 2 OZG, besonderes elektronisches Anwaltspostfach gemäß § 31a BRAO, ELSTER-Verfahren nach § 87a AO, etc.) eine Anpassung des bestehenden rechtlichen Rahmen erforderlich.
+- **Trennung der Basiskomponenten:** Bündelung der Postfach- und Kommunikationsfunktionalitäten in einem Backend-System führt natürlicherweise eine Trennung zwischen Basiskomponenten für Kommunikation und Identifizierung herbei.
 
-### Con
-* Schlecht, weil sich Teilnehmende in diesem Ansatz vollständig auf das zentral bereitgestellte Backend-System verlassen müssen und damit ein gewisses Maß an Souveränität über ihre eigene Infrastruktur aufgeben. Damit geht u.a. auch Möglichkeit verloren, die Umsetzung der Gewaltenteilung zwischen Exekutive und Legislative vollständig mit technischen Mitteln zu gewährleisten (mindestens kann beispielsweise immer die Verfügbarkeit beeinträchtigt werden).
-- Schlecht, denn es ist ein zentraler Zugriff auf die Verbindungsdaten aller Nutzenden bei einem Betreiber möglich, was die Vertraulichkeit der Kommunikationsbeziehungen insgesamt schwächt.
-- Schlecht, denn durch die Möglichkeit der zeitlichen Korrelation der Verbindungsdaten in Verbindung mit dem Wissen über verwendete Konten ist eine effektive Umsetzung von Pseudonymisierung bzw. anonymer Nutzung unmöglich.
-* Schlecht, weil dieser Ansatz aufgrund der in den jeweiligen Rechtsgrundlagen der Bestandssysteme definierten heterogenen Betriebsverantwortung (Postfach eines Nutzerkontos gemäß § 2 Abs. 7 S. 2 OZG, besonderes elektronisches Anwaltspostfach gemäß § 31a BRAO, ELSTER-Verfahren nach § 87a AO, etc.) eine Anpassung des bestehenden rechtlichen Rahmen erforderlich macht
+### Nachteile
+- **Souveränitätsansprüche:** Teilnehmende müssen sich in diesem Ansatz vollständig auf das zentral bereitgestellte Backend-System verlassen und damit ein gewisses Maß an Souveränität über ihre eigene Infrastruktur aufgeben. Damit geht u.a. auch Möglichkeit verloren, die Umsetzung der Gewaltenteilung zwischen Exekutive und Legislative vollständig mit technischen Mitteln zu gewährleisten (mindestens kann beispielsweise immer die Verfügbarkeit beeinträchtigt werden).
+- **Zentrale Metadaten:** Ggf. ist zentraler Zugriff auf die Verbindungsdaten aller Nutzenden bei einem Betreiber möglich, was die Vertraulichkeit der Kommunikationsbeziehungen insgesamt schwächt.
+- **Deanonymisierung:** Durch die Möglichkeit der zeitlichen Korrelation der Verbindungsdaten in Verbindung mit dem Wissen über verwendete Konten ist eine effektive Umsetzung von Pseudonymisierung bzw. anonymer Nutzung unmöglich.
 
 
 ## Betriebsvariante 2: Föderierte d-box
 
 Statt eines einzelnen Systems besteht die d-box hier aus mehreren föderierten d-box-Systemen. Die d-box Gemeinschaftsinstanz ist das Standard-Backend. Sie enthält die Web-App und wird von Organisationssoftware und Privatpersonen genutzt, von Privatpersonen direkt oder über weitere Clients wie die D-App. Behörden ohne eigene d-box schließen sich an die d-box Gemeinschaftsinstanz an (exemplarisch Behörde A und B): Behörde A nutzt deren Web-App direkt, Behörde B nutzt ein Fachverfahren, das mit der d-box Gemeinschaftsinstanz spricht. Behörden können alternativ ein eigenes d-box-Backend in ihrem Machtbereich betreiben (exemplarisch Behörde C und D): Ihr Fachverfahren spricht dann mit diesem. Die Systeme tauschen Nachrichten über die Föderation aus (Server-Server), damit mehrere Behörden am selben Vorgang beteiligt sein können, auch wenn sie unterschiedliche d-box-Systeme nutzen. Alle d-box-Systeme sind an ID-Provider, externe Dienste sowie Fremd- und Altsysteme angebunden. Mitarbeiter:innen der Organisationen können die Web-App der d-box Gemeinschaftsinstanz ebenfalls direkt nutzen. Alle Clients, auch die Fachverfahren von Behörde C und D, binden dasselbe d-box Client SDK ein.
-
-### Pro
-- Aus Privatsphäre-Sicht bieten verteilte Systeme gegenüber einem rein zentralen System häufig Vorteile, da sie eine Reduktion von zentral anfallenden Metadaten inhärent fördern
-- Gleichzeitig entfällt in verteilten Systemen der Single Point of Failure eines zentralen Systems hinsichtlich der Verfügbarkeit.
-- Zur Erreichung einer hohen Unabhängigkeit/Souveränität beteiligter Akteure erscheint eine Flexibilität zum Betrieb eigener Backend-Systeme wünschenswert. Gleichzeitig sollten die Hürden zur Nutzung der Infrastruktur möglichst stark reduziert werden.
-- Gut, weil dieser hybride Ansatz die Komplexität für Clients reduziert (Clients müssen mit nur genau einem Backend-System interagieren).
-- Gut, weil durch die Bereitstellung von zentralen Backend-Systemen für verschiedene Stakeholdergruppen die Komplexität für Stakeholder, die sich auf diese zentrale Infrastruktur verlassen wollen, verringert wird, während die Flexibilität für diejenigen erhalten bleibt, die stattdessen eigene Backend-Systeme betreiben möchten
-- Gut, weil dieser Ansatz unter dem Gesichtspunkt der Souveränität ideal ist (einschließlich einer einfachen Umsetzung der Gewaltenteilung)
-- Gut, weil Dezentralisierung mit einem hohen Maß an Privatsphäre einhergeht (Privacy-by-Design-Ansatz)
-- Gut, da dieser Ansatz aufgrund der inhärent erweiterbaren Architektur eine Integration weiterer Stakeholdergruppen und potenziell die Interoperabilität mit EU-Systemen erleichtert.
-- Gut, weil Zero-Trust-Eigenschaften in dezentralen Systemen aufgrund der geringeren Kumulation von notwendigem Vertrauen an zentraler Stelle besser umgesetzt werden können als in zentralen Systemen (Security-by-Design-Ansatz)
-- Gut, da sich aus der Aufteilung in verschiedene Backend-Systeme eine klare organisatorische Rollentrennung ergibt (klare Zuständigkeiten, zielgruppenspezifische Systeme und Anbindungsprozesse pro Zielgruppe)
-- Gut, da die Aufteilung eine vereinfachte einheitliche Realisierung spezifischer Datenschutzvorgaben (z.B. Löschfristen) für bestimmte Nutzendengruppen und eine klare Umsetzung von IT-Sicherheitsmechanismen (z.B. rollenspezifische Zugriffsberechtigungen auf einzelne IT-Systeme) ermöglicht.
-- Gut, denn somit ergibt sich eine organisatorische Trennung mit klaren Zuständigkeiten, zielgruppenspezifischen Systemen und Anbindungsprozessen pro Zielgruppe.
-- Gut, denn getrennte Homeserver ermöglichen eine technische Trennung der Accounts für private Organisationen, öffentliche Stellen und Organisationen der Justiz, wodurch eine Umsetzung gruppenspezifischer Besonderheiten erleichtert wird.
-
-### Neutral
-- Neutral, weil dieser Ansatz durch die Möglichkeit, bestehende Infrastrukturen beizubehalten und deren Backend-Systeme interoperabel in den Kommunikationsverbund zu integrieren, vergleichsweise gut mit dem bestehenden rechtlichen Rahmen vereinbar ist.
-- Neutral, weil bestehende Infrastrukturen zwar weiterbestehen können, aber (teilweise stark) angepasst werden müssen, um eine übergreifende Interoperabilität zu ermöglichen (mittlere/hohe Transformationskosten, große Kosteneinsparungen in der Zukunft).
-- Neutral, denn der einheitliche Zugang bleibt durch die Föderation der Backends und den zentralen Postfach-Zugang erhalten
-
-### Con
-- Verteilte Systeme erhöhen im Allgemeinen die Komplexität und damit die Entwicklungs- und Bereitstellungskosten.
-- Schlecht, weil dieser Ansatz eine Interoperabilität der Backend-Systeme erfordert und daher eine inhärent höhere technische Komplexität mit sich bringt als Option 1.
-- Verfügbarkeitsanforderungen müssen in verteilten Systemen dezentral umgesetzt werden. Weil mehr Akteure involviert sind, kann deren dezentrale Realisierung in Summe einen höheren Aufwand bedeuten.
-- Sicherheitsgarantien (insb. hinsichtlich der Betriebssicherheit) sind in verteilten Systemen tendenziell schwieriger durchzusetzen, u.a. auch deshalb, weil mehr Akteure und technische Systeme involviert sind. Der Einsatz von Technologien wie einer Ende-zu-Ende-Verschlüsselung kann dem entgegenwirken, Risiken im Betrieb jedoch nicht vollständig abschwächen.
-- Schlecht, da alle bereitgestellten Backend-Systeme eine ähnliche Funktionalität bereitstellen müssen (insb. Implementierung Matrix- und MLS-Standard)
-- Schlecht, da durch die Aufteilung redundante und abweichende Governance-Strukturen entstehen können, welche zu Mehraufwänden und erhöhtem Ressourceneinsatz (insb. Abstimmungsaufwände, Betriebskosten und Weiterentwicklungsaufwände) führen.
-- Schlecht, denn die Komplexität und die Aufwände in Entwicklung und Betrieb steigen.
-- Schlecht, denn die Kompetenz für das System muss bei mehreren Betreibern aufgebaut werden.
-
-### Wenn man nach Teilnehmenden-Gruppen aufteilt
-Statt eines zentralen Postfach-Backends gibt es mehrere Backends für die verschiedenen Teilnehmendengruppen. Das Postfach-Backend für Privatpersonen wird separat betrieben, während die Backends für Organisationen (private Organisationen, öffentliche Stellen, Organisationen der Justiz) einen anderen Betreiber besitzen.
-
-#### Pro
-- Gut, denn die Verbindungsdaten der Kommunikation von Privatpersonen mit öffentlichen Stellen liegen nicht bei einem einzelnen Betreiber vor, was einen besseren Schutz ermöglicht. Eine Kompromittierung eines Betreibers betrifft nur seine Teilnehmendengruppen.
-
 
 ```mermaid
 C4Context
@@ -282,17 +243,55 @@ C4Context
     UpdateRelStyle(dbox_d, fremd, $offsetX="-20", $offsetY="17")
     UpdateLayoutConfig($c4ShapeInRow="1", $c4BoundaryInRow="5")
 ```
-## Beide Varianten im Vergleich zu dezentralem Betrieb / eigenen Backends
-Varianten in denen Teilnehmer:innen eigene Backends vollständig eigenständig oder nach Registrierung betreiben können.
-### Pro
-- Gut: Die Komplexität des Systems sinkt durch die Einschränkung und vollständige Bekanntheit aller Betreiber.
-- Gut: Das zu erwartende Laufzeitverhalten von durch Dritte betriebenen Postfach-Backends kann unmittelbar und Vorhinein verifiziert werden 
+
+
+### Vorteile
+- **Datenschutz und Privatsphäre:**
+    - Verteilte Systeme ermöglichen eine Reduktion von zentral anfallenden Metadaten (Privacy-by-Design-Ansatz).
+    - Zero-Trust-Eigenschaften können in dezentralen Systemen aufgrund der geringeren Kumulation von notwendigem Vertrauen an zentraler Stelle besser umgesetzt werden (Security-by-Design-Ansatz).
+    - Ermöglicht eine vereinfachte einheitliche Realisierung spezifischer Datenschutzvorgaben (z.B. Löschfristen) für bestimmte Nutzendengruppen und eine klare Umsetzung von IT-Sicherheitsmechanismen (z.B. rollenspezifische Zugriffsberechtigungen auf einzelne IT-Systeme).
+- **Souveränität, Unabhängigkeit und Zuständigkeit:**
+    - Ermöglicht einen hohen Grad an Unabhängigkeit/Souveränität beteiligter Akteure einschließlich einer einfachen Umsetzung der Gewaltenteilung.
+    - Ergibt eine klare organisatorische Trennung mit klaren Zuständigkeiten, zielgruppenspezifischen Systemen und Anbindungsprozessen pro Zielgruppe.
+- **Flexibilität und Spezialanforderungen:**
+    - Zentrales Backend-System verringert die Komplexität für Stakeholder ohne Wunsch nach eigenem Backend, während die Flexibilität für diejenigen erhalten bleibt, die stattdessen eigene Backend-Systeme betreiben möchten.
+    - Behörden mit eigenem Backend können Spezialanforderungen selbst umsetzen, statt auf die zentrale Weiterentwicklung angewiesen zu sein.
+    - Getrennte Backends erleichtern die Umsetzung gruppenspezifischer Besonderheiten für bspw. private Organisationen, öffentliche Stellen und Organisationen der Justiz.
+- **Inheränte Verfügbarkeit:** In verteilten Systemen entfällt der Single Point of Failure eines zentralen Systems.
+- **Interoperabilität:** Die inhärent erweiterbare Architektur erleichtert eine Integration weiterer Stakeholdergruppen und potenziell die Interoperabilität mit EU-Systemen.
+
+#### Aufteilung nach Teilnehmenden-Gruppen
+Wenn man – statt eines zentralen Postfach-Backends – das Backend für Privatpersonen separat von Backends für Organisationen (private Organisationen, öffentliche Stellen, Organisationen der Justiz) betreibt, liegen die Verbindungsdaten der Kommunikation von Privatpersonen mit öffentlichen Stellen nicht bei einem einzelnen Betreiber vor. Eine Kompromittierung eines Betreibers betrifft nur seine Teilnehmendengruppen, was einen besseren Schutz ermöglicht.
+
 ### Neutral
+- **Rechtskonformität:** Vergleichsweise gut mit dem bestehenden rechtlichen Rahmen vereinbar ist, da bestehende Infrastrukturen beibehalten und deren Backend-Systeme interoperabel in den Kommunikationsverbund integriert werden können.
+- **Transformation:** Bestehende Infrastrukturen können zwar weiterbestehen, müssen aber (teilweise stark) angepasst werden, um eine übergreifende Interoperabilität zu ermöglichen (mittlere/hohe Transformationskosten, große Kosteneinsparungen in der Zukunft).
+- **Einheitlicher Zugang**: Der einheitliche Zugang bleibt durch die Föderation der Backends und den zentralen Postfach-Zugang erhalten.
 
-### Con
-- Schlecht: Der Anschluss an das Gesamtsystem über eigen betriebene Systeme wird unmöglich.
+### Nachteile
+- **Mehr Aufwand:**
+    - Verteilte Systeme erhöhen im Allgemeinen die Komplexität und damit die Entwicklungs- und Bereitstellungs- und Betriebskosten.
+    - Durch die Aufteilung können redundante und abweichende Governance-Strukturen entstehen, welche zu Mehraufwänden und erhöhtem Ressourceneinsatz (insb. Abstimmungsaufwände, Betriebskosten und Weiterentwicklungsaufwände) führen.
+    - Die Kompetenz für das System muss bei mehreren Betreibern aufgebaut werden.
+    - Verfügbarkeitsanforderungen müssen in verteilten Systemen dezentral umgesetzt werden. Weil mehr Akteure involviert sind, kann deren dezentrale Realisierung in Summe einen höheren Aufwand bedeuten.
+- **Höhere technische Komplexität:**
+    - Erfodert Interoperabilität der Backend-Systeme und bringt daher eine inhärent höhere technische Komplexität mit sich.
+    - Je nach Umsetzung müssen sich auch Clients oder Fachverfahren mit mehreren Backends verbinden.
+- **Höheres Sicherheitsrisiko**: Sicherheitsgarantien (insb. hinsichtlich der Betriebssicherheit) sind in verteilten Systemen tendenziell schwieriger durchzusetzen, u.a. auch deshalb, weil mehr Akteure und technische Systeme involviert sind. Der Einsatz von Technologien wie einer Ende-zu-Ende-Verschlüsselung kann dem entgegenwirken, Risiken im Betrieb jedoch nicht vollständig abschwächen.
+
+
+## Abwägungen zu hybridem, dezentralem Betrieb (mit Dritt-Backends)
+Gemeint ist hier das hybride Modell aus ZaPuK (ADR-0002, Option 3; Dritt-Backends nach ADR-0004, inzwischen eingeschränkt auf Organisationen mit Anschlussvertrag, ADR-1103 und ADR-1145): Betriebsvariante 1 oder 2, wobei zusätzlich auch nicht-staatliche Dritte (z. B. private Organisationen) nach Registrierung eigene Backends betreiben dürfen. Über die Vor- und Nachteile von Betriebsvariante 2 hinaus sind die folgenden Aspekte relevant.
+
+### Vorteile
+- **Metadaten privater Organisationen:** Die Verbindungsdaten privater Organisationen mit eigenem Backend liegen nicht gebündelt bei einem staatlichen Betreiber, sondern im eigenen Machtbereich und jeweils nur bei der beteiligten Behörde.
+
+### Nachteile
+- **Keine oder aufwändige Aufsicht über private Betreiber:** Entweder unterliegen private Backends keiner behördlichen Aufsicht, dann muss die Architektur von maximal bösartigen Backends ausgehen und die Sicherheit hängt am Engagement der Betreiber. Oder sie werden zugelassen und laufend geprüft, das bindet beträchtliche Ressourcen und verlangsamt den Anschluss.
+- **Unsichere Zustellnachweise:** Eine ordnungsgemäße Quittierung durch privat betriebene Backends kann nicht vorausgesetzt werden; und ihre Quittungen erreichen nicht die Beweiskraft öffentlicher Dokumente (§ 371a Abs. 3 ZPO).
+- **Aufwändige Steuerung:** Private Betreiber lassen sich nur über bspw. Anschlussvertrag, Kontrollen, Haftung und Ausschluss aus der Föderation steuern. Statt der Verwaltungs-PKI braucht der Verbund eine eigene Zertifizierungsstelle.
+
 ## Nicht eingezeichnet
-
 Aus Gründen der Übersichtlichkeit – oder weil ihre Rolle noch nicht geklärt ist – sind folgende Teile nicht eingezeichnet:
 
 - Weitere möglicherweise relevante, externe Systeme aus der Komponentenübersicht:
@@ -306,7 +305,6 @@ Aus Gründen der Übersichtlichkeit – oder weil ihre Rolle noch nicht geklärt
 - Rechtliche und regulatorische Vorgaben, z. B. eIDAS, NIS2 (BSIG), IT-Grundschutz und ISO 27001: Sie sind keine Systeme und stehen in den [Pflichten](../pflichten.md).
 
 ## Offene Punkte
-
 - Verschlüsselung: Nachrichten und Anhänge werden im Client (SDK) Ende-zu-Ende-verschlüsselt, das Backend speichert nur Chiffrat. Offen ist, welche Metadaten (Kommunikationsbeziehungen, Adressen, Profileinträge) unverschlüsselt bleiben.
 - Konverter und Ende-zu-Ende-Verschlüsselung: Die d-box-Backends haben nur Chiffrat. Ein Konverter zu Fremd- und Altsystemen (z. B. EGVP, ZBP) braucht aber Klartext, um Nachrichten in deren Format und Verschlüsselung zu übertragen. Offen ist, wo der Konverter läuft, wer ihn betreibt und ob er damit selbst zum Endpunkt der Ende-zu-Ende-Verschlüsselung wird (Umverschlüsselung).
 - Adressierung: noch nicht entschieden. Mit pseudonymer Adresse je Bereich und föderiertem Adressregister (ZaPuK ADR-1105, ADR-1111) liegen Adressregister und Zuordnungsdienst innerhalb der d-box. Mit einem zentralen Verzeichnis mit Kennung, z. B. dem Melderegister, käme ein externes System hinzu.
