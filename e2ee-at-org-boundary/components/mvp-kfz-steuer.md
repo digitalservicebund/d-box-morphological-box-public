@@ -1,5 +1,8 @@
 # MVP-Scope: Kfz-Steuerbescheid
 
+> [!warning]
+> **Verworfen** (Stand: 16.12.2026). Dieser MVP wird nicht weiterverfolgt. Die Datei bleibt wegen der Recherche zum [Fachverfahren KraftSt](#fachverfahren-kraftst) erhalten.
+
 Diese Datei hält fest, welche Komponenten der [Komponentenübersicht](Komponentenuebersicht.md) im MVP enthalten sind. Ziel des MVP: Kfz-Steuerbescheide werden digital statt auf Papier zugestellt. Der MVP soll vor allem Organisationen Vorteile bringen und bald live gehen können, deshalb ist der Scope radikal minimiert.
 
 Der MVP ist unabhängig von einem bestimmten Protokoll oder Produkt beschrieben. Er kann auf ZaPuK aufbauen, muss es aber nicht. Wo die Komponentenübersicht ZaPuK-spezifische Namen verwendet, steht der ZaPuK-Begriff in Klammern.
