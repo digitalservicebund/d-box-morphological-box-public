@@ -6,8 +6,14 @@ version: 2
 # Dependabot must not open PRs for it.
 #
 # tools/ currently contains shell scripts only, which Dependabot cannot update.
-# The entries below with open-pull-requests-limit 0 disable version updates and
-# exclude sources/ from security updates for the ecosystems found there.
+# The entries below with open-pull-requests-limit 0 disable version updates for
+# the ecosystems found there, and exclude-paths keeps sources/ out of version
+# updates.
+#
+# Caveat: exclude-paths and open-pull-requests-limit do NOT apply to security
+# updates. Dependabot may therefore still open security update PRs for
+# manifests under sources/ (see dependabot-core issue #14408). Close those PRs
+# without merging, and dismiss the matching alerts as "not used".
 
 updates:
   - package-ecosystem: "github-actions"
