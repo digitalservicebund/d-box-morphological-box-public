@@ -16,4 +16,4 @@ Abgrenzung: Betreiber- und Nutzersicht in `../betreiber/`, Anbindung von Behörd
 | digst_digital-post_lovgivning.md | https://digst.dk/it-loesninger/digital-post/lovgivning/ | Digitaliseringsstyrelsen: Lovgivning | ohne Datum | Übersicht der geltenden Rechtsgrundlagen mit Links auf retsinformation.dk |
 | digst_digital-post_tilsyn.md | https://digst.dk/it-loesninger/digital-post/tilsyn/ | Digitaliseringsstyrelsen: Tilsynsmateriale om Digital Post for perioden 2025 | 2026 | Aufsichtsmaterial (Revisionserklärungen) als Datenverarbeiter |
 
-Nicht abgerufen: Gesetzesmaterialien (lovforslag L 51 2020/21 u. a.) und Rechtspflegegesetz zur forenklet digital forkyndelse; nicht gesucht, da die Aussagen über BD und LBK belegt sind.
+Nicht abgerufen: Gesetzesmaterialien (lovforslag L 47 2020/21, Lov nr. 1941/2020; der Abruf von folketingstidende.dk lieferte am 2026-12-21 eine Cloudflare-Prüfseite statt des PDFs; u. a.) und Rechtspflegegesetz zur forenklet digital forkyndelse; nicht gesucht, da die Aussagen über BD und LBK belegt sind.
