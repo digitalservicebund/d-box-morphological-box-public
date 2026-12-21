@@ -26,10 +26,24 @@ Diese Dateien bauen auf dem morphologischen Kasten auf oder ergänzen ihn:
 [sources/](sources) enthält die Belege für den morphologischen Kasten und den Vergleich bestehender Lösungen:
 
 - Je untersuchter Lösung ein Ordner (z. B. `BundID-ZBP/`, `ELSTER/`, `Digital-Post-Daenemark/`) mit einer verdichteten Analyse und lokalen Kopien von Primärquellen wie Gesetzen, Spezifikationen und offizieller Dokumentation.
-- Je Lösung eine Datei `Referenzen-<Name>.md`, die die Hauptquellen mit Kürzeln auflistet und jeder Dimension ihre Aussage, Quellen und Evidenzstufe zuordnet. Die Evidenzstufen sind auch in den CSV-Zellen markiert: Unmarkierte Aussagen wurden in einer Primärquelle geprüft, `[Indiz]` stützt sich auf schwächere Belege und `[Annahme]` ist noch zu prüfen.
+- Je Lösung eine Datei `Referenzen-<Name>.md`, die die Hauptquellen mit Kürzeln auflistet und jeder Dimension ihre Aussage, Quellen und Evidenzstufe zuordnet. Die Evidenzstufen sind auch in den CSV-Zellen markiert, siehe [Evidenzstufen](#evidenzstufen).
 - Kopie der ZaPuK-Zielarchitektur, Tag v1.1.1 (`ZaPuK/quellen/zapuk-v1.1.1/`) und von Neo, ihrer Matrix-basierten Referenzimplementierung (`neo-solution-architecture-develop/`).
 
 [sources.md](sources.md) ist die Übersicht über diesen Ordner. Sie beschreibt jeden Ordner und jede Datei und wofür sie sich eignen.
+
+### Evidenzstufen
+
+Jede Aussage über eine Lösung hat eine Evidenzstufe. Die Referenzdateien nennen sie als Zahl in der Spalte `Stufe`, die CSV-Zellen als Markierung.
+
+| Stufe | Markierung | Bedeutung |
+|---|---|---|
+| 3 | unmarkiert | in einer Primärquelle im Volltext geprüft |
+| 2 | `[Indiz]` | Sekundärquelle, Werbeaussage eines Anbieters, Pressemitteilung, veraltete Information, Schluss aus einer Primärquelle oder kein Fund trotz gezielter Suche |
+| 1 | `[Annahme]` | ohne Beleg, noch zu prüfen |
+
+Ein Schluss aus einer Primärquelle ist ausnahmsweise Stufe 3, wenn er zwingend aus ihrem Wortlaut folgt. Dafür zitiert die Referenzdatei oder eine von ihr verlinkte Datei den Wortlaut, legt die Ableitung dar und nennt widersprechende Aussagen. Ein nur plausibler Schluss bleibt Stufe 2. Aussagen über eine Lösung ohne Referenzdatei sind `[Annahme]`.
+
+Jede Referenzdatei begründet im Abschnitt `Evidenzstufen der markierten Stellen` jede markierte Aussage und sagt, wie sie sich prüfen lässt.
 
 ## Einrichtung
 
@@ -69,10 +83,24 @@ These files build on or support the morphological box:
 [sources/](sources) holds the evidence behind the morphological box and the comparison of existing solutions:
 
 - One folder per researched solution (e.g. `BundID-ZBP/`, `ELSTER/`, `Digital-Post-Daenemark/`) with a condensed analysis and local copies of primary sources such as laws, specifications and official documentation.
-- One `Referenzen-<Name>.md` file per solution, listing the main sources with short codes and mapping each dimension to its statement, sources and evidence level. The evidence levels are also marked in the CSV cells: unmarked statements were checked in a primary source, `[Indiz]` rests on weaker evidence, and `[Annahme]` is still to be checked.
+- One `Referenzen-<Name>.md` file per solution, listing the main sources with short codes and mapping each dimension to its statement, sources and evidence level. The evidence levels are also marked in the CSV cells, see [Evidence levels](#evidence-levels).
 - Copies of the ZaPuK target architecture, tag v1.1.1 (`ZaPuK/quellen/zapuk-v1.1.1/`) and of Neo, its Matrix-based reference implementation (`neo-solution-architecture-develop/`).
 
 [sources.md](sources.md) is the navigation map for this folder. It describes each folder and file and what to use it for.
+
+### Evidence levels
+
+Every statement about a solution has an evidence level. The `Referenzen` files give it as a number in the column `Stufe`, the CSV cells as a marker.
+
+| Level | Marker | Meaning |
+|---|---|---|
+| 3 | unmarked | checked in full text in a primary source |
+| 2 | `[Indiz]` | secondary source, vendor claim, press release, outdated information, inference from a primary source, or no finding after a targeted search |
+| 1 | `[Annahme]` | no evidence, still to be checked |
+
+As an exception, an inference from a primary source is level 3 if it follows with logical necessity from the source's wording. The `Referenzen` file, or a file it links to, then quotes the wording, gives the derivation and names contradicting statements. A merely plausible inference stays level 2. Statements about a solution without a `Referenzen` file are `[Annahme]`.
+
+In its section `Evidenzstufen der markierten Stellen`, each `Referenzen` file gives the reason for every marked statement and how to check it.
 
 ## Setup
 
