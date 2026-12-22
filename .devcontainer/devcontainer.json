@@ -1,9 +1,15 @@
 {
-  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "build": { "dockerfile": "Dockerfile" },
   "features": {
     "ghcr.io/devcontainers/features/node:1": {},
     "ghcr.io/anthropics/devcontainer-features/claude-code:1.0": {}
   },
+  "containerEnv": {
+    "CHROME": "/opt/md_to_pdf/chrome",
+    "CHROME_ARGS": "--no-sandbox",
+    "MD_TO_PDF_MODULES": "/opt/md_to_pdf/node_modules"
+  },
+  "postCreateCommand": ".devcontainer/post-create.sh",
   mounts: [
     "source=${localWorkspaceFolder}/.git,target=${containerWorkspaceFolder}/.git,type=bind,readonly"
   ]

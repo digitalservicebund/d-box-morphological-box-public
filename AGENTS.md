@@ -33,6 +33,7 @@ tools/check_links/check_links.sh
 - Do not reorder rows unless explicitly requested.
 - Keep the original row numbering and labels unless there is a clear, explicit task to change them.
 - Preserve the German language and domain terminology already used in the table.
+- Write code, code comments and script messages (e.g. under `tools/` and `.devcontainer/`) in English. The repository's documents (CSV and Markdown) stay German.
 - Keep the table machine-readable: no prose inserted into the CSV outside of cells.
 
 ## CSV schema
